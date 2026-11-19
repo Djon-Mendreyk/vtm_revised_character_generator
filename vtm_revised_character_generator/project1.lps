@@ -8,11 +8,10 @@
       <Unit>
         <Filename Value="project1.lpr"/>
         <IsPartOfProject Value="True"/>
-        <IsVisibleTab Value="True"/>
-        <EditorIndex Value="4"/>
-        <CursorPos X="16" Y="31"/>
+        <EditorIndex Value="-1"/>
+        <TopLine Value="13"/>
+        <CursorPos Y="42"/>
         <UsageCount Value="200"/>
-        <Loaded Value="True"/>
       </Unit>
       <Unit>
         <Filename Value="mainwindow.pas"/>
@@ -21,8 +20,11 @@
         <HasResources Value="True"/>
         <ResourceBaseClass Value="Form"/>
         <UnitName Value="MainWindow"/>
-        <CursorPos X="30" Y="10"/>
-        <FoldState Value=" T3mf03023 pm8pI0D2 PjPY0 T0wN680111121 Pi5i98a"/>
+        <IsVisibleTab Value="True"/>
+        <EditorIndex Value="1"/>
+        <TopLine Value="1029"/>
+        <CursorPos X="73" Y="1043"/>
+        <FoldState Value=" T3nS0-313 plPs70!7 piel00K3221112]OJnb0F3 POb0Z"/>
         <UsageCount Value="200"/>
         <Loaded Value="True"/>
         <LoadedDesigner Value="True"/>
@@ -35,7 +37,8 @@
         <ResourceBaseClass Value="Form"/>
         <UnitName Value="NatureWindow"/>
         <EditorIndex Value="-1"/>
-        <CursorPos X="6"/>
+        <TopLine Value="81"/>
+        <CursorPos X="11" Y="11"/>
         <UsageCount Value="200"/>
       </Unit>
       <Unit>
@@ -45,11 +48,10 @@
         <HasResources Value="True"/>
         <ResourceBaseClass Value="Form"/>
         <UnitName Value="DisciplinesWindow"/>
-        <EditorIndex Value="2"/>
-        <CursorPos X="25" Y="9"/>
+        <EditorIndex Value="-1"/>
+        <TopLine Value="132"/>
+        <CursorPos X="52" Y="151"/>
         <UsageCount Value="200"/>
-        <Loaded Value="True"/>
-        <LoadedDesigner Value="True"/>
       </Unit>
       <Unit>
         <Filename Value="meritswindow.pas"/>
@@ -58,44 +60,45 @@
         <HasResources Value="True"/>
         <ResourceBaseClass Value="Form"/>
         <UnitName Value="MeritsWindow"/>
-        <EditorIndex Value="3"/>
-        <TopLine Value="19"/>
-        <CursorPos X="67" Y="47"/>
-        <FoldState Value=" T3jT0~l3 Pi4oS00"/>
+        <EditorIndex Value="-1"/>
+        <TopLine Value="553"/>
+        <CursorPos X="21" Y="573"/>
+        <FoldState Value=" T3mK0~U1w"/>
         <UsageCount Value="200"/>
-        <Loaded Value="True"/>
-        <LoadedDesigner Value="True"/>
       </Unit>
       <Unit>
-        <Filename Value="backgroupswindow.pas"/>
+        <Filename Value="backgroundswindow.pas"/>
         <IsPartOfProject Value="True"/>
-        <ComponentName Value="VTMBiography"/>
+        <ComponentName Value="Background"/>
         <HasResources Value="True"/>
         <ResourceBaseClass Value="Form"/>
-        <UnitName Value="BackGroupsWindow"/>
+        <UnitName Value="BackgroundsWindow"/>
         <EditorIndex Value="-1"/>
-        <CursorPos X="12"/>
+        <TopLine Value="90"/>
+        <CursorPos X="125" Y="105"/>
         <UsageCount Value="201"/>
       </Unit>
       <Unit>
         <Filename Value="psyhoseswindow.pas"/>
         <IsPartOfProject Value="True"/>
-        <ComponentName Value="Psychoses"/>
+        <ComponentName Value="Derangements"/>
         <HasResources Value="True"/>
         <ResourceBaseClass Value="Form"/>
         <UnitName Value="PsyhosesWindow"/>
         <EditorIndex Value="-1"/>
-        <CursorPos X="14"/>
+        <TopLine Value="40"/>
+        <CursorPos X="140" Y="65"/>
+        <FoldState Value=" T3k30A2 Pi0iB0."/>
         <UsageCount Value="200"/>
       </Unit>
       <Unit>
         <Filename Value="descriptions.pas"/>
         <IsPartOfProject Value="True"/>
         <UnitName Value="Descriptions"/>
-        <EditorIndex Value="-1"/>
-        <CursorPos X="6"/>
-        <FoldState Value=" T3L0#yV^"/>
+        <TopLine Value="7"/>
+        <CursorPos X="19" Y="34"/>
         <UsageCount Value="268"/>
+        <Loaded Value="True"/>
       </Unit>
       <Unit>
         <Filename Value="extraabilityframe.pas"/>
@@ -105,18 +108,17 @@
         <ResourceBaseClass Value="Frame"/>
         <UnitName Value="ExtraAbilityFrame"/>
         <EditorIndex Value="-1"/>
-        <CursorPos X="20"/>
+        <TopLine Value="45"/>
+        <CursorPos X="6" Y="70"/>
         <UsageCount Value="211"/>
       </Unit>
       <Unit>
         <Filename Value="characterdata.pas"/>
         <IsPartOfProject Value="True"/>
         <UnitName Value="CharacterData"/>
-        <EditorIndex Value="5"/>
-        <TopLine Value="19"/>
-        <CursorPos X="10" Y="19"/>
-        <UsageCount Value="185"/>
-        <Loaded Value="True"/>
+        <EditorIndex Value="-1"/>
+        <CursorPos X="61" Y="37"/>
+        <UsageCount Value="203"/>
       </Unit>
       <Unit>
         <Filename Value="adddatawindow.pas"/>
@@ -126,7 +128,8 @@
         <ResourceBaseClass Value="Form"/>
         <UnitName Value="AddDataWindow"/>
         <EditorIndex Value="-1"/>
-        <CursorPos X="6"/>
+        <TopLine Value="37"/>
+        <CursorPos X="48" Y="52"/>
         <UsageCount Value="200"/>
       </Unit>
       <Unit>
@@ -136,103 +139,73 @@
         <WindowIndex Value="-1"/>
         <TopLine Value="-1"/>
         <CursorPos X="-1" Y="-1"/>
-        <UsageCount Value="20"/>
+        <UsageCount Value="236"/>
       </Unit>
       <Unit>
         <Filename Value="..\Пакеты Laz\PointValue\pointvalue.pas"/>
         <UnitName Value="PointValue"/>
-        <EditorIndex Value="1"/>
+        <EditorIndex Value="-1"/>
         <CursorPos X="49" Y="15"/>
-        <UsageCount Value="231"/>
-        <Loaded Value="True"/>
+        <UsageCount Value="201"/>
       </Unit>
       <Unit>
-        <Filename Value="C:\lazarus\lcl\grids.pas"/>
-        <UnitName Value="Grids"/>
+        <Filename Value="C:\lazarus\lcl\include\treeview.inc"/>
         <EditorIndex Value="-1"/>
-        <TopLine Value="3375"/>
-        <CursorPos Y="3390"/>
-        <UsageCount Value="10"/>
-      </Unit>
-      <Unit>
-        <Filename Value="C:\lazarus\fpc\3.2.2\source\packages\rtl-objpas\src\inc\rtti.pp"/>
-        <UnitName Value="Rtti"/>
-        <EditorIndex Value="-1"/>
-        <TopLine Value="385"/>
-        <CursorPos X="14" Y="382"/>
-        <FoldState Value=" T8jJ260"/>
-        <UsageCount Value="2"/>
-      </Unit>
-      <Unit>
-        <Filename Value="C:\lazarus\fpc\3.2.2\source\rtl\objpas\fgl.pp"/>
-        <EditorIndex Value="-1"/>
-        <TopLine Value="1641"/>
-        <CursorPos Y="1656"/>
-        <UsageCount Value="10"/>
-      </Unit>
-      <Unit>
-        <Filename Value="unit10.pas"/>
-        <UnitName Value="CharacterData"/>
-        <EditorIndex Value="-1"/>
-        <CursorPos X="7" Y="45"/>
-        <UsageCount Value="10"/>
-      </Unit>
-      <Unit>
-        <Filename Value="unit9.pas"/>
-        <UnitName Value="ExtraAbilityFrame"/>
-        <EditorIndex Value="-1"/>
-        <CursorPos X="23"/>
-        <UsageCount Value="10"/>
-      </Unit>
-      <Unit>
-        <Filename Value="unit5.pas"/>
-        <UnitName Value="MeritsWindow"/>
-        <EditorIndex Value="-1"/>
-        <CursorPos X="18"/>
-        <UsageCount Value="10"/>
+        <TopLine Value="427"/>
+        <CursorPos Y="442"/>
+        <UsageCount Value="5"/>
       </Unit>
     </Units>
-    <JumpHistory HistoryIndex="7">
+    <JumpHistory HistoryIndex="8">
       <Position>
-        <Filename Value="mainwindow.pas"/>
-        <Caret Line="8" Column="26"/>
+        <Filename Value="descriptions.pas"/>
+        <Caret Line="1167" Column="14" TopLine="1147"/>
+      </Position>
+      <Position>
+        <Filename Value="descriptions.pas"/>
+        <Caret Line="1734" Column="58" TopLine="1717"/>
+      </Position>
+      <Position>
+        <Filename Value="descriptions.pas"/>
+        <Caret Line="1753" Column="17" TopLine="1730"/>
+      </Position>
+      <Position>
+        <Filename Value="descriptions.pas"/>
+        <Caret Line="1741" Column="52" TopLine="1726"/>
+      </Position>
+      <Position>
+        <Filename Value="descriptions.pas"/>
+        <Caret Line="1750" Column="62" TopLine="1735"/>
+      </Position>
+      <Position>
+        <Filename Value="descriptions.pas"/>
+        <Caret Line="1751" Column="82" TopLine="1725"/>
       </Position>
       <Position>
         <Filename Value="mainwindow.pas"/>
-        <Caret Line="1152" Column="32" TopLine="1094"/>
+        <Caret Line="465" Column="54" TopLine="453"/>
       </Position>
       <Position>
-        <Filename Value="project1.lpr"/>
-        <Caret Line="24" Column="9" TopLine="8"/>
+        <Filename Value="mainwindow.pas"/>
+        <Caret Line="1043" Column="65" TopLine="1034"/>
       </Position>
       <Position>
-        <Filename Value="project1.lpr"/>
-        <Caret Line="19" Column="32"/>
-      </Position>
-      <Position>
-        <Filename Value="project1.lpr"/>
-        <Caret Line="23" Column="20" TopLine="8"/>
-      </Position>
-      <Position>
-        <Filename Value="project1.lpr"/>
-        <Caret Line="17" Column="15" TopLine="14"/>
-      </Position>
-      <Position>
-        <Filename Value="project1.lpr"/>
-        <Caret Line="32" Column="16" TopLine="14"/>
-      </Position>
-      <Position>
-        <Filename Value="disciplineswindow.pas"/>
-        <Caret Line="9" Column="25"/>
+        <Filename Value="mainwindow.pas"/>
+        <Caret Line="482" Column="44" TopLine="469"/>
       </Position>
     </JumpHistory>
     <RunParams>
       <FormatVersion Value="2"/>
-      <Modes ActiveMode=""/>
+      <Modes ActiveMode="default">
+        <Mode Name="default"/>
+      </Modes>
     </RunParams>
     <HistoryLists>
       <List Name="LaunchingApplication" Type="File" Count="1">
         <Item1 Value="C:\Windows\system32\cmd.exe /C ${TargetCmdLine}"/>
+      </List>
+      <List Name="CommandLineParameters" Count="1">
+        <Item1 Value="--lang en"/>
       </List>
     </HistoryLists>
   </ProjectSession>

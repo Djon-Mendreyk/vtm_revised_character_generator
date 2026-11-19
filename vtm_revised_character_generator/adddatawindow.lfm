@@ -22,7 +22,6 @@ object ExtraLine: TExtraLine
     Top = 48
     Width = 180
     AutoFill = True
-    Caption = ' '
     ChildSizing.LeftRightSpacing = 6
     ChildSizing.TopBottomSpacing = 6
     ChildSizing.EnlargeHorizontal = crsHomogenousChildResize
@@ -77,16 +76,16 @@ object ExtraLine: TExtraLine
     Left = 74
     Height = 20
     Top = 50
-    Width = 139
-    Caption = 'Модификатор слож.'
+    Width = 138
+    Caption = 'Diffpool Modificator'
     Visible = False
   end
   object Label2: TLabel
     Left = 74
     Height = 20
     Top = 91
-    Width = 141
-    Caption = 'Модификатор кубов'
+    Width = 143
+    Caption = 'Dicepool Modificator'
     Visible = False
   end
   object ComboBox1: TComboBox
@@ -95,12 +94,11 @@ object ExtraLine: TExtraLine
     Top = 48
     Width = 168
     ItemHeight = 20
-    ItemIndex = 0
     Items.Strings = (
       ''
-      'Достоинство'
-      'Недостаток'
-      'Психоз'
+      'Merit'
+      'Flaw'
+      'Psyhosis'
     )
     ReadOnly = True
     TabOrder = 5

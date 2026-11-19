@@ -5,14 +5,21 @@ unit PsyhosesWindow;
 interface
 
 uses
-  Classes, SysUtils, Forms, Controls, Graphics, Dialogs, StdCtrls,
-  ComCtrls, Descriptions, CharacterData;
+  Classes, SysUtils, Forms, Controls, Dialogs, StdCtrls, ComCtrls,
+  Descriptions, CharacterData, DefaultTranslator, LCLTranslator, Generics.Collections;
 
 type
+  TDerangementBlock = record
+    DifficultyEffect, DicepoolEffect: integer;
+  end;
 
-  { TPsychoses }
+type
+  TDerangementsData = specialize TDictionary<string, TDerangementBlock>;
 
-  TPsychoses = class(TForm)
+type
+  { TDerangements }
+
+  TDerangements = class(TForm)
     Button1: TButton;
     Label1: TLabel;
     Memo1: TMemo;
@@ -20,29 +27,65 @@ type
     procedure Button1Click(Sender: TObject);
     procedure TreeView1Change(Sender: TObject; Node: TTreeNode);
   private
-    function Psychos: Merit;
+    function Derangement: Merit;
   public
-    property PsychosesPlayer: Merit read Psychos;
+    property DerangementPlayer: Merit read Derangement;
   end;
 
-function GetPsychoses: Merit;
+function GetDerangement: Merit;
+procedure MerBlock(Name: string; InpDifficulty: integer = 0; InpDicepool: integer = 0);
+procedure DerangementsDictionaryFill;
+procedure DerangementsDictionaryFree;
+
+const
+  DerangementsList: array of TTreeList = ((Name: @BackgroundType_Common;
+    List: (@Derangement_ObsessiveCompulsive, @Derangement_MultiplePersonalities,
+    @Derangement_Schizophrenia, @Derangement_Paranoia, @Derangement_Megalomania,
+    @Derangement_Bulimia, @Derangement_Hysteria, @Derangement_ManicDepression,
+    @Derangement_Fugue, @Derangement_SanguinaryAnimism)), (Name: @BackgroundType_Sabbat;
+    List: (@Derangement_Berserk, @Derangement_Bloodweats, @Derangement_Gluttony,
+    @Derangement_Overcompensation, @Derangement_Phobia)), (Name: @Clan_Malkavian;
+    List: (@Derangement_Desensitization, @Derangement_DisassociativeBloodSpending,
+    @Derangement_Masochism, @Derangement_MemoryLapses,
+    @Derangement_PowerObjectFixation, @Derangement_Regression,
+    @Derangement_SelfAnnihilationImpulse, @Derangement_Synesthesia)),
+    (Name: @Clan_Tremere;
+    List: (@Derangement_HierarchicalSociologyDisorder,
+    @Derangement_SanguinaryCryptophagy, @Derangement_ThaumaturgicalGlossolalia)), (
+    Name: @Clan_Tzimisce; List: (@Derangement_Agoraphobia,
+    @Derangement_AcuteSanguinaryAversion)), (Name: @BackgroundType_Ghouls;
+    List: (@Derangement_Histrionics, @Derangement_PostTraumaticStressDisorder,
+    @Derangement_AnimalisticHysteria, @Derangement_SelfdefeatingPersonalityDisorder,
+    @Derangement_DependentPersonalityDisorder)), (Name: @Clan_Ravnos;
+    List: (@Derangement_DissociativePerceptionsSyndrome)));
 
 var
-  Psychoses: TPsychoses;
+  Derangements: TDerangements;
+  i, j: integer;
+  DerangementsData: TDerangementsData;
+  SelectedDerangement: TDerangementBlock;
 
 implementation
 
-function GetPsychoses: Merit;
+function GetDerangement: Merit;
 begin
-  with TPsychoses.Create(Application) do
+  with TDerangements.Create(Application) do
     // Создание экземпляра формы.
   try    // Установка начального значения.
+    for i := 0 to High(DerangementsList) do
+    begin
+      TreeView1.Items.Add(nil, string(DerangementsList[i].Name^));
+      for j := 0 to High(DerangementsList[i].List) do
+        TreeView1.Items.AddChild(TreeView1.Items.FindNodeWithText(
+          string(DerangementsList[i].Name^)), string(DerangementsList[i].List[j]^));
+    end;
     TreeView1.FullCollapse;
+    TreeView1.AlphaSort;
     ShowModal;
     // Вывод формы на экран в модальном режиме.
     if ModalResult = mrOk then
       // Если форма закрыта нажатием кнопки, подтверждающей изменения,
-      Result := PsychosesPlayer;
+      Result := DerangementPlayer;
     // возвращаем изменённое значение.
   finally
     Free;
@@ -51,62 +94,99 @@ begin
 end;
 {$R *.lfm}
 
-{ TPsychoses }
+{ TDerangements }
 
-procedure TPsychoses.Button1Click(Sender: TObject);
+procedure TDerangements.Button1Click(Sender: TObject);
 begin
   if Label1.Caption <> '' then ModalResult := mrOk
   else
-    ShowMessage('Выберите свойство.');
+    ShowMessage(SelectItem);
 end;
 
-procedure TPsychoses.TreeView1Change(Sender: TObject; Node: TTreeNode);
+procedure TDerangements.TreeView1Change(Sender: TObject; Node: TTreeNode);
 begin
   if Node.Parent = nil then
     Label1.Caption := ''
   else
-  begin
     Label1.Caption := Node.Text;
-  end;
-  GetMemoText(Memo1, Label1.Caption);
+  if DerangementsData.ContainsKey(Label1.Caption) = True then
+    SelectedDerangement := DerangementsData[Label1.Caption];
+  GetMemoText(Memo1, Label1.Caption, 1);
 end;
 
-function TPsychoses.Psychos: Merit;
+function TDerangements.Derangement: Merit;
 begin
   with Result do
   begin
-    case Label1.Caption of//Модификатор сложности
-      'Маниакально-депрессивный психоз',
-      'Острое отвращение к крови',
-      'Паранойя', 'Дезориентация (Стремительность)':
-        Effect.MeritDifficultyEffect := 1;
-      'Десенсибилизация', 'Впадение в детство',
-      'Берсерк', 'Синестезия': Effect.MeritDifficultyEffect := 2;
-      'Истерические расстройства личности',
-      'Животная истерия',
-      'Эмпатическая слепота (Доминирование)',
-      'Бессознательное чтение мыслей (Прорицание)':
-        Effect.MeritDifficultyEffect := 3;
-      'Недостаточный инстинкт самосохранения (Стойкость)':
-        Effect.MeritDifficultyEffect := -2;
-      else
-        Effect.MeritDifficultyEffect := 0;
-    end;
-    case Label1.Caption of//Модификатор кубов
-      'Мегаломания': Effect.MeritDicepoolEffect := 1;
-      'Десенсибилизация': Effect.MeritDicepoolEffect := -1;
-      'Шизофрения': Effect.MeritDicepoolEffect := -3
-      else
-        Effect.MeritDicepoolEffect := 0;
-    end;
+    Effect.MeritDicepoolEffect := SelectedDerangement.DicepoolEffect;
+    Effect.MeritDifficultyEffect := SelectedDerangement.DifficultyEffect;
     Effect.DaredevilRemoveOne := False;
     Effect.ExtraHealth := False;
     Rating := 0;
-    MeritType := 'Психоз';
+    MeritType := MeritType_Derangement;
     CanBeActivated := boolean(Effect.MeritDifficultyEffect) or
       boolean(Effect.MeritDicepoolEffect);
     Name := Label1.Caption;
   end;
+end;
+
+procedure MerBlock(Name: string; InpDifficulty: integer = 0; InpDicepool: integer = 0);
+var
+  temp: TDerangementBlock;
+begin
+  with temp do
+  begin
+    DifficultyEffect := InpDifficulty;
+    DicepoolEffect := InpDicepool;
+  end;
+  DerangementsData.Add(Name, temp);
+end;
+
+procedure DerangementsDictionaryFill;
+begin
+  DerangementsData := TDerangementsData.Create;
+  MerBlock(Derangement_ObsessiveCompulsive);
+  MerBlock(Derangement_MultiplePersonalities);
+  MerBlock(Derangement_Schizophrenia, 0, -3);
+  MerBlock(Derangement_Paranoia, 1);
+  MerBlock(Derangement_Megalomania, 0, 1);
+  MerBlock(Derangement_Bulimia);
+  MerBlock(Derangement_Hysteria);
+  MerBlock(Derangement_ManicDepression, 1);
+  MerBlock(Derangement_Fugue);
+  MerBlock(Derangement_SanguinaryAnimism);
+  MerBlock(Derangement_Berserk, 2);
+  MerBlock(Derangement_Bloodweats);
+  MerBlock(Derangement_Gluttony);
+  MerBlock(Derangement_Overcompensation);
+  MerBlock(Derangement_Phobia);
+  MerBlock(Derangement_Desensitization, 2, 1);
+  MerBlock(Derangement_DisassociativeBloodSpending);
+  MerBlock(Derangement_Masochism);
+  MerBlock(Derangement_MemoryLapses);
+  MerBlock(Derangement_PowerObjectFixation);
+  MerBlock(Derangement_Regression, 2);
+  MerBlock(Derangement_SelfAnnihilationImpulse);
+  MerBlock(Derangement_Synesthesia, 2);
+  MerBlock(Derangement_HierarchicalSociologyDisorder);
+  MerBlock(Derangement_SanguinaryCryptophagy);
+  MerBlock(Derangement_ThaumaturgicalGlossolalia);
+  MerBlock(Derangement_Histrionics, 3);
+  MerBlock(Derangement_PostTraumaticStressDisorder);
+  MerBlock(Derangement_Agoraphobia);
+  MerBlock(Derangement_AcuteSanguinaryAversion, 1);
+  MerBlock(Derangement_AnimalisticHysteria, 3);
+  MerBlock(Derangement_SelfdefeatingPersonalityDisorder);
+  MerBlock(Derangement_DependentPersonalityDisorder);
+  MerBlock(Derangement_DissociativePerceptionsSyndrome);
+  {
+  MerBlock(Derangement_);
+  }
+end;
+
+procedure DerangementsDictionaryFree;
+begin
+  DerangementsData.Free;
 end;
 
 end.

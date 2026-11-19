@@ -1,0 +1,14 @@
+{"version":1,"strings":[
+{"hash":117273651,"name":"tvtmdosned.caption","sourcebytes":[77,101,114,105,116,115,32,97,110,100,32,70,108,97,119,115],"value":"Merits and Flaws"},
+{"hash":18340,"name":"tvtmdosned.button1.caption","sourcebytes":[65,100,100],"value":"Add"},
+{"hash":136864487,"name":"tvtmdosned.label2.caption","sourcebytes":[77,101,114,105,116,32,47,32,70,108,97,119],"value":"Merit / Flaw"},
+{"hash":49,"name":"tvtmdosned.radiobutton1.caption","sourcebytes":[49],"value":"1"},
+{"hash":183199511,"name":"tvtmdosned.label1.caption","sourcebytes":[67,104,111,111,115,101,32,77,101,114,105,116,32,111,114,32,70,108,97,119],"value":"Choose Merit or Flaw"},
+{"hash":50,"name":"tvtmdosned.radiobutton2.caption","sourcebytes":[50],"value":"2"},
+{"hash":51,"name":"tvtmdosned.radiobutton3.caption","sourcebytes":[51],"value":"3"},
+{"hash":52,"name":"tvtmdosned.radiobutton4.caption","sourcebytes":[52],"value":"4"},
+{"hash":53,"name":"tvtmdosned.radiobutton5.caption","sourcebytes":[53],"value":"5"},
+{"hash":137187918,"name":"tvtmdosned.label3.caption","sourcebytes":[78,111,116,101,58,32,97,99,99,111,114,100,105,110,103,32,116,111,32,116,104,101,32,114,117,108,101,115,32,121,111,117,32,99,97,110,32,103,101,116,13,10,102,114,111,109,32,102,108,97,119,115,32,97,32,109,97,120,105,109,117,109,32,111,102,32,55,32,112,111,105,110,116,115,46],"value":"Note: according to the rules you can get\r\nfrom flaws a maximum of 7 points."},
+{"hash":54,"name":"tvtmdosned.radiobutton6.caption","sourcebytes":[54],"value":"6"},
+{"hash":55,"name":"tvtmdosned.radiobutton7.caption","sourcebytes":[55],"value":"7"}
+]}

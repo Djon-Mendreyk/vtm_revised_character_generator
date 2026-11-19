@@ -5,8 +5,8 @@ unit NatureWindow;
 interface
 
 uses
-  Classes, SysUtils, Forms, Controls, ExtCtrls,
-  Buttons, StdCtrls, ComCtrls, Descriptions;
+  Classes, SysUtils, Forms, Controls, ExtCtrls, Dialogs, Buttons,
+  StdCtrls, ComCtrls, Descriptions, DefaultTranslator, LCLTranslator;
 
 type
 
@@ -28,8 +28,29 @@ type
 
 function Nat: string;
 
+const
+  NatureList: array of TTreeList = ((Name: @BackgroundType_Common;
+    List: (@Archetype_Architect, @Archetype_Autocrat, @Archetype_Conformist,
+    @Archetype_Director, @Archetype_Judge, @Archetype_Masochist,
+    @Archetype_Pedagogue, @Archetype_Traditionalist, @Archetype_Trickster,
+    @Archetype_Monster, @Archetype_Child, @Archetype_Fanatic,
+    @Archetype_Perfectionist, @Archetype_Survivor, @Archetype_BonVivant,
+    @Archetype_Bravo, @Archetype_Caregiver, @Archetype_Celebrant,
+    @Archetype_Competitor, @Archetype_Conniver, @Archetype_Curmudgeon,
+    @Archetype_Deviant, @Archetype_Gallant, @Archetype_Loner,
+    @Archetype_Martyr, @Archetype_Penitent, @Archetype_Rebel,
+    @Archetype_Rogue, @Archetype_ThrillSeeker, @Archetype_Visionary)),
+    (Name: @BackgroundType_Camarilla;
+    List: (@Archetype_Dabbler, @Archetype_Soldier, @Archetype_Idealist,
+    @Archetype_Scientist)),
+    (Name: @BackgroundType_Sabbat;
+    List: (@Archetype_Capitalist, @Archetype_Chameleon, @Archetype_CreepShow,
+    @Archetype_Enigma, @Archetype_EyeoftheStorm, @Archetype_Guru,
+    @Archetype_Sadist, @Archetype_Sociopath)));
+
 var
   VTMNature: TVTMNature;
+  i, j: integer;
 
 implementation
 
@@ -38,7 +59,15 @@ begin
   with TVTMNature.Create(Application) do
     // Создание экземпляра формы.
   try    // Установка начального значения.
+    for i := 0 to High(NatureList) do
+    begin
+      TreeView1.Items.Add(nil, string(NatureList[i].Name^));
+      for j := 0 to High(NatureList[i].List) do
+        TreeView1.Items.AddChild(TreeView1.Items.FindNodeWithText(
+          string(NatureList[i].Name^)), string(NatureList[i].List[j]^));
+    end;
     TreeView1.FullCollapse;
+    TreeView1.AlphaSort;
     ShowModal;
     // Вывод формы на экран в модальном режиме.
     if ModalResult = mrOk then
@@ -62,7 +91,9 @@ end;
 
 procedure TVTMNature.Button1Click(Sender: TObject);
 begin
-  if label1.Caption <> '' then ModalResult := mrOk;
+  if label1.Caption <> '' then ModalResult := mrOk
+  else
+    ShowMessage(SelectItem);
 end;
 
 procedure TVTMNature.TreeView1Change(Sender: TObject; Node: TTreeNode);
@@ -73,7 +104,7 @@ begin
   begin
     Label1.Caption := Node.Text;
   end;
-  GetMemoText(Memo1, Label1.Caption);
+  GetMemoText(Memo1, Label1.Caption, 4);
 end;
 
 end.

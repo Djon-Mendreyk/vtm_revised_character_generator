@@ -1,0 +1,5 @@
+{"version":1,"strings":[
+{"hash":249487011,"name":"tbackground.caption","sourcebytes":[66,97,99,107,103,114,111,117,110,100,115],"value":"Backgrounds"},
+{"hash":135988533,"name":"tbackground.label1.caption","sourcebytes":[208,151,208,189,208,176,209,135,208,181,208,189,208,184,208,181],"value":"\u0417\u043D\u0430\u0447\u0435\u043D\u0438\u0435"},
+{"hash":34942108,"name":"tbackground.button1.caption","sourcebytes":[208,146,209,139,208,177,209,128,208,176,209,130,209,140],"value":"\u0412\u044B\u0431\u0440\u0430\u0442\u044C"}
+]}

@@ -14,9 +14,14 @@
       </XPManifest>
       <Icon Value="0"/>
     </General>
+    <i18n>
+      <EnableI18N Value="True"/>
+      <OutDir Value="languages"/>
+    </i18n>
     <VersionInfo>
       <UseVersionInfo Value="True"/>
       <MajorVersionNr Value="1"/>
+      <MinorVersionNr Value="1"/>
       <Language Value="0419"/>
     </VersionInfo>
     <BuildModes>
@@ -78,17 +83,17 @@
         <UnitName Value="MeritsWindow"/>
       </Unit>
       <Unit>
-        <Filename Value="backgroupswindow.pas"/>
+        <Filename Value="backgroundswindow.pas"/>
         <IsPartOfProject Value="True"/>
-        <ComponentName Value="VTMBiography"/>
+        <ComponentName Value="Background"/>
         <HasResources Value="True"/>
         <ResourceBaseClass Value="Form"/>
-        <UnitName Value="BackGroupsWindow"/>
+        <UnitName Value="BackgroundsWindow"/>
       </Unit>
       <Unit>
         <Filename Value="psyhoseswindow.pas"/>
         <IsPartOfProject Value="True"/>
-        <ComponentName Value="Psychoses"/>
+        <ComponentName Value="Derangements"/>
         <HasResources Value="True"/>
         <ResourceBaseClass Value="Form"/>
         <UnitName Value="PsyhosesWindow"/>
@@ -139,6 +144,7 @@
       <Optimizations>
         <OptimizationLevel Value="4"/>
       </Optimizations>
+      <SmallerCode Value="True"/>
     </CodeGeneration>
     <Linking>
       <Debugging>
@@ -151,6 +157,11 @@
         </Win32>
       </Options>
     </Linking>
+    <Other>
+      <Verbosity>
+        <ShowDebugInfo Value="True"/>
+      </Verbosity>
+    </Other>
   </CompilerOptions>
   <Debugging>
     <Exceptions>

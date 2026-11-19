@@ -15,7 +15,7 @@ uses
   NatureWindow,
   DisciplinesWindow,
   MeritsWindow,
-  BackGroupsWindow,
+  BackgroundsWindow,
   PsyhosesWindow,
   Descriptions,
   lazcontrols,
@@ -36,7 +36,7 @@ begin
   Application.CreateForm(TVTMNature, VTMNature);
   Application.CreateForm(TVTMDisciplines, VTMDisciplines);
   Application.CreateForm(TVTMDosNed, VTMDosNed);
-  Application.CreateForm(TVTMBiography, VTMBiography);
-  Application.CreateForm(TPsychoses, Psychoses);
+  Application.CreateForm(TDerangements, Derangements);
+  Application.CreateForm(TExtraLine, ExtraLine);
   Application.Run;
 end.

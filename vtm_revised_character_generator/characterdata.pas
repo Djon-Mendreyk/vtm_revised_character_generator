@@ -29,7 +29,7 @@ type
   end;
 
   TCharacterData = record
-    CharacterName, PlayerName, ChronicleName, Clan, Concept, Nature, Mask: string;
+    CharacterName, PlayerName, ChronicleName, Clan, Concept, Nature, Demeanor: string;
     Experience, Strenght, Dexterity, Stamina, Charisma, Manipulation,
     Appearance, Perception, Intellegence, Wits, Alertness, Athletics,
     Brawl, Dodge, Empathy, Expression, Intimidation, Leadership, Streetwise,

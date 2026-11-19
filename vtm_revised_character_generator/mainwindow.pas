@@ -6,9 +6,12 @@ interface
 
 uses
   Classes, SysUtils, Forms, Controls, Graphics, Dialogs, ExtCtrls, Menus,
-  StdCtrls, Buttons, ComCtrls, Grids, ActnList, Spin, Interfaces, NatureWindow, DisciplinesWindow,
-  AddDataWindow, MeritsWindow, BackGroupsWindow, PsyhosesWindow, Descriptions, ExtraAbilityFrame,
-  CharacterData, PointValue, LazUTF8, LazNumEdit, fpjson, jsonparser, jsonscanner, Math;
+  StdCtrls, Buttons, ComCtrls, Grids, ActnList, Spin, Interfaces,
+  NatureWindow, DisciplinesWindow,
+  AddDataWindow, MeritsWindow, BackgroundsWindow, PsyhosesWindow,
+  Descriptions, ExtraAbilityFrame,
+  CharacterData, PointValue, LazUTF8, LazNumEdit, fpjson, jsonparser,
+  jsonscanner, Math, DefaultTranslator, LCLTranslator;
 
 type
 
@@ -83,6 +86,7 @@ type
     CheckGroup8: TPointValue;
     CheckGroup9: TPointValue;
     ComboBox1: TComboBox;
+    ComboBox2: TComboBox;
     Edit6: TEdit;
     Edit2: TEdit;
     Edit5: TEdit;
@@ -154,7 +158,6 @@ type
     Label9: TLabel;
     LazIntegerEdit1: TLazIntegerEdit;
     Memo1: TMemo;
-    Memo3: TMemo;
     MenuItem1: TMenuItem;
     MenuItem2: TMenuItem;
     OpenDialog1: TOpenDialog;
@@ -187,6 +190,7 @@ type
     procedure Button6Click(Sender: TObject);
     procedure CheckBox2Change(Sender: TObject);
     procedure CheckGroup1ItemClick(Sender: TObject; Index: integer);
+    procedure ComboBox2Change(Sender: TObject);
     procedure FormClose(Sender: TObject; var CloseAction: TCloseAction);
     procedure FormCreate(Sender: TObject);
     procedure Label1Click(Sender: TObject);
@@ -199,7 +203,7 @@ type
     procedure StringGrid1DblClick(Sender: TObject);
     procedure StringGrid2SelectCell(Sender: TObject; aCol, aRow: integer;
       var CanSelect: boolean);
-    procedure Memo2Text(Item: string);
+    procedure Memo2Text(Item: string; TypeData: byte);
     procedure GridUpdate(namegrid: integer = 0);
     procedure NewExtraAbility(AbilityType: string; AddToData: boolean = True);
     procedure NameEdit(Sender: TObject);
@@ -216,7 +220,6 @@ type
   end;
 
 const
-  POS = 'Достоинство';
   FieldsName: array of string =
     ('Strenght', 'Dexterity', 'Stamina', 'Charisma', 'Manipulation',
     'Appearance', 'Perception', 'Intellegence', 'Wits', 'Alertness',
@@ -229,8 +232,28 @@ const
     'Courage', 'HumanityPath', 'WillpowerMax', 'Willpower', 'Bloodpool',
     'Damage', 'AggravatedDamage');
   TextFieldsName: array of string =
-    ('CharacterName', 'Nature', 'Mask', 'PlayerName', 'Concept',
+    ('CharacterName', 'Nature', 'Demeanor', 'PlayerName', 'Concept',
     'ChronicleName', 'Clan');
+  TalentList: array of pointer =
+    (@Ability_FortuneTelling, @Ability_MalkavianTime, @Ability_Style,
+    @Ability_Instruction, @Ability_Masquerade, @Ability_Mimicry,
+    @Ability_Throwing, @Ability_Ventriloquism, @Ability_Intrigue,
+    @Ability_Panhandling, @Ability_Search, @Ability_Diplomacy,
+    @Ability_Haggling, @Ability_Intuition, @Ability_Grace,
+    @Ability_Interrogation, @Ability_Scrounging, @Ability_Hobby_Talent);
+  SkillList: array of pointer =
+    (@Ability_Camouflage, @Ability_Acrobatics, @Ability_BodyAlteration,
+    @Ability_Archery, @Ability_Disguise, @Ability_FireDancing,
+    @Ability_Herbalism, @Ability_LipReading, @Ability_Meditation,
+    @Ability_Piloting, @Ability_Ride, @Ability_SleightofHand,
+    @Ability_Demolitions, @Ability_Hunting, @Ability_ProfessionalSkill);
+  KnowledgeList: array of pointer =
+    (@Ability_AreaKnowledge, @Ability_Knowledge, @Ability_Bureaucracy,
+    @Ability_CitySecrets, @Ability_ClanKnowledge, @Ability_LoreCamarilla,
+    @Ability_LoreSabbat, @Ability_LoreBlackHand, @Ability_LoreSewer,
+    @Ability_Enigmas, @Ability_Cryptography, @Ability_History,
+    @Ability_Psychology, @Ability_ComputerHacking, @Ability_Economics,
+    @Ability_Research, @Ability_ExpertKnowledge, @Ability_LoreUnderworld);
 
 var
   Main: TMain;
@@ -247,6 +270,8 @@ var
   GridList: array[1..3] of TStringGrid;
   EditList: array[1..7] of TComponent;
   Character: TCharacterData;
+  FileStrings: TStringList;
+
 
 implementation
 
@@ -254,9 +279,9 @@ implementation
 
 { TMain }
 
-procedure TMain.Memo2Text(Item: string);
+procedure TMain.Memo2Text(Item: string; TypeData: byte);
 begin
-  GetMemoText(Memo1, Item);
+  GetMemoText(Memo1, Item, TypeData);
 end;
 
 procedure TMain.SetValue(NameVar: string; Value: variant);
@@ -312,7 +337,7 @@ begin
     'AggravatedDamage': Character.AggravatedDamage := Value;
     'CharacterName': Character.CharacterName := Value;
     'Nature': Character.Nature := Value;
-    'Mask': Character.Mask := Value;
+    'Demeanor': Character.Demeanor := Value;
     'PlayerName': Character.PlayerName := Value;
     'Concept': Character.Concept := Value;
     'ChronicleName': Character.ChronicleName := Value;
@@ -376,7 +401,7 @@ begin
     'AggravatedDamage': Result := Character.AggravatedDamage;
     'CharacterName': Result := Character.CharacterName;
     'Nature': Result := Character.Nature;
-    'Mask': Result := Character.Mask;
+    'Demeanor': Result := Character.Demeanor;
     'PlayerName': Result := Character.PlayerName;
     'Concept': Result := Character.Concept;
     'ChronicleName': Result := Character.ChronicleName;
@@ -387,14 +412,15 @@ begin
   end;
 end;
 
-procedure TMain.StringGrid2SelectCell(Sender: TObject;//Выделение строки
+procedure TMain.StringGrid2SelectCell(Sender: TObject;//Select line
   aCol, aRow: integer; var CanSelect: boolean);
 begin
   gl[(Sender as TStringGrid).tag] := aRow;
-  Memo2Text((Sender as TStringGrid).Cells[1, aRow]);
+  Memo2Text((Sender as TStringGrid).Cells[1, aRow].Split('(')[0],
+    byte((Sender as TStringGrid).tag));
 end;
 
-procedure TMain.Button1Click(Sender: TObject);//Натура и маска
+procedure TMain.Button1Click(Sender: TObject);//Nature
 begin
   line := Nat;
   if line <> '' then if (Sender as TButton).tag = 1 then Edit2.Text := line
@@ -402,21 +428,16 @@ begin
       Edit3.Text := line;
 end;
 
-procedure TMain.Button10Click(Sender: TObject);//Экспорт листа
+procedure TMain.Button10Click(Sender: TObject);//Sheet Export
 const
   varDOSNEDlist: array of
-    string = ('Проклятие', 'Плохое зрение',
-    'Долг признательности', 'Враг', 'Стигматы',
-    'Лицо в шрамах', 'Одержимость внешним видом',
-    'Жертва инцеста', 'Зависимость от магии',
-    'Чутьё на вампиров', 'Долг', 'Домен',
-    'Кровавая охота', 'Должность',
-    'Открытая рана', 'Дары Обязанности',
-    'Долг Обязанности', 'Просвещенный',
-    'Жажда смерти', 'Брошенный любовник',
-    'Владения', 'Любовник',
-    'Могущественный потомок',
-    'Тщеславие');
+    Pointer = (@Merit_BadSight, @Merit_DebtofGratitude, @Merit_Enemy,
+    @Merit_Cursed, @Merit_Stigmata, @Merit_Scarface, @Merit_Inbred,
+    @Merit_MagicalAddict, @Merit_PerceiveVampires, @Merit_DebtofGratitude,
+    @Merit_Domain, @Merit_BloodHunted, @Merit_HolderofOffice,
+    @Merit_OpenWound, @Merit_PrestationDebt, @Merit_PrestationDebt,
+    @Merit_Enlightened, @Merit_DeathWish, @Merit_JiltedParamour,
+    @Merit_Paramour, @Merit_PowerfulChilde, @Merit_Holdings, @Merit_Vainglorious);
 var
   col, row: integer;
   morehealth, varDOSNED: boolean;
@@ -425,67 +446,68 @@ begin
   morehealth := False;
   if Edit1.Text <> '' then SaveDialog1.FileName := Edit1.Text
   else
-    SaveDialog1.FileName := 'Лист VTM';
+    SaveDialog1.FileName := 'VTM Sheet';
   if SaveDialog1.Execute then
   begin
     Image2.Canvas.Brush.Style := bsClear;
     Image2.Canvas.Font.Size := 12;
-    Image2.Canvas.TextOut(190, 195, Edit1.Text);//Имя персонажа
-    Image2.Canvas.TextOut(430, 245, ComboBox1.Text);//Клан
-    Image2.Canvas.TextOut(430, 195, Edit2.Text);//Натура
-    Image2.Canvas.TextOut(430, 220, Edit3.Text);//Маска
-    Image2.Canvas.TextOut(190, 220, Edit4.Text);//Игрок
-    Image2.Canvas.TextOut(700, 245, Edit5.Text);//Концепт
-    Image2.Canvas.TextOut(620, 1210, IntToStr(LazIntegerEdit1.Value));//Опыт
-    Image2.Canvas.TextOut(190, 245, Edit6.Text);//Хроника
+    Image2.Canvas.TextOut(190, 195, Edit1.Text);//Character name
+    Image2.Canvas.TextOut(430, 245, ComboBox1.Text);//Clan
+    Image2.Canvas.TextOut(430, 195, Edit2.Text);//Nature
+    Image2.Canvas.TextOut(430, 220, Edit3.Text);//Demeanor
+    Image2.Canvas.TextOut(190, 220, Edit4.Text);//Player
+    Image2.Canvas.TextOut(700, 245, Edit5.Text);//Concept
+    Image2.Canvas.TextOut(620, 1210, IntToStr(LazIntegerEdit1.Value));//Exp
+    Image2.Canvas.TextOut(190, 245, Edit6.Text);//Chonicle
     for i := Low(Character.Merits) to High(Character.Merits) do
-    begin//Таблица дос/нед
+    begin//Merits
       varDOSNED := False;
       for j := Low(varDOSNEDlist) to High(varDOSNEDlist) do
-        if Character.Merits[i].Name = varDOSNEDlist[j] then
+        if Character.Merits[i].Name = string(varDOSNEDlist[j]^) then
         begin
           varDOSNED := True;
           Break;
         end;
       if varDOSNED = True then line :=
           Format('%s (%d)', [Character.Merits[i].Name, Character.Merits[i].Rating])
-      //Значение у дос/нед при наличии выбора
+      //if Merit has options
       else
-        case Character.Merits[i].Name of
-          'Кинфолк': line :=
-              Format('%s (%s)', [Character.Merits[i].Name,
-              Character.Merits[i].MeritType]);
-          //Тип Кинфолка
-          'Огромные размеры': begin
-            Image2.Canvas.Rectangle(806, 978, 817, 990);
-            line := Character.Merits[i].Name;
-            Image2.Canvas.TextOut(612, 977, 'Пустяк (доп)');
-            morehealth := True;
-          end;//Доп пункт здоровья
-          'Низкая чувствительность': begin
-            Image2.Canvas.Brush.Color := clWhite;
-            Image2.Canvas.FillRect(752, 1020, 785, 1135);
-            Image2.Canvas.Brush.Style := bsClear;
-            Image2.Canvas.TextOut(764, 1067, '-1');
-            Image2.Canvas.TextOut(764, 1090, '-1');
-            Image2.Canvas.TextOut(764, 1113, '-2');
-            line := Character.Merits[i].Name;
-          end;//Изменение штрафа урона
-          '14-е поколение', '15-е поколение': begin
-            line := Character.Merits[i].Name;
-            col := 13 - StrToInt(line.Split('-')[0]);
-          end;//14/15 поколения
-          else
-            line := Character.Merits[i].Name
-        end;
+      if Character.Merits[i].Name = Merit_Kinfolk then line :=//Kinfolk Merit or Flaw
+          Format('%s (%s)', [Character.Merits[i].Name,
+          Character.Merits[i].MeritType])
+      else if Character.Merits[i].Name = Merit_HugeSize then
+      begin//Extra HP
+        Image2.Canvas.Rectangle(806, 978, 817, 990);
+        line := Character.Merits[i].Name;
+        Image2.Canvas.TextOut(612, 977, HP_ExtraHP);
+        morehealth := True;
+      end
+      else if Character.Merits[i].Name = Merit_DeadenedNerves then
+      begin
+        Image2.Canvas.Brush.Color := clWhite;
+        Image2.Canvas.FillRect(752, 1020, 785, 1135);
+        Image2.Canvas.Brush.Style := bsClear;
+        Image2.Canvas.TextOut(764, 1067, '-1');
+        Image2.Canvas.TextOut(764, 1090, '-1');
+        Image2.Canvas.TextOut(764, 1113, '-2');
+        line := Character.Merits[i].Name;
+      end//Change HP decrease
+      else if (Character.Merits[i].Name = Merit_14thGeneration) or
+        (Character.Merits[i].Name = Merit_15thGeneration) then
+      begin
+        line := Character.Merits[i].Name;
+        col := 13 - StrToInt(line.Split('-')[0]);
+      end//14 or 15 Generation
+      else
+        line := Character.Merits[i].Name;
       if Image2.Canvas.TextWidth(line) >= 260 then
-      begin//Проверка на длину строки
+      begin//Line Length Check
         j := 12;
         while Image2.Canvas.TextWidth(line) > 260 do
         begin
           j := j - 1;
           Image2.Canvas.Font.Size := j;
-          //Уменьшение шрифта при превышении длины строки на листе
+          //Smaller font size if too long line
         end;
         Image2.Canvas.TextOut(82, 983 + 25 * (i), line);
         Image2.Canvas.Font.Size := 12;
@@ -494,19 +516,19 @@ begin
         Image2.Canvas.TextOut(82, 980 + 25 * (i), line);
     end;
     for i := Low(Character.Backgrounds) to High(Character.Backgrounds) do
-    begin//Таблица биографии
+    begin//Backgrounds
       Image2.Canvas.TextOut(90, 758 + 25 * i, Character.Backgrounds[i].Name);
-      if Character.Backgrounds[i].Name = 'Поколение' then
+      if Character.Backgrounds[i].Name = Background_Generation then
         col := Character.Backgrounds[i].Rating;
       if Character.Backgrounds[i].Rating > 5 then
         Image2.Canvas.TextOut(322, 758 + 25 * i,
           IntToStr(Character.Backgrounds[i].Rating));
     end;
-    if (ComboBox1.Text <> '') and (ComboBox1.Text <> 'Гуль') then
-      Image2.Canvas.TextOut(725, 195, (Format('%d-ое', [13 - col])));
-    //Поколение
+    if (ComboBox1.Text <> '') and (ComboBox1.Text <> BackgroundType_Ghouls) then
+      Image2.Canvas.TextOut(725, 195, string(13 - col));
+    //Generation
     for i := Low(Character.Disciplines) to High(Character.Disciplines) do
-    begin//Таблица дисциплин
+    begin//Disciplines
       Image2.Canvas.TextOut(347, 760 + 25 * i, Character.Disciplines[i].Name);
       if Character.Disciplines[i].Rating > 5 then
         Image2.Canvas.TextOut(347, 760 + 25 * i,
@@ -527,28 +549,28 @@ begin
             IntToStr(TPointValue(Fields[9 + i * 10 + j]).Value));
         end;
     Image2.Canvas.Brush.Color := clBlack;
-    //Нужно для рисования точек
+    //Dot paint
     for i := 0 to 8 do
-    begin//Атрибуты
+    begin//Attributes
       col := 260 + (i div 3) * 256;
       row := 350 + (i mod 3) * 22;
       PointPaint(col, row, TPointValue(Fields[i]).Value);
     end;
     for i := 0 to 2 do for j := 0 to 9 do
-      begin//Статы
+      begin//Abilities
         col := 262 + i * 256;
         row := 475 + 21 * j;
         PointPaint(col, row, TPointValue(Fields[9 + i * 10 + j]).Value, True);
       end;
     col := 773;
     for i := 0 to 2 do
-    begin//Добродеятельность
+    begin//Virtues
       row := 769 + i * 73;
       PointPaint(col, row, TPointValue(Fields[i + 39]).Value);
     end;
     col := 260;
     for i := Low(Character.Backgrounds) to min(High(Character.Backgrounds), 5) do
-    begin//Точки биографии
+    begin//Backgrounds Dots
       row := 770 + 24 * (i);
       if Character.Backgrounds[i].Rating > 0 then
         for j := 0 to min(Character.Backgrounds[i].Rating, 5) - 1 do
@@ -556,7 +578,7 @@ begin
     end;
     col := 516;
     for i := Low(Character.Disciplines) to min(High(Character.Disciplines), 5) do
-    begin//Точки дисциплин
+    begin//Disciplines Dots
       row := 770 + 24 * (i);
       if Character.Disciplines[i].Rating > 0 then
         for j := 0 to min(Character.Disciplines[i].Rating, 5) - 1 do
@@ -565,41 +587,38 @@ begin
     Image2.Canvas.Pen.Color := clRed;
     Image2.Canvas.Pen.Width := 3;
     for i := 0 to 9 do
-    begin//Сила воли и человечность
-      if CheckGroup43.Checked[i] = True then
-      begin//Человечность
+    begin//Will powers and Humanity
+      if Character.HumanityPath > i then
+      begin//Humanity
         Image2.Canvas.MoveTo(349 + i * 24, 1017);
         Image2.Canvas.LineTo(361 + i * 24, 1028);
       end;
-      if CheckGroup44.Checked[i] = True then
-      begin//Пост. сила воли
+      if Character.WillpowerMax > i then
+      begin//Constant Will
         Image2.Canvas.MoveTo(349 + i * 24, 1094);
         Image2.Canvas.LineTo(361 + i * 24, 1105);
       end
       else
         Image2.Canvas.FillRect(349 + i * 24, 1120, 361 + i * 24, 1133);
       if CheckBox1.Checked = True then
-        if CheckGroup45.Checked[i] = True then
-        begin//Вр. сила воли
+        if Character.Willpower > i then
+        begin//Temperary Will
           Image2.Canvas.MoveTo(349 + i * 24, 1120);
           Image2.Canvas.LineTo(361 + i * 24, 1133);
         end;
     end;
     if CheckBox1.Checked = True then
     begin
-      for i := 0 to 19 do
-      begin//Запас крови
-        if CheckGroup46.Checked[i] = True then
-        begin
-          Image2.Canvas.MoveTo(350 + ((i mod 10) * 24), 1194 + (i div 10) * 30);
-          Image2.Canvas.LineTo(360 + ((i mod 10) * 24), 1204 + (i div 10) * 30);
-        end;
+      for i := 0 to Character.Bloodpool - 1 do//BloodPool
+      begin
+        Image2.Canvas.MoveTo(350 + ((i mod 10) * 24), 1194 + (i div 10) * 30);
+        Image2.Canvas.LineTo(360 + ((i mod 10) * 24), 1204 + (i div 10) * 30);
       end;
       if morehealth = True then k := 1
       else
         k := 2;
       for i := k to 8 do
-      begin//Здоровье
+      begin//HP
         if i <= TPointValue(Fields[47]).Value then
         begin
           Image2.Canvas.MoveTo(806, 979 + (i - 1) * 22);
@@ -631,7 +650,7 @@ begin
       Image2.Canvas.ellipse(col + 12 * t, row, col + 13 + 12 * t, row + 13);
 end;
 
-procedure TMain.Button11Click(Sender: TObject);//Кнопка сброса
+procedure TMain.Button11Click(Sender: TObject);//Reset Button
 begin
   while ExtraAbilitys.Count <> 0 do
     ButtonDeleteClick(tframe0(ExtraAbilitys.Items[0]).Button1);
@@ -650,103 +669,102 @@ begin
   GridUpdate;
 end;
 
-procedure TMain.Button12Click(Sender: TObject);//Кнопка загрузки
+procedure TMain.Button12Click(Sender: TObject);//Load
 var
   JsonParser: TJSONParser;
 begin
+  FileStrings := TStringList.Create;
   if OpenDialog1.Execute then
-    memo3.Lines.LoadFromFile(opendialog1.FileName);
-  JsonParser := TJSONParser.Create(memo3.Text, DefaultOptions);
-  if Memo3.Text <> '' then
-  begin
-    Button11Click(Button11);
-    try
-      json := JsonParser.Parse as TJsonObject;
-      for i := 0 to 6 do SetValue(TextFieldsName[i], json.Get(TextFieldsName[i], ''));
-      for i := 0 to 47 do
-        SetValue(FieldsName[i], json.Get(FieldsName[i], 0));
-      if json.FindPath('Backgrounds').Count <> 0 then
-      begin
-        SetLength(Character.Backgrounds, json.FindPath('Backgrounds').Count);
-        for i := 0 to json.FindPath('Backgrounds').Count - 1 do
-          with Character.Backgrounds[i] do
-          begin
-            Name := json.FindPath('Backgrounds').Items[i].FindPath('Name').AsString;
-            Rating := json.FindPath('Backgrounds').Items[i].FindPath('Rating').AsInt64;
-          end;
-      end;
-      if json.FindPath('Disciplines').Count <> 0 then
-      begin
-        SetLength(Character.Disciplines, json.FindPath('Disciplines').Count);
-        for i := 0 to json.FindPath('Disciplines').Count - 1 do
-          with Character.Disciplines[i] do
-          begin
-            Name := json.FindPath('Disciplines').Items[i].FindPath('Name').AsString;
-            Rating := json.FindPath('Disciplines').Items[i].FindPath('Rating').AsInt64;
-          end;
-      end;
-      if json.FindPath('Merits').Count <> 0 then
-      begin
-        SetLength(Character.Merits, json.FindPath('Merits').Count);
-        for i := 0 to json.FindPath('Merits').Count - 1 do
-          with Character.Merits[i] do
-          begin
-            Name := json.FindPath('Merits').Items[i].FindPath('Name').AsString;
-            Rating := json.FindPath('Merits').Items[i].FindPath('Rating').AsInt64;
-            if json.FindPath('Merits').Items[i].FindPath('MeritType') = nil then
-              MeritType := 'Не указано'
-            else
-              MeritType := json.FindPath('Merits').Items[i].FindPath(
-                'MeritType').AsString;
-            CanBeActivated := json.FindPath('Merits').Items[i].FindPath(
-              'CanBeActivated').AsBoolean;
-            with Effect do
-            begin
-              MeritDifficultyEffect :=
-                json.FindPath('Merits').Items[i].FindPath(
-                'Effect').FindPath('MeritDifficultyEffect').AsInt64;
-              MeritDicepoolEffect :=
-                json.FindPath('Merits').Items[i].FindPath(
-                'Effect').FindPath('MeritDicepoolEffect').AsInt64;
-              DaredevilRemoveOne :=
-                json.FindPath('Merits').Items[i].FindPath(
-                'Effect').FindPath('DaredevilRemoveOne').AsBoolean;
-              ExtraHealth := json.FindPath('Merits').Items[i].FindPath(
-                'Effect').FindPath('ExtraHealth').AsBoolean;
-            end;
-          end;
-      end;
-      if json.FindPath('ExtraAbilitys') <> nil then
-        if json.FindPath('ExtraAbilitys').Count <> 0 then
+    FileStrings.LoadFromFile(OpenDialog1.FileName);
+  Button11Click(Button11);
+  try
+    JsonParser := TJSONParser.Create(FileStrings.Text, DefaultOptions);
+    json := JsonParser.Parse as TJsonObject;
+    for i := 0 to High(TextFieldsName) do
+      SetValue(TextFieldsName[i], json.Get(TextFieldsName[i], ''));
+    for i := 0 to High(FieldsName) do
+      SetValue(FieldsName[i], integer(json.Get(FieldsName[i])));
+    if json.FindPath('Backgrounds').Count <> 0 then
+    begin
+      SetLength(Character.Backgrounds, json.FindPath('Backgrounds').Count);
+      for i := 0 to json.FindPath('Backgrounds').Count - 1 do
+        with Character.Backgrounds[i] do
         begin
-          SetLength(Character.ExtraAbilitys, json.FindPath('ExtraAbilitys').Count);
-          for i := 0 to json.FindPath('ExtraAbilitys').Count - 1 do
-            with Character.ExtraAbilitys[i] do
-            begin
-              Name := json.FindPath('ExtraAbilitys').Items[j].FindPath('Name').AsString;
-              Rating := json.FindPath('ExtraAbilitys').Items[j].FindPath(
-                'Rating').AsInt64;
-              AbilityType := json.FindPath('ExtraAbilitys').Items[j].FindPath(
-                'AbilityType').AsString;
-            end;
+          Name := json.FindPath('Backgrounds').Items[i].FindPath('Name').AsString;
+          Rating := json.FindPath('Backgrounds').Items[i].FindPath('Rating').AsInt64;
         end;
-    finally
-      FreeAndNil(json);
-      FreeAndNil(JsonParser);
     end;
+    if json.FindPath('Disciplines').Count <> 0 then
+    begin
+      SetLength(Character.Disciplines, json.FindPath('Disciplines').Count);
+      for i := 0 to json.FindPath('Disciplines').Count - 1 do
+        with Character.Disciplines[i] do
+        begin
+          Name := json.FindPath('Disciplines').Items[i].FindPath('Name').AsString;
+          Rating := json.FindPath('Disciplines').Items[i].FindPath('Rating').AsInt64;
+        end;
+    end;
+    if json.FindPath('Merits').Count <> 0 then
+    begin
+      SetLength(Character.Merits, json.FindPath('Merits').Count);
+      for i := 0 to json.FindPath('Merits').Count - 1 do
+        with Character.Merits[i] do
+        begin
+          Name := json.FindPath('Merits').Items[i].FindPath('Name').AsString;
+          Rating := json.FindPath('Merits').Items[i].FindPath('Rating').AsInt64;
+          if json.FindPath('Merits').Items[i].FindPath('MeritType') = nil then
+            MeritType := 'Не указано'
+          else
+            MeritType := json.FindPath('Merits').Items[i].FindPath(
+              'MeritType').AsString;
+          CanBeActivated := json.FindPath('Merits').Items[i].FindPath(
+            'CanBeActivated').AsBoolean;
+          with Effect do
+          begin
+            MeritDifficultyEffect :=
+              json.FindPath('Merits').Items[i].FindPath(
+              'Effect').FindPath('MeritDifficultyEffect').AsInt64;
+            MeritDicepoolEffect :=
+              json.FindPath('Merits').Items[i].FindPath(
+              'Effect').FindPath('MeritDicepoolEffect').AsInt64;
+            DaredevilRemoveOne :=
+              json.FindPath('Merits').Items[i].FindPath(
+              'Effect').FindPath('DaredevilRemoveOne').AsBoolean;
+            ExtraHealth := json.FindPath('Merits').Items[i].FindPath(
+              'Effect').FindPath('ExtraHealth').AsBoolean;
+          end;
+        end;
+    end;
+    if json.FindPath('ExtraAbilitys') <> nil then
+      if json.FindPath('ExtraAbilitys').Count <> 0 then
+      begin
+        SetLength(Character.ExtraAbilitys, json.FindPath('ExtraAbilitys').Count);
+        for i := 0 to json.FindPath('ExtraAbilitys').Count - 1 do
+          with Character.ExtraAbilitys[i] do
+          begin
+            Name := json.FindPath('ExtraAbilitys').Items[j].FindPath('Name').AsString;
+            Rating := json.FindPath('ExtraAbilitys').Items[j].FindPath(
+              'Rating').AsInt64;
+            AbilityType := json.FindPath('ExtraAbilitys').Items[j].FindPath(
+              'AbilityType').AsString;
+          end;
+      end;
     opened := True;
     filename := OpenDialog1.Filename;
     GridUpdate;
-    for i := 0 to Length(Character.ExtraAbilitys) - 1 do
+    for i := 0 to High(Character.ExtraAbilitys) do
       NewExtraAbility(Character.ExtraAbilitys[i].AbilityType, False);
     for i := 0 to 47 do TPointValue(Fields[i]).Value := GetValue(FieldsName[i]);
     for i := 0 to 6 do TEdit(EditList[i + 1]).Text := GetValue(TextFieldsName[i]);
     LazIntegerEdit1.Value := Character.Experience;
+  finally
+    FreeAndNil(json);
+    FreeAndNil(JsonParser);
+    FreeAndNil(FileStrings);
   end;
-  Memo3.Clear;
 end;
 
-procedure TMain.Button13Click(Sender: TObject);//Кнопка сохранения
+procedure TMain.Button13Click(Sender: TObject);//Save
 var
   exportfile: textfile;
 begin
@@ -755,6 +773,7 @@ begin
   else
     SaveDialog2.FileName := 'Файл сохранения';
   json := TJSONObject.Create;
+  FileStrings := TStringList.Create;
   try
     for i := 0 to 6 do json.Add(TextFieldsName[i], GetValue(TextFieldsName[i]));
     json.Add('Experience', Character.Experience);
@@ -763,7 +782,7 @@ begin
     json.Add('CommonDamage', CheckGroup47.Value - CheckGroup48.Value);
     jsonArray := TJSONArray.Create;
     if Length(Character.ExtraAbilitys) <> 0 then
-      for i := 0 to Length(Character.ExtraAbilitys) - 1 do
+      for i := 0 to High(Character.ExtraAbilitys) do
         jsonArray.Add(TJSONObject.Create(['$type', 'ExtraAbility',
           'AbilityType', Character.ExtraAbilitys[i].AbilityType,
           'Name', Character.ExtraAbilitys[i].Name, 'Rating',
@@ -771,23 +790,21 @@ begin
     json.Add('ExtraAbilitys', jsonArray);
     jsonArray := TJSONArray.Create;
     if Length(Character.Backgrounds) <> 0 then
-      for i := 0 to Length(Character.Backgrounds) - 1 do
+      for i := 0 to High(Character.Backgrounds) do
         jsonArray.Add(TJSONObject.Create(['$type', 'background',
           'Name', Character.Backgrounds[i].Name, 'Rating',
           Character.Backgrounds[i].Rating]));
     json.Add('Backgrounds', jsonArray);
     jsonArray := TJSONArray.Create;
-
     if Length(Character.Disciplines) <> 0 then
-      for i := 0 to Length(Character.Disciplines) - 1 do
+      for i := 0 to High(Character.Disciplines) do
         jsonArray.Add(TJSONObject.Create(['$type', 'discipline',
           'Name', Character.Disciplines[i].Name, 'Rating',
           Character.Disciplines[i].Rating]));
     json.Add('Disciplines', jsonArray);
     jsonArray := TJSONArray.Create;
-
     if Length(Character.Merits) <> 0 then
-      for i := 0 to Length(Character.Merits) - 1 do
+      for i := 0 to High(Character.Merits) do
       begin
         jsonobj := TJSONObject.Create;
         jsonobj.Add('MeritDifficultyEffect',
@@ -803,39 +820,39 @@ begin
       end;
     json.Add('Merits', jsonArray);
     jsonArray := TJSONArray.Create;
-    Memo3.Lines.Add(json.AsJSON);
+    FileStrings.Add(json.AsJSON);
   finally
     FreeAndNil(json)
   end;
   if opened = True then
   begin
     Rewrite(exportfile);
-    for i := 0 to Memo3.Lines.Count - 1 do WriteLn(exportfile, Memo3.Lines[i]);
+    for i := 0 to FileStrings.Count - 1 do WriteLn(exportfile, FileStrings[i]);
     closefile(exportfile);
   end
   else if SaveDialog2.Execute then
   begin
-    Memo3.Lines.SaveToFile(Utf8ToSys(SaveDialog2.FileName));
+    FileStrings.SaveToFile(Utf8ToSys(SaveDialog2.FileName));
     opened := True;
     filename := SaveDialog2.Filename;
   end;
-  Memo3.Clear;
+  FreeAndNil(FileStrings);
 end;
 
-procedure TMain.Button13MouseDown(Sender: TObject;//Пункт сохранить как
+procedure TMain.Button13MouseDown(Sender: TObject;//Save as
   Button: TMouseButton; Shift: TShiftState; X, Y: integer);
 begin
   if Button = mbRight then PopupMenu1.PopUp;
 end;
 
-procedure TMain.Button9Click(Sender: TObject);//Изменение опыта
+procedure TMain.Button9Click(Sender: TObject);//Exp
 begin
-  Character.Experience := LazIntegerEdit1.Value + SpinEdit0.Value;
+  Character.Experience += SpinEdit0.Value;
   LazIntegerEdit1.Value := Character.Experience;
   SpinEdit0.Value := 0;
 end;
 
-procedure TMain.Button16Click(Sender: TObject);//Доп способность
+procedure TMain.Button16Click(Sender: TObject);//Extra Ability
 begin
   case (Sender as TButton).tag of
     1: NewExtraAbility('Talent');
@@ -846,35 +863,8 @@ begin
 end;
 
 procedure TMain.NewExtraAbility(AbilityType: string; AddToData: boolean = True);
-const
-  talantList: array of
-    string = ('Гадание', 'Попрошайничество',
-    'Время Малкавианов', 'Дипломатия',
-    'Ведение переговоров', 'Интриги',
-    'Разыскивание', 'Обыск', 'Изящество',
-    'Инструктаж', 'Допрос', 'Интуиция', 'Маскарад',
-    'Мимикрия', 'Стиль', 'Метание', 'Чревовещание',
-    'Талант хобби');
-  skillList: array of string =
-    ('Лепка тела', 'Танец огня', 'Акробатика',
-    'Камуфляж', 'Охота', 'Стрельба из лука',
-    'Взрывчатка', 'Маскировка', 'Гербализм',
-    'Чтение по губам', 'Медитация', 'Пилот',
-    'Верховая езда', 'Ловкость рук',
-    'Профессиональный навык');
-  KnowledgeList: array of
-    string = ('Знание', 'Знание Черн.руки',
-    'Знание преступ.мира', 'Знания Сеттитов',
-    'Знание Камарильи', 'Знание Шабаша',
-    'Клановые знания', 'Знание местности',
-    'Знание канализаций', 'Комп. взлом',
-    'Экономика', 'История', 'Психология',
-    'Бюрократия', 'Городские тайны',
-    'Криптография', 'Загадки', 'Исследования',
-    'Экспертное познание');
 var
   lastpos: integer;
-  Hints: array of string;
 begin
   frame := TFrame0.Create(self);
   frame.Name := 'Frame' + IntToStr(ExtraAbilitys.Count + 1);
@@ -883,19 +873,18 @@ begin
   case AbilityType of
     'Talent': begin
       frame.Parent := ScrollBox1;
-      Hints := talantList;
+      for i := 0 to High(TalentList) do frame.AddHint(string(TalentList[i]^));
     end;
     'Skill': begin
       frame.Parent := ScrollBox2;
-      Hints := SkillList;
+      for i := 0 to High(SkillList) do frame.AddHint(string(SkillList[i]^));
     end;
     else
     begin
       frame.Parent := ScrollBox3;
-      Hints := KnowledgeList;
+      for i := 0 to High(KnowledgeList) do frame.AddHint(string(KnowledgeList[i]^));
     end;
   end;
-  for i := 0 to High(Hints) do frame.AddHint(Hints[i]);
   lastpos := 0;
   if ExtraAbilitys.Count <> 0 then
     for i := 0 to ExtraAbilitys.Count - 1 do
@@ -910,7 +899,7 @@ begin
   if AddToData = True then
   begin
     SetLength(Character.ExtraAbilitys, Length(Character.ExtraAbilitys) + 1);
-    Character.ExtraAbilitys[Length(Character.ExtraAbilitys) - 1].AbilityType :=
+    Character.ExtraAbilitys[High(Character.ExtraAbilitys)].AbilityType :=
       AbilityType;
   end;
 end;
@@ -947,12 +936,12 @@ begin
   SetLength(Character.ExtraAbilitys, Length(Character.ExtraAbilitys) - 1);
 end;
 
-procedure TMain.Button5Click(Sender: TObject);//Биография/Дисциплины
+procedure TMain.Button5Click(Sender: TObject);//Backgrounds/Disciplines
 var
   newrecord: BackGrAndDisc;
 begin
   if (Sender as TButton).tag = 2 then
-    newrecord := GetBiblio(CheckBox2.Checked)
+    newrecord := GetBackground(CheckBox2.Checked)
   else
     newrecord := GetDist(CheckBox2.Checked);
   if newrecord.Name <> '' then
@@ -969,7 +958,7 @@ begin
   GridUpdate((Sender as TButton).tag);
 end;
 
-procedure TMain.Button7Click(Sender: TObject);//Удаление записи
+procedure TMain.Button7Click(Sender: TObject);//Delete from Grid
 begin
   case (Sender as TButton).tag of
     1: if gl[1] > 0 then
@@ -994,13 +983,13 @@ begin
   GridUpdate((Sender as TButton).tag);
 end;
 
-procedure TMain.Button6Click(Sender: TObject);//Доснед
+procedure TMain.Button6Click(Sender: TObject);//Merits, Flaws and Derangements
 var
   newrecord: Merit;
 begin
-  if (Sender as TButton).tag = 1 then newrecord := GetPOSNEG
+  if (Sender as TButton).tag = 1 then newrecord := GetMerFlaw
   else
-    newrecord := GetPsychoses;
+    newrecord := GetDerangement;
   if newrecord.Name <> '' then
   begin
     SetLength(Character.Merits, Length(Character.Merits) + 1);
@@ -1009,7 +998,7 @@ begin
   end;
 end;
 
-procedure TMain.CheckBox2Change(Sender: TObject);//10-е атрибуты
+procedure TMain.CheckBox2Change(Sender: TObject);//Elder Atributes and Abilities
 var
   temp1: ^TStrings;
 begin
@@ -1030,11 +1019,49 @@ begin
 end;
 
 procedure TMain.CheckGroup1ItemClick(Sender: TObject; Index: integer);
-//Редактирование атрибута/добродеятельности
+//Change Atribute and Ability
 begin
   (Sender as TPointValue).SetIndex(Index);
   i := Fields.IndexOf(Sender);
   SetValue(FieldsName[i], (Sender as TPointValue).Value);
+end;
+
+procedure TMain.ComboBox2Change(Sender: TObject);//Lang change
+const
+  ClanList: array of pointer =
+    (@Clan_Assamites, @Clan_Brujah, @Clan_Gangrel, @Clan_Giovanni,
+    @Clan_Lasombra, @Clan_Malkavian, @Clan_Nosferatu, @Clan_FollowersofSet,
+    @Clan_Ravnos, @Clan_Toreador, @Clan_Tremere, @Clan_Tzimisce,
+    @Clan_Ventrue, @Clan_Caitiff);
+  HPList: array of pointer = (@HP_ExtraHP, @HP_Bruised, @HP_Hurt,
+    @HP_Injured, @HP_Wounded, @HP_Mauled, @HP_Crippled, @HP_Incapacitated);
+begin
+  SetDefaultLang(ComboBox2.Text);
+  Memo1.Clear;
+  ComboBox1.Sorted := False;
+  for i := 0 to High(ClanList) do ComboBox1.Items[i + 1] := String(ClanList[i]^);
+  for i:= 0 to High(HPList) do CheckGroup47.Items[i]:=String(HPList[i]^);
+  ComboBox1.Sorted := True;
+  for i := 0 to ExtraAbilitys.Count - 1 do
+  begin
+    Tframe0(ExtraAbilitys[i]).ComboBox1.Items.Clear;
+    Tframe0(ExtraAbilitys[i]).ComboBox1.Items.Add('');
+    case Tframe0(ExtraAbilitys[i]).SkillType of
+      'Talent': for j := 0 to High(TalentList) do
+          Tframe0(ExtraAbilitys[i]).AddHint(string(TalentList[j]^));
+      'Skill': for j := 0 to High(SkillList) do
+          Tframe0(ExtraAbilitys[i]).AddHint(string(SkillList[j]^));
+      else
+        for j := 0 to High(KnowledgeList) do
+          Tframe0(ExtraAbilitys[i]).AddHint(string(KnowledgeList[j]^));
+    end;
+  end;
+  DictionaryFree;
+  DisDictionaryFree;
+  DerangementsDictionaryFree;
+  DictionaryFill;
+  DisDictionaryFill;
+  DerangementsDictionaryFill;
 end;
 
 procedure TMain.FormClose(Sender: TObject; var CloseAction: TCloseAction);
@@ -1045,9 +1072,10 @@ begin
   FreeAndNil(EditList);
   DictionaryFree;
   DisDictionaryFree;
+  DerangementsDictionaryFree;
 end;
 
-procedure TMain.FormCreate(Sender: TObject);//Запуск окна
+procedure TMain.FormCreate(Sender: TObject);//Start programm
 begin
   ExtraAbilitys := TList.Create;
   Fields := TList.Create;
@@ -1061,20 +1089,22 @@ begin
   Button11Click(Button11);
   DictionaryFill;
   DisDictionaryFill;
+  DerangementsDictionaryFill;
+  ComboBox2Change(ComboBox2);
 end;
 
 procedure TMain.Label1Click(Sender: TObject);
 begin
   case Sender.ClassName of
-    'TLabel': Memo2Text((Sender as TLabel).Caption);
-    'TEdit': Memo2Text((Sender as TEdit).Text);
-    'TComboBox': Memo2Text((Sender as TComboBox).Text);
+    'TLabel': Memo2Text((Sender as TLabel).Caption, 0);
+    'TEdit': Memo2Text((Sender as TEdit).Text, 4);
+    'TComboBox': Memo2Text((Sender as TComboBox).Text, 0);
     else
-      Memo2Text('');
+      Memo1.Clear;
   end;
 end;
 
-procedure TMain.MenuItem1Click(Sender: TObject);//Пункт сохранить как
+procedure TMain.MenuItem1Click(Sender: TObject);//Save as
 begin
   i := integer(opened);
   opened := False;
@@ -1083,7 +1113,7 @@ begin
 end;
 
 procedure TMain.StringGrid1ColRowInserted(Sender: TObject; IsColumn: boolean;
-  //Предупреждение о превышении выводимого кол-ва ДОС/НЕД, изменение штрафа за урон
+  //Too many Merits
   sIndex, tIndex: integer);
 begin
   if StringGrid1.RowCount > 15 then Labelextra.Visible := True
