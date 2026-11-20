@@ -21,10 +21,10 @@
         <ResourceBaseClass Value="Form"/>
         <UnitName Value="MainWindow"/>
         <IsVisibleTab Value="True"/>
-        <EditorIndex Value="1"/>
-        <TopLine Value="1029"/>
-        <CursorPos X="73" Y="1043"/>
-        <FoldState Value=" T3nS0-313 plPs70!7 piel00K3221112]OJnb0F3 POb0Z"/>
+        <EditorIndex Value="2"/>
+        <TopLine Value="274"/>
+        <CursorPos X="53" Y="420"/>
+        <FoldState Value=" T3nT0-11113 plJs60!7 piel00K322]O2[O4nb0F3 POb0E"/>
         <UsageCount Value="200"/>
         <Loaded Value="True"/>
         <LoadedDesigner Value="True"/>
@@ -85,18 +85,21 @@
         <HasResources Value="True"/>
         <ResourceBaseClass Value="Form"/>
         <UnitName Value="PsyhosesWindow"/>
-        <EditorIndex Value="-1"/>
-        <TopLine Value="40"/>
-        <CursorPos X="140" Y="65"/>
-        <FoldState Value=" T3k30A2 Pi0iB0."/>
+        <EditorIndex Value="1"/>
+        <TopLine Value="180"/>
+        <CursorPos X="12" Y="199"/>
+        <FoldState Value=" T3k80A011w"/>
         <UsageCount Value="200"/>
+        <Loaded Value="True"/>
+        <LoadedDesigner Value="True"/>
       </Unit>
       <Unit>
         <Filename Value="descriptions.pas"/>
         <IsPartOfProject Value="True"/>
         <UnitName Value="Descriptions"/>
-        <TopLine Value="7"/>
-        <CursorPos X="19" Y="34"/>
+        <TopLine Value="1255"/>
+        <CursorPos X="24" Y="1275"/>
+        <FoldState Value=" T3#X0x)"/>
         <UsageCount Value="268"/>
         <Loaded Value="True"/>
       </Unit>
@@ -156,7 +159,7 @@
         <UsageCount Value="5"/>
       </Unit>
     </Units>
-    <JumpHistory HistoryIndex="8">
+    <JumpHistory HistoryIndex="10">
       <Position>
         <Filename Value="descriptions.pas"/>
         <Caret Line="1167" Column="14" TopLine="1147"/>
@@ -192,6 +195,14 @@
       <Position>
         <Filename Value="mainwindow.pas"/>
         <Caret Line="482" Column="44" TopLine="469"/>
+      </Position>
+      <Position>
+        <Filename Value="psyhoseswindow.pas"/>
+        <Caret Line="60" Column="72" TopLine="40"/>
+      </Position>
+      <Position>
+        <Filename Value="descriptions.pas"/>
+        <Caret Line="1902" Column="141" TopLine="1893"/>
       </Position>
     </JumpHistory>
     <RunParams>

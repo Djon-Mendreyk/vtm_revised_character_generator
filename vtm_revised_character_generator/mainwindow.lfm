@@ -2800,13 +2800,13 @@ object Main: TMain
     Width = 125
     ArrowKeysTraverseList = False
     ItemHeight = 20
-    ItemIndex = 0
+    ItemIndex = 1
     Items.Strings = (
       'ru'
       'en'
     )
     TabOrder = 33
-    Text = 'ru'
+    Text = 'en'
     OnChange = ComboBox2Change
     OnClick = ComboBox2Change
     OnEditingDone = ComboBox2Change

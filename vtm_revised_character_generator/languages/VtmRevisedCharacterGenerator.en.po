@@ -1984,6 +1984,16 @@ msgctxt "descriptions.derangement_agoraphobia_desc"
 msgid "Load MO or PO file."
 msgstr "You are Bound to a vampire who provides you with blood and may offer you protection. Of course, you cannot think to abuse your domitor's generosity. The purchase of this Background does imply, though, that your master has at least a passing interest in your continued well-be ing. The level of this Background implies two things: the general generation and power of your domitor (which influences the level of Disciplines you may learn), and how well he favors you. The more ancient and powerful die domitor, the less likely he is to care about the welfare of an ail-too-replaceable servant. Conversely, less powerful vampires tend to take better care of their ghouls, as they possess fewer resources and usualEy value what they have.||• Your domitor is 11th generation or lower, and considers you a valued confidant.|•• Your master is ninth or 10th generation, and is passing fond of you.|••• Your domitor is eighth generation, and will sometimes let you get a word in edgewise.|•••• Your domitor is seventh generation, and expects you to do your job — nothing more.|••••• Your master is sixth generation, and remarkably has not yet grown sick of the sight of your face."
 
+#: descriptions.derangement_animalism
+msgid "Animal Personification (Animalism)"
+msgstr ""
+
+#: descriptions.derangement_animalism_desc
+#, fuzzy
+msgctxt "descriptions.derangement_animalism_desc"
+msgid "Load MO or PO file."
+msgstr "You are Bound to a vampire who provides you with blood and may offer you protection. Of course, you cannot think to abuse your domitor's generosity. The purchase of this Background does imply, though, that your master has at least a passing interest in your continued well-be ing. The level of this Background implies two things: the general generation and power of your domitor (which influences the level of Disciplines you may learn), and how well he favors you. The more ancient and powerful die domitor, the less likely he is to care about the welfare of an ail-too-replaceable servant. Conversely, less powerful vampires tend to take better care of their ghouls, as they possess fewer resources and usualEy value what they have.||• Your domitor is 11th generation or lower, and considers you a valued confidant.|•• Your master is ninth or 10th generation, and is passing fond of you.|••• Your domitor is eighth generation, and will sometimes let you get a word in edgewise.|•••• Your domitor is seventh generation, and expects you to do your job — nothing more.|••••• Your master is sixth generation, and remarkably has not yet grown sick of the sight of your face."
+
 #: descriptions.derangement_animalistichysteria
 msgid "Animalistic Hysteria"
 msgstr ""
@@ -1991,6 +2001,16 @@ msgstr ""
 #: descriptions.derangement_animalistichysteria_desc
 #, fuzzy
 msgctxt "descriptions.derangement_animalistichysteria_desc"
+msgid "Load MO or PO file."
+msgstr "You are Bound to a vampire who provides you with blood and may offer you protection. Of course, you cannot think to abuse your domitor's generosity. The purchase of this Background does imply, though, that your master has at least a passing interest in your continued well-be ing. The level of this Background implies two things: the general generation and power of your domitor (which influences the level of Disciplines you may learn), and how well he favors you. The more ancient and powerful die domitor, the less likely he is to care about the welfare of an ail-too-replaceable servant. Conversely, less powerful vampires tend to take better care of their ghouls, as they possess fewer resources and usualEy value what they have.||• Your domitor is 11th generation or lower, and considers you a valued confidant.|•• Your master is ninth or 10th generation, and is passing fond of you.|••• Your domitor is eighth generation, and will sometimes let you get a word in edgewise.|•••• Your domitor is seventh generation, and expects you to do your job — nothing more.|••••• Your master is sixth generation, and remarkably has not yet grown sick of the sight of your face."
+
+#: descriptions.derangement_auspex
+msgid "Unconscious Thought Reading (Auspex)"
+msgstr ""
+
+#: descriptions.derangement_auspex_desc
+#, fuzzy
+msgctxt "descriptions.derangement_auspex_desc"
 msgid "Load MO or PO file."
 msgstr "You are Bound to a vampire who provides you with blood and may offer you protection. Of course, you cannot think to abuse your domitor's generosity. The purchase of this Background does imply, though, that your master has at least a passing interest in your continued well-be ing. The level of this Background implies two things: the general generation and power of your domitor (which influences the level of Disciplines you may learn), and how well he favors you. The more ancient and powerful die domitor, the less likely he is to care about the welfare of an ail-too-replaceable servant. Conversely, less powerful vampires tend to take better care of their ghouls, as they possess fewer resources and usualEy value what they have.||• Your domitor is 11th generation or lower, and considers you a valued confidant.|•• Your master is ninth or 10th generation, and is passing fond of you.|••• Your domitor is eighth generation, and will sometimes let you get a word in edgewise.|•••• Your domitor is seventh generation, and expects you to do your job — nothing more.|••••• Your master is sixth generation, and remarkably has not yet grown sick of the sight of your face."
 
@@ -2022,6 +2042,26 @@ msgstr ""
 #: descriptions.derangement_bulimia_desc
 #, fuzzy
 msgctxt "descriptions.derangement_bulimia_desc"
+msgid "Load MO or PO file."
+msgstr "You are Bound to a vampire who provides you with blood and may offer you protection. Of course, you cannot think to abuse your domitor's generosity. The purchase of this Background does imply, though, that your master has at least a passing interest in your continued well-be ing. The level of this Background implies two things: the general generation and power of your domitor (which influences the level of Disciplines you may learn), and how well he favors you. The more ancient and powerful die domitor, the less likely he is to care about the welfare of an ail-too-replaceable servant. Conversely, less powerful vampires tend to take better care of their ghouls, as they possess fewer resources and usualEy value what they have.||• Your domitor is 11th generation or lower, and considers you a valued confidant.|•• Your master is ninth or 10th generation, and is passing fond of you.|••• Your domitor is eighth generation, and will sometimes let you get a word in edgewise.|•••• Your domitor is seventh generation, and expects you to do your job — nothing more.|••••• Your master is sixth generation, and remarkably has not yet grown sick of the sight of your face."
+
+#: descriptions.derangement_celerity
+msgid "Disorientaion (Celerity)"
+msgstr ""
+
+#: descriptions.derangement_celerity_desc
+#, fuzzy
+msgctxt "descriptions.derangement_celerity_desc"
+msgid "Load MO or PO file."
+msgstr "You are Bound to a vampire who provides you with blood and may offer you protection. Of course, you cannot think to abuse your domitor's generosity. The purchase of this Background does imply, though, that your master has at least a passing interest in your continued well-be ing. The level of this Background implies two things: the general generation and power of your domitor (which influences the level of Disciplines you may learn), and how well he favors you. The more ancient and powerful die domitor, the less likely he is to care about the welfare of an ail-too-replaceable servant. Conversely, less powerful vampires tend to take better care of their ghouls, as they possess fewer resources and usualEy value what they have.||• Your domitor is 11th generation or lower, and considers you a valued confidant.|•• Your master is ninth or 10th generation, and is passing fond of you.|••• Your domitor is eighth generation, and will sometimes let you get a word in edgewise.|•••• Your domitor is seventh generation, and expects you to do your job — nothing more.|••••• Your master is sixth generation, and remarkably has not yet grown sick of the sight of your face."
+
+#: descriptions.derangement_chimerstry
+msgid "Illusion Addiction (Chimerstry)"
+msgstr ""
+
+#: descriptions.derangement_chimerstry_desc
+#, fuzzy
+msgctxt "descriptions.derangement_chimerstry_desc"
 msgid "Load MO or PO file."
 msgstr "You are Bound to a vampire who provides you with blood and may offer you protection. Of course, you cannot think to abuse your domitor's generosity. The purchase of this Background does imply, though, that your master has at least a passing interest in your continued well-be ing. The level of this Background implies two things: the general generation and power of your domitor (which influences the level of Disciplines you may learn), and how well he favors you. The more ancient and powerful die domitor, the less likely he is to care about the welfare of an ail-too-replaceable servant. Conversely, less powerful vampires tend to take better care of their ghouls, as they possess fewer resources and usualEy value what they have.||• Your domitor is 11th generation or lower, and considers you a valued confidant.|•• Your master is ninth or 10th generation, and is passing fond of you.|••• Your domitor is eighth generation, and will sometimes let you get a word in edgewise.|•••• Your domitor is seventh generation, and expects you to do your job — nothing more.|••••• Your master is sixth generation, and remarkably has not yet grown sick of the sight of your face."
 
@@ -2062,6 +2102,26 @@ msgstr ""
 #: descriptions.derangement_dissociativeperceptionssyndrome_desc
 #, fuzzy
 msgctxt "descriptions.derangement_dissociativeperceptionssyndrome_desc"
+msgid "Load MO or PO file."
+msgstr "You are Bound to a vampire who provides you with blood and may offer you protection. Of course, you cannot think to abuse your domitor's generosity. The purchase of this Background does imply, though, that your master has at least a passing interest in your continued well-be ing. The level of this Background implies two things: the general generation and power of your domitor (which influences the level of Disciplines you may learn), and how well he favors you. The more ancient and powerful die domitor, the less likely he is to care about the welfare of an ail-too-replaceable servant. Conversely, less powerful vampires tend to take better care of their ghouls, as they possess fewer resources and usualEy value what they have.||• Your domitor is 11th generation or lower, and considers you a valued confidant.|•• Your master is ninth or 10th generation, and is passing fond of you.|••• Your domitor is eighth generation, and will sometimes let you get a word in edgewise.|•••• Your domitor is seventh generation, and expects you to do your job — nothing more.|••••• Your master is sixth generation, and remarkably has not yet grown sick of the sight of your face."
+
+#: descriptions.derangement_dominate
+msgid "Empathic Blindness (Dominate)"
+msgstr ""
+
+#: descriptions.derangement_dominate_desc
+#, fuzzy
+msgctxt "descriptions.derangement_dominate_desc"
+msgid "Load MO or PO file."
+msgstr "You are Bound to a vampire who provides you with blood and may offer you protection. Of course, you cannot think to abuse your domitor's generosity. The purchase of this Background does imply, though, that your master has at least a passing interest in your continued well-be ing. The level of this Background implies two things: the general generation and power of your domitor (which influences the level of Disciplines you may learn), and how well he favors you. The more ancient and powerful die domitor, the less likely he is to care about the welfare of an ail-too-replaceable servant. Conversely, less powerful vampires tend to take better care of their ghouls, as they possess fewer resources and usualEy value what they have.||• Your domitor is 11th generation or lower, and considers you a valued confidant.|•• Your master is ninth or 10th generation, and is passing fond of you.|••• Your domitor is eighth generation, and will sometimes let you get a word in edgewise.|•••• Your domitor is seventh generation, and expects you to do your job — nothing more.|••••• Your master is sixth generation, and remarkably has not yet grown sick of the sight of your face."
+
+#: descriptions.derangement_fortitude
+msgid "Lack of Survival Instinct (Fortitude)"
+msgstr ""
+
+#: descriptions.derangement_fortitude_desc
+#, fuzzy
+msgctxt "descriptions.derangement_fortitude_desc"
 msgid "Load MO or PO file."
 msgstr "You are Bound to a vampire who provides you with blood and may offer you protection. Of course, you cannot think to abuse your domitor's generosity. The purchase of this Background does imply, though, that your master has at least a passing interest in your continued well-be ing. The level of this Background implies two things: the general generation and power of your domitor (which influences the level of Disciplines you may learn), and how well he favors you. The more ancient and powerful die domitor, the less likely he is to care about the welfare of an ail-too-replaceable servant. Conversely, less powerful vampires tend to take better care of their ghouls, as they possess fewer resources and usualEy value what they have.||• Your domitor is 11th generation or lower, and considers you a valued confidant.|•• Your master is ninth or 10th generation, and is passing fond of you.|••• Your domitor is eighth generation, and will sometimes let you get a word in edgewise.|•••• Your domitor is seventh generation, and expects you to do your job — nothing more.|••••• Your master is sixth generation, and remarkably has not yet grown sick of the sight of your face."
 
@@ -2170,6 +2230,16 @@ msgctxt "descriptions.derangement_multiplepersonalities_desc"
 msgid "Load MO or PO file."
 msgstr "You are Bound to a vampire who provides you with blood and may offer you protection. Of course, you cannot think to abuse your domitor's generosity. The purchase of this Background does imply, though, that your master has at least a passing interest in your continued well-be ing. The level of this Background implies two things: the general generation and power of your domitor (which influences the level of Disciplines you may learn), and how well he favors you. The more ancient and powerful die domitor, the less likely he is to care about the welfare of an ail-too-replaceable servant. Conversely, less powerful vampires tend to take better care of their ghouls, as they possess fewer resources and usualEy value what they have.||• Your domitor is 11th generation or lower, and considers you a valued confidant.|•• Your master is ninth or 10th generation, and is passing fond of you.|••• Your domitor is eighth generation, and will sometimes let you get a word in edgewise.|•••• Your domitor is seventh generation, and expects you to do your job — nothing more.|••••• Your master is sixth generation, and remarkably has not yet grown sick of the sight of your face."
 
+#: descriptions.derangement_obfuscate
+msgid "Compulsive Invisibility (Obfuscate)"
+msgstr ""
+
+#: descriptions.derangement_obfuscate_desc
+#, fuzzy
+msgctxt "descriptions.derangement_obfuscate_desc"
+msgid "Load MO or PO file."
+msgstr "You are Bound to a vampire who provides you with blood and may offer you protection. Of course, you cannot think to abuse your domitor's generosity. The purchase of this Background does imply, though, that your master has at least a passing interest in your continued well-be ing. The level of this Background implies two things: the general generation and power of your domitor (which influences the level of Disciplines you may learn), and how well he favors you. The more ancient and powerful die domitor, the less likely he is to care about the welfare of an ail-too-replaceable servant. Conversely, less powerful vampires tend to take better care of their ghouls, as they possess fewer resources and usualEy value what they have.||• Your domitor is 11th generation or lower, and considers you a valued confidant.|•• Your master is ninth or 10th generation, and is passing fond of you.|••• Your domitor is eighth generation, and will sometimes let you get a word in edgewise.|•••• Your domitor is seventh generation, and expects you to do your job — nothing more.|••••• Your master is sixth generation, and remarkably has not yet grown sick of the sight of your face."
+
 #: descriptions.derangement_obsessivecompulsive
 msgctxt "descriptions.derangement_obsessivecompulsive"
 msgid "Obsessive/Compulsive"
@@ -2178,6 +2248,16 @@ msgstr ""
 #: descriptions.derangement_obsessivecompulsive_desc
 #, fuzzy
 msgctxt "descriptions.derangement_obsessivecompulsive_desc"
+msgid "Load MO or PO file."
+msgstr "You are Bound to a vampire who provides you with blood and may offer you protection. Of course, you cannot think to abuse your domitor's generosity. The purchase of this Background does imply, though, that your master has at least a passing interest in your continued well-be ing. The level of this Background implies two things: the general generation and power of your domitor (which influences the level of Disciplines you may learn), and how well he favors you. The more ancient and powerful die domitor, the less likely he is to care about the welfare of an ail-too-replaceable servant. Conversely, less powerful vampires tend to take better care of their ghouls, as they possess fewer resources and usualEy value what they have.||• Your domitor is 11th generation or lower, and considers you a valued confidant.|•• Your master is ninth or 10th generation, and is passing fond of you.|••• Your domitor is eighth generation, and will sometimes let you get a word in edgewise.|•••• Your domitor is seventh generation, and expects you to do your job — nothing more.|••••• Your master is sixth generation, and remarkably has not yet grown sick of the sight of your face."
+
+#: descriptions.derangement_obtenebration
+msgid "Shadow Infestation (Obtenebration)"
+msgstr ""
+
+#: descriptions.derangement_obtenebration_desc
+#, fuzzy
+msgctxt "descriptions.derangement_obtenebration_desc"
 msgid "Load MO or PO file."
 msgstr "You are Bound to a vampire who provides you with blood and may offer you protection. Of course, you cannot think to abuse your domitor's generosity. The purchase of this Background does imply, though, that your master has at least a passing interest in your continued well-be ing. The level of this Background implies two things: the general generation and power of your domitor (which influences the level of Disciplines you may learn), and how well he favors you. The more ancient and powerful die domitor, the less likely he is to care about the welfare of an ail-too-replaceable servant. Conversely, less powerful vampires tend to take better care of their ghouls, as they possess fewer resources and usualEy value what they have.||• Your domitor is 11th generation or lower, and considers you a valued confidant.|•• Your master is ninth or 10th generation, and is passing fond of you.|••• Your domitor is eighth generation, and will sometimes let you get a word in edgewise.|•••• Your domitor is seventh generation, and expects you to do your job — nothing more.|••••• Your master is sixth generation, and remarkably has not yet grown sick of the sight of your face."
 
@@ -2222,6 +2302,16 @@ msgctxt "descriptions.derangement_posttraumaticstressdisorder_desc"
 msgid "Load MO or PO file."
 msgstr "You are Bound to a vampire who provides you with blood and may offer you protection. Of course, you cannot think to abuse your domitor's generosity. The purchase of this Background does imply, though, that your master has at least a passing interest in your continued well-be ing. The level of this Background implies two things: the general generation and power of your domitor (which influences the level of Disciplines you may learn), and how well he favors you. The more ancient and powerful die domitor, the less likely he is to care about the welfare of an ail-too-replaceable servant. Conversely, less powerful vampires tend to take better care of their ghouls, as they possess fewer resources and usualEy value what they have.||• Your domitor is 11th generation or lower, and considers you a valued confidant.|•• Your master is ninth or 10th generation, and is passing fond of you.|••• Your domitor is eighth generation, and will sometimes let you get a word in edgewise.|•••• Your domitor is seventh generation, and expects you to do your job — nothing more.|••••• Your master is sixth generation, and remarkably has not yet grown sick of the sight of your face."
 
+#: descriptions.derangement_potence
+msgid "Disdain of Weakness (Potence)"
+msgstr ""
+
+#: descriptions.derangement_potence_desc
+#, fuzzy
+msgctxt "descriptions.derangement_potence_desc"
+msgid "Load MO or PO file."
+msgstr "You are Bound to a vampire who provides you with blood and may offer you protection. Of course, you cannot think to abuse your domitor's generosity. The purchase of this Background does imply, though, that your master has at least a passing interest in your continued well-be ing. The level of this Background implies two things: the general generation and power of your domitor (which influences the level of Disciplines you may learn), and how well he favors you. The more ancient and powerful die domitor, the less likely he is to care about the welfare of an ail-too-replaceable servant. Conversely, less powerful vampires tend to take better care of their ghouls, as they possess fewer resources and usualEy value what they have.||• Your domitor is 11th generation or lower, and considers you a valued confidant.|•• Your master is ninth or 10th generation, and is passing fond of you.|••• Your domitor is eighth generation, and will sometimes let you get a word in edgewise.|•••• Your domitor is seventh generation, and expects you to do your job — nothing more.|••••• Your master is sixth generation, and remarkably has not yet grown sick of the sight of your face."
+
 #: descriptions.derangement_powerobjectfixation
 msgid "Power-Object Fixation"
 msgstr ""
@@ -2229,6 +2319,36 @@ msgstr ""
 #: descriptions.derangement_powerobjectfixation_desc
 #, fuzzy
 msgctxt "descriptions.derangement_powerobjectfixation_desc"
+msgid "Load MO or PO file."
+msgstr "You are Bound to a vampire who provides you with blood and may offer you protection. Of course, you cannot think to abuse your domitor's generosity. The purchase of this Background does imply, though, that your master has at least a passing interest in your continued well-be ing. The level of this Background implies two things: the general generation and power of your domitor (which influences the level of Disciplines you may learn), and how well he favors you. The more ancient and powerful die domitor, the less likely he is to care about the welfare of an ail-too-replaceable servant. Conversely, less powerful vampires tend to take better care of their ghouls, as they possess fewer resources and usualEy value what they have.||• Your domitor is 11th generation or lower, and considers you a valued confidant.|•• Your master is ninth or 10th generation, and is passing fond of you.|••• Your domitor is eighth generation, and will sometimes let you get a word in edgewise.|•••• Your domitor is seventh generation, and expects you to do your job — nothing more.|••••• Your master is sixth generation, and remarkably has not yet grown sick of the sight of your face."
+
+#: descriptions.derangement_presence
+msgid "Unconscious Influence (Presence)"
+msgstr ""
+
+#: descriptions.derangement_presence_desc
+#, fuzzy
+msgctxt "descriptions.derangement_presence_desc"
+msgid "Load MO or PO file."
+msgstr "You are Bound to a vampire who provides you with blood and may offer you protection. Of course, you cannot think to abuse your domitor's generosity. The purchase of this Background does imply, though, that your master has at least a passing interest in your continued well-be ing. The level of this Background implies two things: the general generation and power of your domitor (which influences the level of Disciplines you may learn), and how well he favors you. The more ancient and powerful die domitor, the less likely he is to care about the welfare of an ail-too-replaceable servant. Conversely, less powerful vampires tend to take better care of their ghouls, as they possess fewer resources and usualEy value what they have.||• Your domitor is 11th generation or lower, and considers you a valued confidant.|•• Your master is ninth or 10th generation, and is passing fond of you.|••• Your domitor is eighth generation, and will sometimes let you get a word in edgewise.|•••• Your domitor is seventh generation, and expects you to do your job — nothing more.|••••• Your master is sixth generation, and remarkably has not yet grown sick of the sight of your face."
+
+#: descriptions.derangement_protean
+msgid "Uncontrolled Shifting (Protean)"
+msgstr ""
+
+#: descriptions.derangement_protean_desc
+#, fuzzy
+msgctxt "descriptions.derangement_protean_desc"
+msgid "Load MO or PO file."
+msgstr "You are Bound to a vampire who provides you with blood and may offer you protection. Of course, you cannot think to abuse your domitor's generosity. The purchase of this Background does imply, though, that your master has at least a passing interest in your continued well-be ing. The level of this Background implies two things: the general generation and power of your domitor (which influences the level of Disciplines you may learn), and how well he favors you. The more ancient and powerful die domitor, the less likely he is to care about the welfare of an ail-too-replaceable servant. Conversely, less powerful vampires tend to take better care of their ghouls, as they possess fewer resources and usualEy value what they have.||• Your domitor is 11th generation or lower, and considers you a valued confidant.|•• Your master is ninth or 10th generation, and is passing fond of you.|••• Your domitor is eighth generation, and will sometimes let you get a word in edgewise.|•••• Your domitor is seventh generation, and expects you to do your job — nothing more.|••••• Your master is sixth generation, and remarkably has not yet grown sick of the sight of your face."
+
+#: descriptions.derangement_quietus
+msgid "Blood Fetishism (Quietus)"
+msgstr ""
+
+#: descriptions.derangement_quietus_desc
+#, fuzzy
+msgctxt "descriptions.derangement_quietus_desc"
 msgid "Load MO or PO file."
 msgstr "You are Bound to a vampire who provides you with blood and may offer you protection. Of course, you cannot think to abuse your domitor's generosity. The purchase of this Background does imply, though, that your master has at least a passing interest in your continued well-be ing. The level of this Background implies two things: the general generation and power of your domitor (which influences the level of Disciplines you may learn), and how well he favors you. The more ancient and powerful die domitor, the less likely he is to care about the welfare of an ail-too-replaceable servant. Conversely, less powerful vampires tend to take better care of their ghouls, as they possess fewer resources and usualEy value what they have.||• Your domitor is 11th generation or lower, and considers you a valued confidant.|•• Your master is ninth or 10th generation, and is passing fond of you.|••• Your domitor is eighth generation, and will sometimes let you get a word in edgewise.|•••• Your domitor is seventh generation, and expects you to do your job — nothing more.|••••• Your master is sixth generation, and remarkably has not yet grown sick of the sight of your face."
 
@@ -2294,6 +2414,16 @@ msgctxt "descriptions.derangement_selfdefeatingpersonalitydisorder_desc"
 msgid "Load MO or PO file."
 msgstr "You are Bound to a vampire who provides you with blood and may offer you protection. Of course, you cannot think to abuse your domitor's generosity. The purchase of this Background does imply, though, that your master has at least a passing interest in your continued well-be ing. The level of this Background implies two things: the general generation and power of your domitor (which influences the level of Disciplines you may learn), and how well he favors you. The more ancient and powerful die domitor, the less likely he is to care about the welfare of an ail-too-replaceable servant. Conversely, less powerful vampires tend to take better care of their ghouls, as they possess fewer resources and usualEy value what they have.||• Your domitor is 11th generation or lower, and considers you a valued confidant.|•• Your master is ninth or 10th generation, and is passing fond of you.|••• Your domitor is eighth generation, and will sometimes let you get a word in edgewise.|•••• Your domitor is seventh generation, and expects you to do your job — nothing more.|••••• Your master is sixth generation, and remarkably has not yet grown sick of the sight of your face."
 
+#: descriptions.derangement_serpentis
+msgid "Disregard of Human Form (Serpentis)"
+msgstr ""
+
+#: descriptions.derangement_serpentis_desc
+#, fuzzy
+msgctxt "descriptions.derangement_serpentis_desc"
+msgid "Load MO or PO file."
+msgstr "You are Bound to a vampire who provides you with blood and may offer you protection. Of course, you cannot think to abuse your domitor's generosity. The purchase of this Background does imply, though, that your master has at least a passing interest in your continued well-be ing. The level of this Background implies two things: the general generation and power of your domitor (which influences the level of Disciplines you may learn), and how well he favors you. The more ancient and powerful die domitor, the less likely he is to care about the welfare of an ail-too-replaceable servant. Conversely, less powerful vampires tend to take better care of their ghouls, as they possess fewer resources and usualEy value what they have.||• Your domitor is 11th generation or lower, and considers you a valued confidant.|•• Your master is ninth or 10th generation, and is passing fond of you.|••• Your domitor is eighth generation, and will sometimes let you get a word in edgewise.|•••• Your domitor is seventh generation, and expects you to do your job — nothing more.|••••• Your master is sixth generation, and remarkably has not yet grown sick of the sight of your face."
+
 #: descriptions.derangement_synesthesia
 msgid "Synesthesia"
 msgstr ""
@@ -2313,6 +2443,21 @@ msgstr ""
 msgctxt "descriptions.derangement_thaumaturgicalglossolalia_desc"
 msgid "Load MO or PO file."
 msgstr "You are Bound to a vampire who provides you with blood and may offer you protection. Of course, you cannot think to abuse your domitor's generosity. The purchase of this Background does imply, though, that your master has at least a passing interest in your continued well-be ing. The level of this Background implies two things: the general generation and power of your domitor (which influences the level of Disciplines you may learn), and how well he favors you. The more ancient and powerful die domitor, the less likely he is to care about the welfare of an ail-too-replaceable servant. Conversely, less powerful vampires tend to take better care of their ghouls, as they possess fewer resources and usualEy value what they have.||• Your domitor is 11th generation or lower, and considers you a valued confidant.|•• Your master is ninth or 10th generation, and is passing fond of you.|••• Your domitor is eighth generation, and will sometimes let you get a word in edgewise.|•••• Your domitor is seventh generation, and expects you to do your job — nothing more.|••••• Your master is sixth generation, and remarkably has not yet grown sick of the sight of your face."
+
+#: descriptions.derangement_vicissitude
+msgid "Uncontrolled Flow (Vicissitude)"
+msgstr ""
+
+#: descriptions.derangement_vicissitude_desc
+#, fuzzy
+msgctxt "descriptions.derangement_vicissitude_desc"
+msgid "Load MO or PO file."
+msgstr "You are Bound to a vampire who provides you with blood and may offer you protection. Of course, you cannot think to abuse your domitor's generosity. The purchase of this Background does imply, though, that your master has at least a passing interest in your continued well-be ing. The level of this Background implies two things: the general generation and power of your domitor (which influences the level of Disciplines you may learn), and how well he favors you. The more ancient and powerful die domitor, the less likely he is to care about the welfare of an ail-too-replaceable servant. Conversely, less powerful vampires tend to take better care of their ghouls, as they possess fewer resources and usualEy value what they have.||• Your domitor is 11th generation or lower, and considers you a valued confidant.|•• Your master is ninth or 10th generation, and is passing fond of you.|••• Your domitor is eighth generation, and will sometimes let you get a word in edgewise.|•••• Your domitor is seventh generation, and expects you to do your job — nothing more.|••••• Your master is sixth generation, and remarkably has not yet grown sick of the sight of your face."
+
+#: descriptions.disciplines
+msgctxt "descriptions.disciplines"
+msgid "Disciplines"
+msgstr ""
 
 #: descriptions.discipline_animalism
 msgid "Animalism"
@@ -6235,7 +6380,7 @@ msgid "Agg"
 msgstr ""
 
 #: tmain.combobox2.text
-msgid "ru"
+msgid "en"
 msgstr "en"
 
 #: tmain.label1.caption

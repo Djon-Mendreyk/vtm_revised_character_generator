@@ -57,7 +57,12 @@ const
     List: (@Derangement_Histrionics, @Derangement_PostTraumaticStressDisorder,
     @Derangement_AnimalisticHysteria, @Derangement_SelfdefeatingPersonalityDisorder,
     @Derangement_DependentPersonalityDisorder)), (Name: @Clan_Ravnos;
-    List: (@Derangement_DissociativePerceptionsSyndrome)));
+    List: (@Derangement_DissociativePerceptionsSyndrome)), (Name: @Disciplines;
+    List: (@Derangement_Animalism, @Derangement_Auspex, @Derangement_Celerity,
+    @Derangement_Dominate, @Derangement_Fortitude, @Derangement_Obfuscate,
+    @Derangement_Obtenebration, @Derangement_Potence, @Derangement_Presence,
+    @Derangement_Protean, @Derangement_Chimerstry, @Derangement_Vicissitude,
+    @Derangement_Quietus, @Derangement_Serpentis)));
 
 var
   Derangements: TDerangements;
@@ -178,7 +183,21 @@ begin
   MerBlock(Derangement_AnimalisticHysteria, 3);
   MerBlock(Derangement_SelfdefeatingPersonalityDisorder);
   MerBlock(Derangement_DependentPersonalityDisorder);
-  MerBlock(Derangement_DissociativePerceptionsSyndrome);
+  MerBlock(Derangement_DissociativePerceptionsSyndrome); 
+  MerBlock(Derangement_Animalism);
+  MerBlock(Derangement_Auspex,1);
+  MerBlock(Derangement_Celerity,1);
+  MerBlock(Derangement_Dominate);
+  MerBlock(Derangement_Fortitude);
+  MerBlock(Derangement_Obfuscate);
+  MerBlock(Derangement_Obtenebration);
+  MerBlock(Derangement_Potence);
+  MerBlock(Derangement_Presence);
+  MerBlock(Derangement_Protean);
+  MerBlock(Derangement_Chimerstry);
+  MerBlock(Derangement_Vicissitude);
+  MerBlock(Derangement_Quietus);
+  MerBlock(Derangement_Serpentis);
   {
   MerBlock(Derangement_);
   }

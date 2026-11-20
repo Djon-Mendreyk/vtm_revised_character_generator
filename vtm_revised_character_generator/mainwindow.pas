@@ -282,6 +282,7 @@ implementation
 procedure TMain.Memo2Text(Item: string; TypeData: byte);
 begin
   GetMemoText(Memo1, Item, TypeData);
+  if Memo1.Text = '' then GetMemoText(Memo1, Item.Split('(')[0], TypeData);
 end;
 
 procedure TMain.SetValue(NameVar: string; Value: variant);
@@ -416,8 +417,7 @@ procedure TMain.StringGrid2SelectCell(Sender: TObject;//Select line
   aCol, aRow: integer; var CanSelect: boolean);
 begin
   gl[(Sender as TStringGrid).tag] := aRow;
-  Memo2Text((Sender as TStringGrid).Cells[1, aRow].Split('(')[0],
-    byte((Sender as TStringGrid).tag));
+  Memo2Text((Sender as TStringGrid).Cells[1, aRow], byte((Sender as TStringGrid).tag));
 end;
 
 procedure TMain.Button1Click(Sender: TObject);//Nature
@@ -1039,8 +1039,8 @@ begin
   SetDefaultLang(ComboBox2.Text);
   Memo1.Clear;
   ComboBox1.Sorted := False;
-  for i := 0 to High(ClanList) do ComboBox1.Items[i + 1] := String(ClanList[i]^);
-  for i:= 0 to High(HPList) do CheckGroup47.Items[i]:=String(HPList[i]^);
+  for i := 0 to High(ClanList) do ComboBox1.Items[i + 1] := string(ClanList[i]^);
+  for i := 0 to High(HPList) do CheckGroup47.Items[i] := string(HPList[i]^);
   ComboBox1.Sorted := True;
   for i := 0 to ExtraAbilitys.Count - 1 do
   begin

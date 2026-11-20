@@ -1792,12 +1792,30 @@ msgctxt "descriptions.derangement_agoraphobia_desc"
 msgid "Load MO or PO file."
 msgstr ""
 
+#: descriptions.derangement_animalism
+msgid "Animal Personification (Animalism)"
+msgstr ""
+
+#: descriptions.derangement_animalism_desc
+msgctxt "descriptions.derangement_animalism_desc"
+msgid "Load MO or PO file."
+msgstr ""
+
 #: descriptions.derangement_animalistichysteria
 msgid "Animalistic Hysteria"
 msgstr ""
 
 #: descriptions.derangement_animalistichysteria_desc
 msgctxt "descriptions.derangement_animalistichysteria_desc"
+msgid "Load MO or PO file."
+msgstr ""
+
+#: descriptions.derangement_auspex
+msgid "Unconscious Thought Reading (Auspex)"
+msgstr ""
+
+#: descriptions.derangement_auspex_desc
+msgctxt "descriptions.derangement_auspex_desc"
 msgid "Load MO or PO file."
 msgstr ""
 
@@ -1826,6 +1844,24 @@ msgstr ""
 
 #: descriptions.derangement_bulimia_desc
 msgctxt "descriptions.derangement_bulimia_desc"
+msgid "Load MO or PO file."
+msgstr ""
+
+#: descriptions.derangement_celerity
+msgid "Disorientaion (Celerity)"
+msgstr ""
+
+#: descriptions.derangement_celerity_desc
+msgctxt "descriptions.derangement_celerity_desc"
+msgid "Load MO or PO file."
+msgstr ""
+
+#: descriptions.derangement_chimerstry
+msgid "Illusion Addiction (Chimerstry)"
+msgstr ""
+
+#: descriptions.derangement_chimerstry_desc
+msgctxt "descriptions.derangement_chimerstry_desc"
 msgid "Load MO or PO file."
 msgstr ""
 
@@ -1862,6 +1898,24 @@ msgstr ""
 
 #: descriptions.derangement_dissociativeperceptionssyndrome_desc
 msgctxt "descriptions.derangement_dissociativeperceptionssyndrome_desc"
+msgid "Load MO or PO file."
+msgstr ""
+
+#: descriptions.derangement_dominate
+msgid "Empathic Blindness (Dominate)"
+msgstr ""
+
+#: descriptions.derangement_dominate_desc
+msgctxt "descriptions.derangement_dominate_desc"
+msgid "Load MO or PO file."
+msgstr ""
+
+#: descriptions.derangement_fortitude
+msgid "Lack of Survival Instinct (Fortitude)"
+msgstr ""
+
+#: descriptions.derangement_fortitude_desc
+msgctxt "descriptions.derangement_fortitude_desc"
 msgid "Load MO or PO file."
 msgstr ""
 
@@ -1960,6 +2014,15 @@ msgctxt "descriptions.derangement_multiplepersonalities_desc"
 msgid "Load MO or PO file."
 msgstr ""
 
+#: descriptions.derangement_obfuscate
+msgid "Compulsive Invisibility (Obfuscate)"
+msgstr ""
+
+#: descriptions.derangement_obfuscate_desc
+msgctxt "descriptions.derangement_obfuscate_desc"
+msgid "Load MO or PO file."
+msgstr ""
+
 #: descriptions.derangement_obsessivecompulsive
 msgctxt "descriptions.derangement_obsessivecompulsive"
 msgid "Obsessive/Compulsive"
@@ -1967,6 +2030,15 @@ msgstr ""
 
 #: descriptions.derangement_obsessivecompulsive_desc
 msgctxt "descriptions.derangement_obsessivecompulsive_desc"
+msgid "Load MO or PO file."
+msgstr ""
+
+#: descriptions.derangement_obtenebration
+msgid "Shadow Infestation (Obtenebration)"
+msgstr ""
+
+#: descriptions.derangement_obtenebration_desc
+msgctxt "descriptions.derangement_obtenebration_desc"
 msgid "Load MO or PO file."
 msgstr ""
 
@@ -2007,12 +2079,48 @@ msgctxt "descriptions.derangement_posttraumaticstressdisorder_desc"
 msgid "Load MO or PO file."
 msgstr ""
 
+#: descriptions.derangement_potence
+msgid "Disdain of Weakness (Potence)"
+msgstr ""
+
+#: descriptions.derangement_potence_desc
+msgctxt "descriptions.derangement_potence_desc"
+msgid "Load MO or PO file."
+msgstr ""
+
 #: descriptions.derangement_powerobjectfixation
 msgid "Power-Object Fixation"
 msgstr ""
 
 #: descriptions.derangement_powerobjectfixation_desc
 msgctxt "descriptions.derangement_powerobjectfixation_desc"
+msgid "Load MO or PO file."
+msgstr ""
+
+#: descriptions.derangement_presence
+msgid "Unconscious Influence (Presence)"
+msgstr ""
+
+#: descriptions.derangement_presence_desc
+msgctxt "descriptions.derangement_presence_desc"
+msgid "Load MO or PO file."
+msgstr ""
+
+#: descriptions.derangement_protean
+msgid "Uncontrolled Shifting (Protean)"
+msgstr ""
+
+#: descriptions.derangement_protean_desc
+msgctxt "descriptions.derangement_protean_desc"
+msgid "Load MO or PO file."
+msgstr ""
+
+#: descriptions.derangement_quietus
+msgid "Blood Fetishism (Quietus)"
+msgstr ""
+
+#: descriptions.derangement_quietus_desc
+msgctxt "descriptions.derangement_quietus_desc"
 msgid "Load MO or PO file."
 msgstr ""
 
@@ -2072,6 +2180,15 @@ msgctxt "descriptions.derangement_selfdefeatingpersonalitydisorder_desc"
 msgid "Load MO or PO file."
 msgstr ""
 
+#: descriptions.derangement_serpentis
+msgid "Disregard of Human Form (Serpentis)"
+msgstr ""
+
+#: descriptions.derangement_serpentis_desc
+msgctxt "descriptions.derangement_serpentis_desc"
+msgid "Load MO or PO file."
+msgstr ""
+
 #: descriptions.derangement_synesthesia
 msgid "Synesthesia"
 msgstr ""
@@ -2088,6 +2205,20 @@ msgstr ""
 #: descriptions.derangement_thaumaturgicalglossolalia_desc
 msgctxt "descriptions.derangement_thaumaturgicalglossolalia_desc"
 msgid "Load MO or PO file."
+msgstr ""
+
+#: descriptions.derangement_vicissitude
+msgid "Uncontrolled Flow (Vicissitude)"
+msgstr ""
+
+#: descriptions.derangement_vicissitude_desc
+msgctxt "descriptions.derangement_vicissitude_desc"
+msgid "Load MO or PO file."
+msgstr ""
+
+#: descriptions.disciplines
+msgctxt "descriptions.disciplines"
+msgid "Disciplines"
 msgstr ""
 
 #: descriptions.discipline_animalism
@@ -5658,7 +5789,7 @@ msgid "Agg"
 msgstr ""
 
 #: tmain.combobox2.text
-msgid "ru"
+msgid "en"
 msgstr ""
 
 #: tmain.label1.caption
