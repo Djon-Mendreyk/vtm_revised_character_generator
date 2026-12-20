@@ -10,16 +10,6 @@ uses
   DefaultTranslator, LCLTranslator;
 
 type
-  TMeritBlock = record
-    Rating: array of integer;
-    MeritType: string;
-    CanBeActivated: boolean;
-    Effect: record
-      MeritDifficultyEffect, MeritDicepoolEffect: integer;
-      end;
-  end;
-
-type
   TMeritData = specialize TDictionary<string, TMeritBlock>;
 
 type
@@ -54,8 +44,18 @@ procedure MerBlock(Name: string; InpRating: array of integer;
   InpMeritType: string; InpCanBeActivated: boolean = False;
   InpDicepool: integer = 0; InpDifficulty: integer = 0);
 procedure DisDictionaryFill;
-procedure DisDictionaryFree;
 
+var
+  VTMDosNed: TVTMDosNed;
+  power, Checked, i, j: integer;
+  line: string;
+  RadioPoints: array[1..7] of TRadioButton;
+  MeritData: TMeritData;
+  SelectedMerit: TMeritBlock;
+
+implementation
+
+function GetMerFlaw: Merit;
 const
   MeritsList: array of TTreeList = ((Name: @MeritType_Physical;
     List: (@Merit_AcuteSense, @Merit_Ambidextrous, @Merit_EatFood,
@@ -84,7 +84,7 @@ const
     @Merit_NineLives, @Merit_TrueFaith, @Merit_TouchofFrost,
     @Merit_RepulsedbyGarlic, @Merit_Cursed, @Merit_CastNoReflection,
     @Merit_EeriePresence, @Merit_RepelledbyCrosses, @Merit_CantCrossRunningWater,
-    @Merit_Haunted, @Merit_GridoftheDamned, @Merit_DarkFate, @Merit_LightSensitive)),
+    @Merit_Haunted, @Merit_GripoftheDamned, @Merit_DarkFate, @Merit_LightSensitive)),
     (Name: @Clan_Malkavian; List: (@Merit_ImmaculateAura, @Merit_DeadenedNerves,
     @Merit_BenevolentBlood, @Merit_SympatheticBond, @Merit_DisembodiedMentor,
     @Merit_Stigmata, @Merit_Infectious)), (Name: @BackgroundType_Ghouls;
@@ -131,15 +131,16 @@ const
     @Merit_VictimoftheMasquerade, @Merit_GuiltWracked, @Merit_ElysiumRegular,
     @Merit_FormerGhoul, @Merit_Harmless, @Merit_Protege, @Merit_Rep,
     @Merit_SabbatSurvivor, @Merit_Boon, @Merit_Bullyboy, @Merit_OldPal,
-    @Merit_OpenRoad, @Merit_ScholarofEnemies, @Merit_SheriffsFriend,
-    @Merit_Domain, @Merit_AlternateIndentify, @Merit_FriendoftheUnderground,
-    @Merit_Mole, @Merit_RisingStar, @Merit_HolderofOffice, @Merit_ClanFriendship,
-    @Merit_BrokenBond, @Merit_PrimogenFriendship, @Merit_Harpy,
-    @Merit_Primogen, @Merit_BotchedPresentation, @Merit_Expendable,
-    @Merit_InCompleteUnderstanding, @Merit_NewArrival, @Merit_NewKid,
-    @Merit_RecruitmentTraget, @Merit_Sympathizer, @Merit_Bound,
-    @Merit_Catspaw, @Merit_EscapeTarget, @Merit_Failure, @Merit_MasqueradeBreaker,
-    @Merit_OldFlame, @Merit_RivalSires, @Merit_Uppity, @Merit_DisgraceTotheBlood,
+    @Merit_OpenRoad, @Merit_ScholarofEnemies, @Merit_ScholarofOthers,
+    @Merit_SheriffsFriend, @Merit_Domain, @Merit_AlternateIndentify,
+    @Merit_FriendoftheUnderground, @Merit_Mole, @Merit_RisingStar,
+    @Merit_HolderofOffice, @Merit_ClanFriendship, @Merit_BrokenBond,
+    @Merit_PrimogenFriendship, @Merit_Harpy, @Merit_Primogen,
+    @Merit_BotchedPresentation, @Merit_Expendable, @Merit_InCompleteUnderstanding,
+    @Merit_NewArrival, @Merit_NewKid, @Merit_RecruitmentTraget,
+    @Merit_Sympathizer, @Merit_Bound, @Merit_Catspaw, @Merit_EscapeTarget,
+    @Merit_Failure, @Merit_MasqueradeBreaker, @Merit_OldFlame,
+    @Merit_RivalSires, @Merit_Uppity, @Merit_DisgraceTotheBlood,
     @Merit_FormerPrince, @Merit_HuntedLikeADog, @Merit_Narc,
     @Merit_SleepingWiththeEnemy, @Merit_ClanEnmity, @Merit_LoathsomeRegnat,
     @Merit_Overextended, @Merit_BloodHunted, @Merit_Laughingstock,
@@ -158,18 +159,8 @@ const
     @Merit_JiltedParamour, @Merit_ExtremeParanoia, @Merit_Poverty,
     @Merit_PrestationDebt, @Merit_RecentlyArisen, @Merit_Routine,
     @Merit_Vainglorious, @Merit_LoyalChilde, @Merit_Enlightened)));
-
 var
-  VTMDosNed: TVTMDosNed;
-  power, Checked, i, j: integer;
-  line: string;
-  RadioPoints: array[1..7] of TRadioButton;
-  MeritData: TMeritData;
-  SelectedMerit: TMeritBlock;
-
-implementation
-
-function GetMerFlaw: Merit;
+  treepointer: TTreeNode;
 begin
   with TVTMDosNed.Create(Application) do
   try
@@ -178,10 +169,9 @@ begin
     for i := 0 to High(MeritsList) do
     begin
       TreeView1.Items.Add(nil, string(MeritsList[i].Name^));
-      TreeView1.Items.AddChild(TreeView1.Items.FindNodeWithText(
-        string(MeritsList[i].Name^)), string(MeritType_Merit));
-      TreeView1.Items.AddChild(TreeView1.Items.FindNodeWithText(
-        string(MeritsList[i].Name^)), string(MeritType_Flaw));
+      treepointer := TreeView1.Items.GetLastNode;
+      TreeView1.Items.AddChild(treepointer, string(MeritType_Merit));
+      TreeView1.Items.AddChild(treepointer, string(MeritType_Flaw));
       for j := 0 to High(MeritsList[i].List) do
         if MeritData[string(MeritsList[i].List[j]^)].MeritType = MeritType_Merit then
           TreeView1.Items.AddChild(TreeView1.Items.FindNodeWithTextPath(
@@ -316,7 +306,7 @@ begin
   MerBlock(Merit_RepelledbyCrosses, [3], MeritType_Flaw);
   MerBlock(Merit_CantCrossRunningWater, [3], MeritType_Flaw);
   MerBlock(Merit_Haunted, [3], MeritType_Flaw);
-  MerBlock(Merit_GridoftheDamned, [4], MeritType_Flaw);
+  MerBlock(Merit_GripoftheDamned, [4], MeritType_Flaw);
   MerBlock(Merit_DarkFate, [5], MeritType_Flaw, True, -1, 0);
   MerBlock(Merit_LightSensitive, [5], MeritType_Flaw);
   MerBlock(Merit_PaleAura, [1], MeritType_Merit);
@@ -342,7 +332,7 @@ begin
   MerBlock(Merit_BenevolentBlood, [1], MeritType_Merit);
   MerBlock(Merit_SympatheticBond, [5], MeritType_Merit);
   MerBlock(Merit_DisembodiedMentor, [5], MeritType_Merit);
-  MerBlock(Merit_Stigmata, [2, 3, 4], MeritType_Flaw, True, 0, 1);
+  MerBlock(Merit_Stigmata, [2, 4], MeritType_Flaw, True, 0, 1);
   MerBlock(Merit_Infectious, [3], MeritType_Flaw);
   MerBlock(Merit_LizardLimbs, [1], MeritType_Merit, True, -3);
   MerBlock(Merit_LongFingers, [1], MeritType_Merit, True, 1);
@@ -437,6 +427,7 @@ begin
   MerBlock(Merit_OpenRoad, [2], MeritType_Merit);
   MerBlock(Merit_FormerGhoul, [1], MeritType_Merit, True, 0, -1);
   MerBlock(Merit_ScholarofEnemies, [2], MeritType_Merit);
+  MerBlock(Merit_ScholarofOthers, [2], MeritType_Merit);
   MerBlock(Merit_RecruitmentTraget, [1], MeritType_Flaw);
   MerBlock(Merit_NewKid, [1], MeritType_Flaw, True, 0, 1);
   MerBlock(Merit_BotchedPresentation, [1], MeritType_Flaw);
@@ -516,11 +507,6 @@ begin
   MerBlock(Merit_Vainglorious, [1, 2, 3], MeritType_Flaw, True, 0, 1);
   MerBlock(Merit_LoyalChilde, [3], MeritType_Merit);
   MerBlock(Merit_Enlightened, [1, 2, 3, 4, 5, 6, 7], MeritType_Merit, True, 0, 1);
-end;
-
-procedure DisDictionaryFree;
-begin
-  MeritData.Free;
 end;
 
 function TVTMDosNed.State: Merit;//Form Output

@@ -1,5 +1,5 @@
 {"version":1,"strings":[
-{"hash":79201837,"name":"tvtmdisciplines.caption","sourcebytes":[208,146,209,139,208,177,208,190,209,128,32,208,180,208,184,209,129,209,134,208,184,208,191,208,187,208,184,208,189],"value":"\u0412\u044B\u0431\u043E\u0440 \u0434\u0438\u0441\u0446\u0438\u043F\u043B\u0438\u043D"},
+{"hash":3804515,"name":"tvtmdisciplines.caption","sourcebytes":[68,105,115,99,105,112,108,105,110,101,115],"value":"Disciplines"},
 {"hash":92844103,"name":"tvtmdisciplines.label1.caption","sourcebytes":[82,97,116,105,110,103],"value":"Rating"},
 {"hash":168009941,"name":"tvtmdisciplines.label2.caption","sourcebytes":[68,105,115,99,105,112,108,105,110,101],"value":"Discipline"},
 {"hash":18340,"name":"tvtmdisciplines.button1.caption","sourcebytes":[65,100,100],"value":"Add"}

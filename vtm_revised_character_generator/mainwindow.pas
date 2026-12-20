@@ -7,16 +7,13 @@ interface
 uses
   Classes, SysUtils, Forms, Controls, Graphics, Dialogs, ExtCtrls, Menus,
   StdCtrls, Buttons, ComCtrls, Grids, ActnList, Spin, Interfaces,
-  NatureWindow, DisciplinesWindow,
-  AddDataWindow, MeritsWindow, BackgroundsWindow, PsyhosesWindow,
-  Descriptions, ExtraAbilityFrame,
+  NatureWindow, DisciplinesWindow, AddDataWindow, MeritsWindow,
+  BackgroundsWindow, PsyhosesWindow, Descriptions, ExtraAbilityFrame,
   CharacterData, PointValue, LazUTF8, LazNumEdit, fpjson, jsonparser,
-  jsonscanner, Math, DefaultTranslator, LCLTranslator;
-
-type
+  jsonscanner, Math, DefaultTranslator, LCLTranslator, Generics.Collections;
 
   { TMain }
-
+type
   TMain = class(TForm)
     Button1: TButton;
     Button10: TButton;
@@ -127,7 +124,7 @@ type
     LabelAuthor: TLabel;
     Label43: TLabel;
     Label44: TLabel;
-    Labelblood: TLabel;
+    Label46: TLabel;
     Label4: TLabel;
     Label21: TLabel;
     Label22: TLabel;
@@ -214,7 +211,10 @@ type
     procedure PointPaint(col, row, Value: integer; mode: boolean = False);
     procedure SetValue(NameVar: string; Value: variant);
     function GetValue(NameVar: string): variant;
+    procedure DictionaryFree;
+    procedure AllDictionaryFill;
   private
+
   public
 
   end;
@@ -248,7 +248,7 @@ const
     @Ability_Piloting, @Ability_Ride, @Ability_SleightofHand,
     @Ability_Demolitions, @Ability_Hunting, @Ability_ProfessionalSkill);
   KnowledgeList: array of pointer =
-    (@Ability_AreaKnowledge, @Ability_Knowledge, @Ability_Bureaucracy,
+    (@Ability_AreaKnowledge, @Ability_Lore, @Ability_Bureaucracy,
     @Ability_CitySecrets, @Ability_ClanKnowledge, @Ability_LoreCamarilla,
     @Ability_LoreSabbat, @Ability_LoreBlackHand, @Ability_LoreSewer,
     @Ability_Enigmas, @Ability_Cryptography, @Ability_History,
@@ -271,7 +271,6 @@ var
   EditList: array[1..7] of TComponent;
   Character: TCharacterData;
   FileStrings: TStringList;
-
 
 implementation
 
@@ -600,14 +599,14 @@ begin
       end
       else
         Image2.Canvas.FillRect(349 + i * 24, 1120, 361 + i * 24, 1133);
-      if CheckBox1.Checked = True then
+      if CheckBox1.Checked then
         if Character.Willpower > i then
         begin//Temperary Will
           Image2.Canvas.MoveTo(349 + i * 24, 1120);
           Image2.Canvas.LineTo(361 + i * 24, 1133);
         end;
     end;
-    if CheckBox1.Checked = True then
+    if CheckBox1.Checked then
     begin
       for i := 0 to Character.Bloodpool - 1 do//BloodPool
       begin
@@ -713,7 +712,7 @@ begin
           Name := json.FindPath('Merits').Items[i].FindPath('Name').AsString;
           Rating := json.FindPath('Merits').Items[i].FindPath('Rating').AsInt64;
           if json.FindPath('Merits').Items[i].FindPath('MeritType') = nil then
-            MeritType := 'Не указано'
+            MeritType := NotSelect
           else
             MeritType := json.FindPath('Merits').Items[i].FindPath(
               'MeritType').AsString;
@@ -1002,7 +1001,8 @@ procedure TMain.CheckBox2Change(Sender: TObject);//Elder Atributes and Abilities
 var
   temp1: ^TStrings;
 begin
-  if CheckBox2.Checked = True then temp1 := @TPointValue(Fields[43]).Items
+  if CheckBox2.Checked then
+    temp1 := @TPointValue(Fields[43]).Items
   else
     temp1 := @TPointValue(Fields[39]).Items;
   for i := 0 to 38 do
@@ -1010,7 +1010,8 @@ begin
     TPointValue(Fields[i]).Items := temp1^;
     TPointValue(Fields[i]).Update;
   end;
-  if ExtraAbilitys.Count <> 0 then for i := 0 to High(ExtraAbilitys.Count) do
+  if ExtraAbilitys.Count <> 0 then
+    for i := 0 to ExtraAbilitys.Count - 1 do
       with Tframe0(ExtraAbilitys[i]).CheckGroup1 do
       begin
         Items := temp1^;
@@ -1028,6 +1029,25 @@ end;
 
 procedure TMain.ComboBox2Change(Sender: TObject);//Lang change
 const
+  labelarray: array of pointer =
+    (@Attribute_Strenght_Desc, @Attribute_Dexterity_Desc,
+    @Attribute_Stamina_Desc, @Attribute_Charisma_Desc,
+    @Attribute_Manipulation_Desc, @Attribute_Appearance_Desc,
+    @Attribute_Perception_Desc, @Attribute_Intellegence_Desc,
+    @Attribute_Wits_Desc, @Ability_Alertness_Desc, @Ability_Athletics_Desc,
+    @Ability_Brawl_Desc, @Ability_Dodge_Desc, @Ability_Empathy_Desc,
+    @Ability_Expression_Desc, @Ability_Intimidation_Desc, @Ability_Leadership_Desc,
+    @Ability_Streetwise_Desc, @Ability_Subterfuge_Desc, @Ability_AnimalKen_Desc,
+    @Ability_Crafts_Desc, @Ability_Drive_Desc, @Ability_Etiquette_Desc,
+    @Ability_Firearms_Desc, @Ability_Melee_Desc, @Ability_Perfomance_Desc,
+    @Ability_Security_Desc, @Ability_Stealth_Desc, @Ability_Survival_Desc,
+    @Ability_Academics_Desc, @Ability_Computer_Desc, @Ability_Finance_Desc,
+    @Ability_Investigation_Desc, @Ability_Law_Desc, @Ability_Linguistics_Desc,
+    @Ability_Medicine_Desc, @Ability_Occult_Desc, @Ability_Politics_Desc,
+    @Ability_Science_Desc, @Virtue_ConscienceConviction_Desc,
+    @Virtue_SelfControlInstincts_Desc, @Virtue_Courage_Desc,
+    @HumanityPath_Desc, @PermanentWillpower_Desc, @TemporaryWillpower_Desc,
+    @BloodPool_Desc);
   ClanList: array of pointer =
     (@Clan_Assamites, @Clan_Brujah, @Clan_Gangrel, @Clan_Giovanni,
     @Clan_Lasombra, @Clan_Malkavian, @Clan_Nosferatu, @Clan_FollowersofSet,
@@ -1044,6 +1064,7 @@ begin
   ComboBox1.Sorted := True;
   for i := 0 to ExtraAbilitys.Count - 1 do
   begin
+    Tframe0(ExtraAbilitys[i]).ComboBox1.Sorted := False;
     Tframe0(ExtraAbilitys[i]).ComboBox1.Items.Clear;
     Tframe0(ExtraAbilitys[i]).ComboBox1.Items.Add('');
     case Tframe0(ExtraAbilitys[i]).SkillType of
@@ -1055,13 +1076,19 @@ begin
         for j := 0 to High(KnowledgeList) do
           Tframe0(ExtraAbilitys[i]).AddHint(string(KnowledgeList[j]^));
     end;
+    Tframe0(ExtraAbilitys[i]).ComboBox1.Sorted := True;
   end;
   DictionaryFree;
-  DisDictionaryFree;
-  DerangementsDictionaryFree;
-  DictionaryFill;
-  DisDictionaryFill;
-  DerangementsDictionaryFill;
+  AllDictionaryFill;
+  for i := 0 to High(labelarray) do
+  begin
+    line := string(labelarray[i]^);
+    DataBlock.Add(string((FindComponent(Format('Label%d', [i + 1])) as TLabel).Caption),
+      line.Split('|'));
+  end;
+  DataBlock.Add(LabelTalant.Caption, AbilityType_Talents_Desc.Split('|'));
+  DataBlock.Add(LabelSkill.Caption, AbilityType_Skills_Desc.Split('|'));
+  DataBlock.Add(LabelKnow.Caption, AbilityType_Knowledge_Desc.Split('|'));
 end;
 
 procedure TMain.FormClose(Sender: TObject; var CloseAction: TCloseAction);
@@ -1071,8 +1098,6 @@ begin
   FreeAndNil(GridList);
   FreeAndNil(EditList);
   DictionaryFree;
-  DisDictionaryFree;
-  DerangementsDictionaryFree;
 end;
 
 procedure TMain.FormCreate(Sender: TObject);//Start programm
@@ -1087,9 +1112,7 @@ begin
   for i := 0 to 47 do
     Fields.Add(FindComponent('CheckGroup' + IntToStr(i + 1)));
   Button11Click(Button11);
-  DictionaryFill;
-  DisDictionaryFill;
-  DerangementsDictionaryFill;
+  AllDictionaryFill;
   ComboBox2Change(ComboBox2);
 end;
 
@@ -1152,8 +1175,9 @@ begin
             for i := j to k - 1 do
               Character.Backgrounds[i] := Character.Backgrounds[i + 1];
           Character.Backgrounds[k] := temp2;
-        end;
-        3: begin
+        end
+        else
+        begin
           temp2 := Character.Disciplines[k];
           if j > k then
             for i := 0 to j - k - 1 do
@@ -1276,6 +1300,24 @@ begin
       GridList[3].InsertRowWithValues(GridList[3].RowCount,
         [IntToStr(GridList[3].RowCount), Character.Disciplines[i].Name,
         IntToStr(Character.Disciplines[i].Rating)]);
+end;
+
+procedure TMain.DictionaryFree;
+begin
+  MeritsWindow.MeritData.Free;
+  Descriptions.DataBlock.Free;
+  Descriptions.DataBackgrounds.Free;
+  Descriptions.DataNature.Free;
+  Descriptions.DataDisciplines.Free;
+  Descriptions.DataMerits.Free;
+  PsyhosesWindow.DerangementsData.Free;
+end;
+
+procedure TMain.AllDictionaryFill;
+begin
+  DictionaryFill;
+  DisDictionaryFill;
+  DerangementsDictionaryFill;
 end;
 
 end.

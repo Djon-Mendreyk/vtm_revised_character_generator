@@ -8,6 +8,7 @@ uses
   Classes, SysUtils, Dialogs;
 
 type
+
   BackGrAndDisc = record
     Name: string;
     Rating: integer;

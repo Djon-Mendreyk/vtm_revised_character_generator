@@ -61,6 +61,7 @@ object Frame0: TFrame0
     Items.Strings = (
       ''
     )
+    Sorted = True
     TabOrder = 2
   end
 end

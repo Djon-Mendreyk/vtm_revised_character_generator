@@ -4,7 +4,7 @@ object VTMDisciplines: TVTMDisciplines
   Top = 238
   Width = 1164
   BorderIcons = [biSystemMenu]
-  Caption = 'Выбор дисциплин'
+  Caption = 'Disciplines'
   ClientHeight = 568
   ClientWidth = 1164
   Constraints.MinHeight = 450
@@ -80,8 +80,8 @@ object VTMDisciplines: TVTMDisciplines
   end
   object TreeView1: TTreeView
     Left = 880
-    Height = 440
-    Top = 72
+    Height = 432
+    Top = 80
     Width = 272
     ReadOnly = True
     RowSelect = True

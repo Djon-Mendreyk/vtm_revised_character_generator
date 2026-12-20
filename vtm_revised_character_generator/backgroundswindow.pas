@@ -22,6 +22,7 @@ type
     procedure CheckGroup1ItemClick(Sender: TObject; Index: integer);
     procedure TreeView1Change(Sender: TObject; Node: TTreeNode);
   private
+    power: integer;
     function Background: BackGrAndDisc;
   public
     property PlayerBackground: BackGrAndDisc read Background;
@@ -29,6 +30,13 @@ type
 
 function GetBackground(More: boolean = False): BackGrAndDisc;
 
+var
+  VTMBiography: TBackground;
+  i, j: integer;
+
+implementation
+
+function GetBackground(More: boolean = False): BackGrAndDisc;
 const
   BackgroundsList: array of TTreeList =
     ((Name: @BackgroundType_Common;
@@ -37,20 +45,13 @@ const
     @Background_Status, @Background_Generation, @Background_Herd,
     @Background_Retainers)),
     (Name: @BackgroundType_Elder; List: (@Background_ElderGeneration,
-    @Background_ElderStatus, @Background_Age, @Background_Armory)),
+    @Background_ElderStatus, @Background_Age, @Background_MilitaryForce)),
     (Name: @BackgroundType_Thinblooded;List:(@Background_Insight)),
     (Name: @BackgroundType_Ghouls; List:(@Background_Domitor)),
     (Name: @BackgroundType_Sabbat; List:(@Background_BlackHandMembership,
     @Background_Rituals, @Background_AlternateIdentity, @Background_SabbatStatus)),
     (Name: @Clan_Nosferatu; List:(@Background_InformationNetwork)));
-
-var
-  VTMBiography: TBackground;
-  i, j, power: integer;
-
-implementation
-
-function GetBackground(More: boolean = False): BackGrAndDisc;
+  var treepointer:TTreeNode;
 begin
   with TBackground.Create(Application) do
     // Создание экземпляра формы.
@@ -58,9 +59,10 @@ begin
     power := 1;
     for i := 0 to High(BackgroundsList) do
     begin
-      TreeView1.Items.Add(nil, String(BackgroundsList[i].Name^));
+      TreeView1.Items.Add(nil, string(BackgroundsList[i].Name^));
+      treepointer:=TreeView1.Items.GetLastNode;
       for j := 0 to High(BackgroundsList[i].List) do
-        TreeView1.Items.AddChild(TreeView1.Items.FindNodeWithText(String(BackgroundsList[i].Name^)), String(BackgroundsList[i].List[j]^));
+        TreeView1.Items.AddChild(treepointer, string(BackgroundsList[i].List[j]^));
     end;
     TreeView1.FullCollapse;
     TreeView1.AlphaSort;
@@ -104,9 +106,7 @@ begin
   if Node.Parent = nil then
     Label1.Caption := ''
   else
-  begin
     Label1.Caption := Node.Text;
-  end;
   GetMemoText(Memo1, Label1.Caption, 2);
 end;
 

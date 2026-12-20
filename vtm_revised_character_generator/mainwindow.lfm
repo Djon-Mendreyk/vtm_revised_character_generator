@@ -1728,7 +1728,7 @@ object Main: TMain
         ParentFont = False
         OnClick = Label1Click
       end
-      object Labelblood: TLabel
+      object Label46: TLabel
         Left = 634
         Height = 20
         Top = 435

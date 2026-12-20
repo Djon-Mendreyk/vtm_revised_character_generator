@@ -28,6 +28,13 @@ type
 
 function Nat: string;
 
+var
+  VTMNature: TVTMNature;
+  i, j: integer;
+
+implementation
+
+function Nat: string;
 const
   NatureList: array of TTreeList = ((Name: @BackgroundType_Common;
     List: (@Archetype_Architect, @Archetype_Autocrat, @Archetype_Conformist,
@@ -47,14 +54,8 @@ const
     List: (@Archetype_Capitalist, @Archetype_Chameleon, @Archetype_CreepShow,
     @Archetype_Enigma, @Archetype_EyeoftheStorm, @Archetype_Guru,
     @Archetype_Sadist, @Archetype_Sociopath)));
-
 var
-  VTMNature: TVTMNature;
-  i, j: integer;
-
-implementation
-
-function Nat: string;
+  treepointer: TTreeNode;
 begin
   with TVTMNature.Create(Application) do
     // Создание экземпляра формы.
@@ -62,9 +63,9 @@ begin
     for i := 0 to High(NatureList) do
     begin
       TreeView1.Items.Add(nil, string(NatureList[i].Name^));
+      treepointer := TreeView1.Items.GetLastNode;
       for j := 0 to High(NatureList[i].List) do
-        TreeView1.Items.AddChild(TreeView1.Items.FindNodeWithText(
-          string(NatureList[i].Name^)), string(NatureList[i].List[j]^));
+        TreeView1.Items.AddChild(treepointer, string(NatureList[i].List[j]^));
     end;
     TreeView1.FullCollapse;
     TreeView1.AlphaSort;
@@ -101,9 +102,7 @@ begin
   if Node.Parent = nil then
     Label1.Caption := ''
   else
-  begin
     Label1.Caption := Node.Text;
-  end;
   GetMemoText(Memo1, Label1.Caption, 4);
 end;
 

@@ -9,7 +9,7 @@ uses
 
 procedure GetMemoText(Memo: TMemo; line: string; DictionaryType: byte);
 procedure DictionaryFill;
-procedure DictionaryFree;
+procedure DictFill;
 
 type
   TData = specialize TDictionary<string, TStringArray>;
@@ -19,11 +19,21 @@ type
     List: array of Pointer;
   end;
 
+  TMeritBlock = record
+    Rating: array of integer;
+    MeritType: string;
+    CanBeActivated: boolean;
+    Effect: record
+      MeritDifficultyEffect, MeritDicepoolEffect: integer;
+      end;
+  end;
+
 const
   NoLOC = 'Load MO or PO file.';
 
 resourcestring
   SelectItem = 'Select Item.';
+  NotSelect = 'Not Select';
   HP_ExtraHP = 'Bruised (2)';
   HP_Bruised = 'Bruised';
   HP_Hurt = 'Hurt';
@@ -33,92 +43,51 @@ resourcestring
   HP_Crippled = 'Crippled';
   HP_Incapacitated = 'Incapacitated';
 
-  Attribute_Strenght = 'Strenght';
   Attribute_Strenght_Desc = NoLOC;
-  Attribute_Dexterity = 'Dexterity';
   Attribute_Dexterity_Desc = NoLOC;
-  Attribute_Stamina = 'Stamina';
   Attribute_Stamina_Desc = NoLOC;
-  Attribute_Charisma = 'Charisma';
   Attribute_Charisma_Desc = NoLOC;
-  Attribute_Manipulation = 'Manipulation';
   Attribute_Manipulation_Desc = NoLOC;
-  Attribute_Appearance = 'Appearance';
   Attribute_Appearance_Desc = NoLOC;
-  Attribute_Perception = 'Perception';
   Attribute_Perception_Desc = NoLOC;
-  Attribute_Intellegence = 'Intellegence';
   Attribute_Intellegence_Desc = NoLOC;
-  Attribute_Wits = 'Wits';
   Attribute_Wits_Desc = NoLOC;
 
-  AbilityType_Talents = 'Talents';
   AbilityType_Talents_Desc = NoLOC;
-  AbilityType_Skills = 'Skills';
   AbilityType_Skills_Desc = NoLOC;
-  AbilityType_Knowledge = 'Knowledge';
   AbilityType_Knowledge_Desc = NoLOC;
 
-  Ability_Alertness = 'Alertness';
   Ability_Alertness_Desc = NoLOC;
-  Ability_Athletics = 'Athletics';
   Ability_Athletics_Desc = NoLOC;
-  Ability_Brawl = 'Brawl';
   Ability_Brawl_Desc = NoLOC;
-  Ability_Dodge = 'Dodge';
   Ability_Dodge_Desc = NoLOC;
-  Ability_Empathy = 'Empathy';
   Ability_Empathy_Desc = NoLOC;
-  Ability_Expression = 'Expression';
   Ability_Expression_Desc = NoLOC;
-  Ability_Intimidation = 'Intimidation';
   Ability_Intimidation_Desc = NoLOC;
-  Ability_Leadership = 'Leadership';
   Ability_Leadership_Desc = NoLOC;
-  Ability_Streetwise = 'Streetwise';
   Ability_Streetwise_Desc = NoLOC;
-  Ability_Subterfuge = 'Subterfuge';
   Ability_Subterfuge_Desc = NoLOC;
-  Ability_AnimalKen = 'Animal Ken';
   Ability_AnimalKen_Desc = NoLOC;
-  Ability_Crafts = 'Crafts';
   Ability_Crafts_Desc = NoLOC;
-  Ability_Drive = 'Drive';
   Ability_Drive_Desc = NoLOC;
-  Ability_Etiquette = 'Etiquette';
   Ability_Etiquette_Desc = NoLOC;
-  Ability_Firearms = 'Firearms';
   Ability_Firearms_Desc = NoLOC;
-  Ability_Melee = 'Melee';
   Ability_Melee_Desc = NoLOC;
-  Ability_Perfomance = 'Perfomance';
   Ability_Perfomance_Desc = NoLOC;
-  Ability_Security = 'Security';
   Ability_Security_Desc = NoLOC;
-  Ability_Stealth = 'Stealth';
   Ability_Stealth_Desc = NoLOC;
-  Ability_Survival = 'Survival';
   Ability_Survival_Desc = NoLOC;
-  Ability_Academics = 'Academics';
   Ability_Academics_Desc = NoLOC;
-  Ability_Computer = 'Computer';
   Ability_Computer_Desc = NoLOC;
-  Ability_Finance = 'Finance';
   Ability_Finance_Desc = NoLOC;
-  Ability_Investigation = 'Investigation';
   Ability_Investigation_Desc = NoLOC;
-  Ability_Law = 'Law';
   Ability_Law_Desc = NoLOC;
-  Ability_Linguistics = 'Linguistics';
   Ability_Linguistics_Desc = NoLOC;
-  Ability_Medicine = 'Medicine';
   Ability_Medicine_Desc = NoLOC;
-  Ability_Occult = 'Occult';
   Ability_Occult_Desc = NoLOC;
-  Ability_Politics = 'Politics';
   Ability_Politics_Desc = NoLOC;
-  Ability_Science = 'Science';
   Ability_Science_Desc = NoLOC;
+
   Ability_FortuneTelling = 'Fortune Telling';
   Ability_FortuneTelling_Desc = NoLOC;
   Ability_MalkavianTime = 'Malkavian Time';
@@ -185,8 +154,8 @@ resourcestring
   Ability_Hunting_Desc = NoLOC;
   Ability_Demolitions = 'Demolitions';
   Ability_Demolitions_Desc = NoLOC;
-  Ability_Knowledge = 'Knowledge of';
-  Ability_Knowledge_Desc = NoLOC;
+  Ability_Lore = 'Lore';
+  Ability_Lore_Desc = NoLOC;
   Ability_Bureaucracy = 'Bureaucracy';
   Ability_Bureaucracy_Desc = NoLOC;
   Ability_AreaKnowledge = 'Area Knowledge';
@@ -281,7 +250,7 @@ resourcestring
   Background_BlackHandMembership = 'Black Hand Membership';
   Background_Insight = 'Insight';
   Background_Rituals = 'Rituals';
-  Background_Armory = 'Armory';
+  Background_MilitaryForce = 'Military Force';
   Background_InformationNetwork = 'Information Network';
   Background_AlternateIdentity = 'Alternate Identity';
   Background_SabbatStatus = 'Sabbat Status';
@@ -299,7 +268,7 @@ resourcestring
   Background_ElderStatus_Desc = NoLOC;
   Background_Retainers_Desc = NoLOC;
   Background_Age_Desc = NoLOC;
-  Background_Armory_Desc = NoLOC;
+  Background_MilitaryForce_Desc = NoLOC;
   Background_Insight_Desc = NoLOC;
   Background_Domitor_Desc = NoLOC;
   Background_BlackHandMembership_Desc = NoLOC;
@@ -778,8 +747,8 @@ resourcestring
   Merit_CantCrossRunningWater_Desc = NoLOC;
   Merit_Haunted = 'Haunted';
   Merit_Haunted_Desc = NoLOC;
-  Merit_GridoftheDamned = 'Grid of the Damned';
-  Merit_GridoftheDamned_Desc = NoLOC;
+  Merit_GripoftheDamned = 'Grip of the Damned';
+  Merit_GripoftheDamned_Desc = NoLOC;
   Merit_DarkFate = 'Dark Fate';
   Merit_DarkFate_Desc = NoLOC;
   Merit_LightSensitive = 'Light-Sensitive';
@@ -991,9 +960,9 @@ resourcestring
   Merit_Unconvinced_Desc = NoLOC;
   Merit_Stereotype = 'Stereotype';
   Merit_Stereotype_Desc = NoLOC;
-  Merit_ThirstForInnocence = 'ThirstForInnocence';
+  Merit_ThirstForInnocence = 'Thirst For Innocence';
   Merit_ThirstForInnocence_Desc = NoLOC;
-  Merit_VictimoftheMasquerade = 'VictimoftheMasquerade';
+  Merit_VictimoftheMasquerade = 'Victim of the Masquerade';
   Merit_VictimoftheMasquerade_Desc = NoLOC;
   Merit_GuiltWracked = 'Guilt-Wracked';
   Merit_GuiltWracked_Desc = NoLOC;
@@ -1019,13 +988,15 @@ resourcestring
   Merit_OpenRoad_Desc = NoLOC;
   Merit_ScholarofEnemies = 'Scholar of Enemies';
   Merit_ScholarofEnemies_Desc = NoLOC;
+  Merit_ScholarofOthers = 'Scholar of Others';
+  Merit_ScholarofOthers_Desc = NoLOC;
   Merit_SheriffsFriend = 'Sheriff’s Friend';
   Merit_SheriffsFriend_Desc = NoLOC;
   Merit_Domain = 'Domain';
   Merit_Domain_Desc = NoLOC;
   Merit_AlternateIndentify = 'Alternate Indentify';
   Merit_AlternateIndentify_Desc = NoLOC;
-  Merit_FriendoftheUnderground = 'FriendoftheUnderground';
+  Merit_FriendoftheUnderground = 'Friend of the Underground';
   Merit_FriendoftheUnderground_Desc = NoLOC;
   Merit_Mole = 'Mole';
   Merit_Mole_Desc = NoLOC;
@@ -1200,8 +1171,8 @@ resourcestring
   Derangement_SanguinaryAnimism_Desc = NoLOC;
   Derangement_Berserk = 'Berserk';
   Derangement_Berserk_Desc = NoLOC;
-  Derangement_Bloodweats = 'Blood Sweats';
-  Derangement_Bloodweats_Desc = NoLOC;
+  Derangement_Bloodsweats = 'Blood Sweats';
+  Derangement_Bloodsweats_Desc = NoLOC;
   Derangement_Gluttony = 'Gluttony';
   Derangement_Gluttony_Desc = NoLOC;
   Derangement_Overcompensation = 'Overcompensation';
@@ -1274,47 +1245,10 @@ resourcestring
   Derangement_Quietus_Desc = NoLOC;
   Derangement_Serpentis = 'Disregard of Human Form (Serpentis)';
   Derangement_Serpentis_Desc = NoLOC;
-  {
-  Merit_='';
-  Merit__Desc= NoLOC;
-  Derangement_='';
-  Derangement__Desc= NoLOC;
-  }
+
 const
   DataArray: array of array [0..1] of pointer =
-    ((@Attribute_Strenght, @Attribute_Strenght_Desc),
-    (@Attribute_Dexterity, @Attribute_Dexterity_Desc),
-    (@Attribute_Stamina, @Attribute_Stamina_Desc),
-    (@Attribute_Charisma, @Attribute_Charisma_Desc),
-    (@Attribute_Manipulation, @Attribute_Manipulation_Desc),
-    (@Attribute_Appearance, @Attribute_Appearance_Desc),
-    (@Attribute_Perception, @Attribute_Perception_Desc),
-    (@Attribute_Intellegence, @Attribute_Intellegence_Desc),
-    (@Attribute_Wits, @Attribute_Wits_Desc), (@AbilityType_Talents,
-    @AbilityType_Talents_Desc), (@AbilityType_Skills, @AbilityType_Skills_Desc),
-    (@AbilityType_Knowledge, @AbilityType_Knowledge_Desc),
-    (@Ability_Alertness, @Ability_Alertness_Desc),
-    (@Ability_Athletics, @Ability_Athletics_Desc), (@Ability_Brawl, @Ability_Brawl_Desc),
-    (@Ability_Dodge, @Ability_Dodge_Desc), (@Ability_Empathy, @Ability_Empathy_Desc),
-    (@Ability_Expression, @Ability_Expression_Desc),
-    (@Ability_Intimidation, @Ability_Intimidation_Desc),
-    (@Ability_Leadership, @Ability_Leadership_Desc),
-    (@Ability_Streetwise, @Ability_Streetwise_Desc),
-    (@Ability_Subterfuge, @Ability_Subterfuge_Desc),
-    (@Ability_AnimalKen, @Ability_AnimalKen_Desc), (@Ability_Crafts,
-    @Ability_Crafts_Desc), (@Ability_Drive, @Ability_Drive_Desc),
-    (@Ability_Etiquette, @Ability_Etiquette_Desc),
-    (@Ability_Firearms, @Ability_Firearms_Desc), (@Ability_Melee, @Ability_Melee_Desc),
-    (@Ability_Perfomance, @Ability_Perfomance_Desc),
-    (@Ability_Security, @Ability_Security_Desc), (@Ability_Stealth,
-    @Ability_Stealth_Desc), (@Ability_Survival, @Ability_Survival_Desc),
-    (@Ability_Academics, @Ability_Academics_Desc),
-    (@Ability_Computer, @Ability_Computer_Desc), (@Ability_Finance,
-    @Ability_Finance_Desc), (@Ability_Investigation, @Ability_Investigation_Desc),
-    (@Ability_Law, @Ability_Law_Desc), (@Ability_Linguistics, @Ability_Linguistics_Desc),
-    (@Ability_Medicine, @Ability_Medicine_Desc), (@Ability_Occult, @Ability_Occult_Desc),
-    (@Ability_Politics, @Ability_Politics_Desc), (@Ability_Science,
-    @Ability_Science_Desc), (@Ability_MalkavianTime, @Ability_MalkavianTime_Desc),
+    ((@Ability_MalkavianTime, @Ability_MalkavianTime_Desc),
     (@Ability_Acrobatics, @Ability_Acrobatics_Desc),
     (@Ability_archery, @Ability_archery_Desc),
     (@Ability_areaknowledge, @Ability_areaknowledge_Desc),
@@ -1339,7 +1273,7 @@ const
     (@Ability_instruction, @Ability_instruction_Desc),
     (@Ability_interrogation, @Ability_interrogation_Desc),
     (@Ability_intrigue, @Ability_intrigue_Desc), (@Ability_intuition,
-    @Ability_intuition_Desc), (@Ability_knowledge, @Ability_knowledge_Desc),
+    @Ability_intuition_Desc), (@Ability_Lore, @Ability_Lore_Desc),
     (@Ability_lipreading, @Ability_lipreading_Desc),
     (@Ability_loreblackhand, @Ability_loreblackhand_Desc),
     (@Ability_lorecamarilla, @Ability_lorecamarilla_Desc),
@@ -1357,12 +1291,7 @@ const
     (@Ability_throwing, @Ability_throwing_Desc),
     (@Ability_ventriloquism, @Ability_ventriloquism_Desc),
     (@Ability_LoreUnderworld, @Ability_LoreUnderworld_Desc),
-    (@PermanentWillpower, @PermanentWillpower_Desc),
-    (@TemporaryWillpower, @TemporaryWillpower_Desc), (@BloodPool, @BloodPool_Desc),
-    (@HumanityPath, @HumanityPath_Desc), (@Virtue_ConscienceConviction,
-    @Virtue_ConscienceConviction_Desc), (@Virtue_SelfControlInstincts,
-    @Virtue_SelfControlInstincts_Desc), (@Virtue_Courage, @Virtue_Courage_Desc));
-  {,(@Ability_, @Ability__Desc)}
+    (@Ability_Scrounging, @Ability_Scrounging_Desc));
   DataArrayBackgrounds: array of array [0..1] of
     pointer = ((@Background_Allies, @Background_Allies_Desc),
     (@Background_Contacts, @Background_Contacts_Desc),
@@ -1377,7 +1306,7 @@ const
     (@Background_ElderStatus, @Background_ElderStatus_Desc),
     (@Background_Retainers, @Background_Retainers_Desc),
     (@Background_Age, @Background_Age_Desc),
-    (@Background_Armory, @Background_Armory_Desc),
+    (@Background_MilitaryForce, @Background_MilitaryForce_Desc),
     (@Background_Insight, @Background_Insight_Desc),
     (@Background_Domitor, @Background_Domitor_Desc),
     (@Background_BlackHandMembership, @Background_BlackHandMembership_Desc),
@@ -1537,7 +1466,6 @@ const
     (@Necromancy_VitreousPath, @Necromancy_VitreousPath_Desc),
     (@Necromancy_CenotaphPath, @Necromancy_CenotaphPath_Desc),
     (@Necromancy_MortuusPath, @Necromancy_MortuusPath_Desc));
-  {,(Thaumaturgy_, @Thaumaturgy__Desc)}
   DataArrayMerits: array of array [0..1] of
     pointer = ((@Merit_AcuteSense, @Merit_AcuteSense_Desc),
     (@Merit_Ambidextrous, @Merit_Ambidextrous_Desc),
@@ -1574,9 +1502,8 @@ const
     (@Merit_SoftHearted, @Merit_SoftHearted_Desc),
     (@Merit_SpeechImpediment, @Merit_SpeechImpediment_Desc),
     (@Merit_ShortFuse, @Merit_ShortFuse_Desc), (@Merit_Territorial,
-    @Merit_Territorial_Desc),
-    (@Merit_Vengeful, @Merit_Vengeful_Desc), (@Merit_Amnesia, @Merit_Amnesia_Desc),
-    (@Merit_Lunacy, @Merit_Lunacy_Desc),
+    @Merit_Territorial_Desc), (@Merit_Vengeful, @Merit_Vengeful_Desc),
+    (@Merit_Amnesia, @Merit_Amnesia_Desc), (@Merit_Lunacy, @Merit_Lunacy_Desc),
     (@Merit_WeakWilled, @Merit_WeakWilled_Desc),
     (@Merit_ConspicuousConsumption, @Merit_ConspicuousConsumption_Desc),
     (@Merit_PrestigiousSire, @Merit_PrestigiousSire_Desc),
@@ -1591,19 +1518,16 @@ const
     (@Merit_Medium, @Merit_Medium_Desc), (@Merit_MagicResistance,
     @Merit_MagicResistance_Desc), (@Merit_OracularAbility, @Merit_OracularAbility_Desc),
     (@Merit_SpiritMentor, @Merit_SpiritMentor_Desc),
-    (@Merit_Unbondable, @Merit_Unbondable_Desc),
-    (@Merit_Lucky, @Merit_Lucky_Desc), (@Merit_TrueLove, @Merit_TrueLove_Desc),
-    (@Merit_NineLives, @Merit_NineLives_Desc),
+    (@Merit_Unbondable, @Merit_Unbondable_Desc), (@Merit_Lucky, @Merit_Lucky_Desc),
+    (@Merit_TrueLove, @Merit_TrueLove_Desc), (@Merit_NineLives, @Merit_NineLives_Desc),
     (@Merit_TrueFaith, @Merit_TrueFaith_Desc), (@Merit_TouchofFrost,
-    @Merit_TouchofFrost_Desc),
-    (@Merit_RepulsedbyGarlic, @Merit_RepulsedbyGarlic_Desc),
-    (@Merit_Cursed, @Merit_Cursed_Desc),
-    (@Merit_CastNoReflection, @Merit_CastNoReflection_Desc),
-    (@Merit_EeriePresence, @Merit_EeriePresence_Desc),
+    @Merit_TouchofFrost_Desc), (@Merit_RepulsedbyGarlic, @Merit_RepulsedbyGarlic_Desc),
+    (@Merit_Cursed, @Merit_Cursed_Desc), (@Merit_CastNoReflection,
+    @Merit_CastNoReflection_Desc), (@Merit_EeriePresence, @Merit_EeriePresence_Desc),
     (@Merit_RepelledbyCrosses, @Merit_RepelledbyCrosses_Desc),
     (@Merit_CantCrossRunningWater, @Merit_CantCrossRunningWater_Desc),
-    (@Merit_Haunted, @Merit_Haunted_Desc), (@Merit_GridoftheDamned,
-    @Merit_GridoftheDamned_Desc),
+    (@Merit_Haunted, @Merit_Haunted_Desc), (@Merit_GripoftheDamned,
+    @Merit_GripoftheDamned_Desc),
     (@Merit_DarkFate, @Merit_DarkFate_Desc), (@Merit_LightSensitive,
     @Merit_LightSensitive_Desc), (@Merit_ImmaculateAura, @Merit_ImmaculateAura_Desc),
     (@Merit_DeadenedNerves, @Merit_DeadenedNerves_Desc),
@@ -1704,12 +1628,13 @@ const
     (@Merit_GuiltWracked, @Merit_GuiltWracked_Desc),
     (@Merit_ElysiumRegular, @Merit_ElysiumRegular_Desc),
     (@Merit_FormerGhoul, @Merit_FormerGhoul_Desc), (@Merit_Harmless,
-    @Merit_Harmless_Desc),
-    (@Merit_Protege, @Merit_Protege_Desc), (@Merit_Rep, @Merit_Rep_Desc),
-    (@Merit_SabbatSurvivor, @Merit_SabbatSurvivor_Desc), (@Merit_Boon, @Merit_Boon_Desc),
-    (@Merit_Bullyboy, @Merit_Bullyboy_Desc), (@Merit_OldPal, @Merit_OldPal_Desc),
-    (@Merit_OpenRoad, @Merit_OpenRoad_Desc), (@Merit_ScholarofEnemies,
-    @Merit_ScholarofEnemies_Desc), (@Merit_SheriffsFriend, @Merit_SheriffsFriend_Desc),
+    @Merit_Harmless_Desc), (@Merit_Protege, @Merit_Protege_Desc),
+    (@Merit_Rep, @Merit_Rep_Desc), (@Merit_SabbatSurvivor, @Merit_SabbatSurvivor_Desc),
+    (@Merit_Boon, @Merit_Boon_Desc), (@Merit_Bullyboy, @Merit_Bullyboy_Desc),
+    (@Merit_OldPal, @Merit_OldPal_Desc), (@Merit_OpenRoad, @Merit_OpenRoad_Desc),
+    (@Merit_ScholarofEnemies, @Merit_ScholarofEnemies_Desc),
+    (@Merit_ScholarofOthers, @Merit_ScholarofOthers_Desc),
+    (@Merit_SheriffsFriend, @Merit_SheriffsFriend_Desc),
     (@Merit_Domain, @Merit_Domain_Desc), (@Merit_AlternateIndentify,
     @Merit_AlternateIndentify_Desc), (@Merit_FriendoftheUnderground,
     @Merit_FriendoftheUnderground_Desc), (@Merit_Mole, @Merit_Mole_Desc),
@@ -1786,7 +1711,7 @@ const
     (@Derangement_Fugue, @Derangement_Fugue_Desc),
     (@Derangement_SanguinaryAnimism, @Derangement_SanguinaryAnimism_Desc), (
     @Derangement_Berserk, @Derangement_Berserk_Desc),
-    (@Derangement_Bloodweats, @Derangement_Bloodweats_Desc),
+    (@Derangement_Bloodsweats, @Derangement_Bloodsweats_Desc),
     (@Derangement_Gluttony, @Derangement_Gluttony_Desc),
     (@Derangement_Overcompensation, @Derangement_Overcompensation_Desc),
     (@Derangement_Phobia, @Derangement_Phobia_Desc),
@@ -1830,50 +1755,59 @@ const
     (@Derangement_Vicissitude, @Derangement_Vicissitude_Desc),
     (@Derangement_Quietus, @Derangement_Quietus_Desc),
     (@Derangement_Serpentis, @Derangement_Serpentis_Desc));
-  {,(@Merit_, @Merit__Desc),(@Derangement_,@Derangement__Desc)}
+
 var
   DataBlock, DataBackgrounds, DataNature, DataDisciplines, DataMerits: TData;
-  i: integer;
+  i, j: integer;
+
+const
+  Dictionaries: array[0..4] of ^TData =
+    (@DataBlock, @DataMerits, @DataBackgrounds, @DataDisciplines, @DataNature);
 
 implementation
 
 procedure DictionaryFill;
-var
-  line: string;
 begin
   DataBlock := TData.Create;
   DataBackgrounds := TData.Create;
   DataNature := TData.Create;
   DataDisciplines := TData.Create;
   DataMerits := TData.Create;
-  for i := 0 to High(DataArray) do
-  begin
-    line := string(DataArray[i][1]^);
-    DataBlock.Add(string(DataArray[i][0]^), line.Split('|'));
+  for j := 0 to 4 do
+    DictFill;
+end;
+
+procedure DictFill;
+var
+  line: string;
+  TempArray: array of array [0..1] of Pointer;
+begin
+  case j of
+    0: TempArray := DataArray;
+    1: TempArray := DataArrayMerits;
+    2: TempArray := DataArrayBackgrounds;
+    3: TempArray := DataArrayDisciplines
+    else
+      TempArray := DataArrayNature;
   end;
-  for i := 0 to High(DataArrayBackgrounds) do
+  for i := 0 to High(TempArray) do
   begin
-    line := string(DataArrayBackgrounds[i][1]^);
-    DataBackgrounds.Add(string(DataArrayBackgrounds[i][0]^), line.Split('|'));
+    line := string(TempArray[i][1]^);
+    Dictionaries[j]^.Add(string(TempArray[i][0]^), line.Split('|'));
   end;
-  for i := 0 to High(DataArrayNature) do
-  begin
-    line := string(DataArrayNature[i][1]^);
-    DataNature.Add(string(DataArrayNature[i][0]^), line.Split('|'));
-  end;
-  for i := 0 to High(DataArrayDisciplines) do
-  begin
-    line := string(DataArrayDisciplines[i][1]^);
-    DataDisciplines.Add(string(DataArrayDisciplines[i][0]^), line.Split('|'));
-  end;
-  for i := 0 to High(DataArrayMerits) do
-  begin
-    line := string(DataArrayMerits[i][1]^);
-    DataMerits.Add(string(DataArrayMerits[i][0]^), line.Split('|'));
-  end;
-  {
+end;
+
+procedure GetMemoText(Memo: TMemo; line: string; DictionaryType: byte);
+begin
+  if Dictionaries[DictionaryType]^.ContainsKey(line) = True then
+    Memo.Lines.AddStrings(Dictionaries[DictionaryType]^[line], True)
+  else
+    Memo.Clear;
+  if Memo.Text <> '' then Memo.ScrollBy(0, Memo.Lines.Count);
+end;
+{
   //Extra Abilitys
-  DataBlock.Add('Знания Сеттитов', @Desc_
+  DataBlock.Add('Знания Сеттитов',
      'Эта способность оценивает знания персонажа в обширном своде истории, мифологии, теологии, под-культов и ритуалов Змей. Даже когда информация не является тайной , её всё равно бывает нелегко узнать. Обычному Сеттиту придётся десятилетиями путешествовать, учиться и общаться с другими членами клана, прежде чем он узнает разницу между Домом Затмения и Красным Храмом – не говоря уже о настоящих секретах. Многие тексты Сеттитов прибегают к сложным аллюзиям на мифологию и философию. Для их толкования может потребоваться удачный бросок на Интеллект + Знания Сеттитов.|Мало кто из представителей других кланов вообще когда-либо приобретал Знания Сеттитов. Змеи хорошо сторожат свои секреты. Любому персонажу не-Сеттиту, получившему больше одной точки в Знаниях Сеттитов (одному лишь Тёмному богу известно как), стоит хорошенько спрятать свои знания, иначе Сеттиты наверняка выберут его целью для убийства или обращения в свою веру.');
 
      //OLD
@@ -1891,43 +1825,7 @@ begin
      'Силой Теней позволяет укреплять призываемые тени так, что даже солнечный свет не сразу развеивает их. Даже усиленные тени рассеиваются после 4 часов под солнцем, и это и впрямь не самый приятный сюрприз для врагов, когда даже после восхода солнца тени преследуют их.');
   DataBlock.Add('Неприязнь Теней',
      'Некоторые неудачливые Ласомбра подвержены Неприязни Теней, вследствие чего тени, призываемые этим Ласомбра, могут обратиться против него самого без какой-либо провокации. Ласомбра с данным недостатком должен проходить проверку на Силу воли [Сложность 6] каждый раз, когда он использует Власть над тенью от третьей точки и выше. Успех определяет, что дисциплина прошла успешно; неудача же означает, что тени атакуют призвавшего их');
-  DataBlock.Add('Изучающий других',
-     'Это Достоинство действует так же, как и Изучающий врагов, за исключением того, что оно касается группы, которая не обязательно враждебна Камарильи.');
   DataBlock.Add('Реки крови',
      'Смерть и насилие повсюду следуют за вами, куда бы ни пошли. Вне зависимости от ваших намерений за вами повсюду следует кровавая резня. Ваши возлюбленные, друзья и знакомые так же могут оказаться на линии огня, и постоянная угроза могут отдалить их от вас, если они вообще выживут. Для вас нет передышки – что бы вы ни делали, куда бы ни пошли, там начинается сущий ад.');
 }
-end;
-
-procedure DictionaryFree;
-begin
-  DataBlock.Free;
-  DataBackgrounds.Free;
-  DataNature.Free;
-  DataDisciplines.Free;
-  DataMerits.Free;
-end;
-
-procedure GetMemoText(Memo: TMemo; line: string; DictionaryType: byte);
-var
-  i: integer;
-  parts: TStringArray;
-begin
-  Memo.Clear;
-  case DictionaryType of
-    0: if DataBlock.ContainsKey(line) = True then
-        parts := DataBlock[line];
-    1: if DataMerits.ContainsKey(line) = True then
-        parts := DataMerits[line];
-    2: if DataBackgrounds.ContainsKey(line) = True then
-        parts := DataBackgrounds[line];
-    3: if DataDisciplines.ContainsKey(line) = True then
-        parts := DataDisciplines[line];
-    4: if DataNature.ContainsKey(line) = True then
-        parts := DataNature[line];
-  end;
-  if Length(parts) <> 0 then
-    for i := Low(parts) to High(parts) do
-      Memo.Lines.Add(parts[i]);
-end;
-
 end.

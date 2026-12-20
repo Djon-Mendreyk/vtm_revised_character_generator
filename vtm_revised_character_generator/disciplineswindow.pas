@@ -24,6 +24,7 @@ type
     procedure CheckGroup1ItemClick(Sender: TObject; Index: integer);
     procedure TreeView1Change(Sender: TObject; Node: TTreeNode);
   private
+    power: integer;
     function Dist: BackGrAndDisc;
   public
     property PlayerDist: BackGrAndDisc read Dist;
@@ -31,6 +32,13 @@ type
 
 function GetDist(More: boolean = False): BackGrAndDisc;
 
+var
+  VTMDisciplines: TVTMDisciplines;
+  i, j: integer;
+
+implementation
+
+function GetDist(More: boolean = False): BackGrAndDisc;
 const
   DisciplinesList: array of TTreeList = ((Name: @Discipline_Animalism;
     List: (@Animalism_FeralWhispers, @Animalism_Beckoning,
@@ -88,14 +96,8 @@ const
     @Serpentis_SkinoftheAdder, @Serpentis_TheFormoftheCobra,
     @Serpentis_TheHeartofDarkness)),
     (Name: @Discipline_Countermagic; List: ()));
-
 var
-  VTMDisciplines: TVTMDisciplines;
-  i, j, power: integer;
-
-implementation
-
-function GetDist(More: boolean = False): BackGrAndDisc;
+  treepointer: TTreeNode;
 begin
   with TVTMDisciplines.Create(Application) do
   try
@@ -103,9 +105,9 @@ begin
     for i := 0 to High(DisciplinesList) do
     begin
       TreeView1.Items.Add(nil, string(DisciplinesList[i].Name^));
+      treepointer := TreeView1.Items.GetLastNode;
       for j := 0 to High(DisciplinesList[i].List) do
-        TreeView1.Items.AddChild(TreeView1.Items.FindNodeWithText(
-          string(DisciplinesList[i].Name^)), string(DisciplinesList[i].List[j]^));
+        TreeView1.Items.AddChild(treepointer, string(DisciplinesList[i].List[j]^));
     end;
     TreeView1.FullCollapse;
     TreeView1.AlphaSort;

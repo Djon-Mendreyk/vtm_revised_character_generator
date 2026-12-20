@@ -1,19 +1,9 @@
 msgid ""
 msgstr "Content-Type: text/plain; charset=UTF-8"
 
-#: descriptions.abilitytype_knowledge
-msgctxt "descriptions.abilitytype_knowledge"
-msgid "Knowledge"
-msgstr ""
-
 #: descriptions.abilitytype_knowledge_desc
 msgctxt "descriptions.abilitytype_knowledge_desc"
 msgid "Load MO or PO file."
-msgstr ""
-
-#: descriptions.abilitytype_skills
-msgctxt "descriptions.abilitytype_skills"
-msgid "Skills"
 msgstr ""
 
 #: descriptions.abilitytype_skills_desc
@@ -21,19 +11,9 @@ msgctxt "descriptions.abilitytype_skills_desc"
 msgid "Load MO or PO file."
 msgstr ""
 
-#: descriptions.abilitytype_talents
-msgctxt "descriptions.abilitytype_talents"
-msgid "Talents"
-msgstr ""
-
 #: descriptions.abilitytype_talents_desc
 msgctxt "descriptions.abilitytype_talents_desc"
 msgid "Load MO or PO file."
-msgstr ""
-
-#: descriptions.ability_academics
-msgctxt "descriptions.ability_academics"
-msgid "Academics"
 msgstr ""
 
 #: descriptions.ability_academics_desc
@@ -51,19 +31,9 @@ msgctxt "descriptions.ability_acrobatics_desc"
 msgid "Load MO or PO file."
 msgstr ""
 
-#: descriptions.ability_alertness
-msgctxt "descriptions.ability_alertness"
-msgid "Alertness"
-msgstr ""
-
 #: descriptions.ability_alertness_desc
 msgctxt "descriptions.ability_alertness_desc"
 msgid "Load MO or PO file."
-msgstr ""
-
-#: descriptions.ability_animalken
-msgctxt "descriptions.ability_animalken"
-msgid "Animal Ken"
 msgstr ""
 
 #: descriptions.ability_animalken_desc
@@ -91,11 +61,6 @@ msgctxt "descriptions.ability_areaknowledge_desc"
 msgid "Load MO or PO file."
 msgstr ""
 
-#: descriptions.ability_athletics
-msgctxt "descriptions.ability_athletics"
-msgid "Athletics"
-msgstr ""
-
 #: descriptions.ability_athletics_desc
 msgctxt "descriptions.ability_athletics_desc"
 msgid "Load MO or PO file."
@@ -109,11 +74,6 @@ msgstr ""
 #: descriptions.ability_bodyalteration_desc
 msgctxt "descriptions.ability_bodyalteration_desc"
 msgid "Load MO or PO file."
-msgstr ""
-
-#: descriptions.ability_brawl
-msgctxt "descriptions.ability_brawl"
-msgid "Brawl"
 msgstr ""
 
 #: descriptions.ability_brawl_desc
@@ -161,11 +121,6 @@ msgctxt "descriptions.ability_clanknowledge_desc"
 msgid "Load MO or PO file."
 msgstr ""
 
-#: descriptions.ability_computer
-msgctxt "descriptions.ability_computer"
-msgid "Computer"
-msgstr ""
-
 #: descriptions.ability_computerhacking
 msgctxt "descriptions.ability_computerhacking"
 msgid "Computer Hacking"
@@ -179,11 +134,6 @@ msgstr ""
 #: descriptions.ability_computer_desc
 msgctxt "descriptions.ability_computer_desc"
 msgid "Load MO or PO file."
-msgstr ""
-
-#: descriptions.ability_crafts
-msgctxt "descriptions.ability_crafts"
-msgid "Crafts"
 msgstr ""
 
 #: descriptions.ability_crafts_desc
@@ -231,19 +181,9 @@ msgctxt "descriptions.ability_disguise_desc"
 msgid "Load MO or PO file."
 msgstr ""
 
-#: descriptions.ability_dodge
-msgctxt "descriptions.ability_dodge"
-msgid "Dodge"
-msgstr ""
-
 #: descriptions.ability_dodge_desc
 msgctxt "descriptions.ability_dodge_desc"
 msgid "Load MO or PO file."
-msgstr ""
-
-#: descriptions.ability_drive
-msgctxt "descriptions.ability_drive"
-msgid "Drive"
 msgstr ""
 
 #: descriptions.ability_drive_desc
@@ -261,11 +201,6 @@ msgctxt "descriptions.ability_economics_desc"
 msgid "Load MO or PO file."
 msgstr ""
 
-#: descriptions.ability_empathy
-msgctxt "descriptions.ability_empathy"
-msgid "Empathy"
-msgstr ""
-
 #: descriptions.ability_empathy_desc
 msgctxt "descriptions.ability_empathy_desc"
 msgid "Load MO or PO file."
@@ -279,11 +214,6 @@ msgstr ""
 #: descriptions.ability_enigmas_desc
 msgctxt "descriptions.ability_enigmas_desc"
 msgid "Load MO or PO file."
-msgstr ""
-
-#: descriptions.ability_etiquette
-msgctxt "descriptions.ability_etiquette"
-msgid "Etiquette"
 msgstr ""
 
 #: descriptions.ability_etiquette_desc
@@ -301,29 +231,14 @@ msgctxt "descriptions.ability_expertknowledge_desc"
 msgid "Load MO or PO file."
 msgstr ""
 
-#: descriptions.ability_expression
-msgctxt "descriptions.ability_expression"
-msgid "Expression"
-msgstr ""
-
 #: descriptions.ability_expression_desc
 msgctxt "descriptions.ability_expression_desc"
 msgid "Load MO or PO file."
 msgstr ""
 
-#: descriptions.ability_finance
-msgctxt "descriptions.ability_finance"
-msgid "Finance"
-msgstr ""
-
 #: descriptions.ability_finance_desc
 msgctxt "descriptions.ability_finance_desc"
 msgid "Load MO or PO file."
-msgstr ""
-
-#: descriptions.ability_firearms
-msgctxt "descriptions.ability_firearms"
-msgid "Firearms"
 msgstr ""
 
 #: descriptions.ability_firearms_desc
@@ -431,11 +346,6 @@ msgctxt "descriptions.ability_interrogation_desc"
 msgid "Load MO or PO file."
 msgstr ""
 
-#: descriptions.ability_intimidation
-msgctxt "descriptions.ability_intimidation"
-msgid "Intimidation"
-msgstr ""
-
 #: descriptions.ability_intimidation_desc
 msgctxt "descriptions.ability_intimidation_desc"
 msgid "Load MO or PO file."
@@ -461,29 +371,9 @@ msgctxt "descriptions.ability_intuition_desc"
 msgid "Load MO or PO file."
 msgstr ""
 
-#: descriptions.ability_investigation
-msgctxt "descriptions.ability_investigation"
-msgid "Investigation"
-msgstr ""
-
 #: descriptions.ability_investigation_desc
 msgctxt "descriptions.ability_investigation_desc"
 msgid "Load MO or PO file."
-msgstr ""
-
-#: descriptions.ability_knowledge
-msgctxt "descriptions.ability_knowledge"
-msgid "Knowledge of"
-msgstr ""
-
-#: descriptions.ability_knowledge_desc
-msgctxt "descriptions.ability_knowledge_desc"
-msgid "Load MO or PO file."
-msgstr ""
-
-#: descriptions.ability_law
-msgctxt "descriptions.ability_law"
-msgid "Law"
 msgstr ""
 
 #: descriptions.ability_law_desc
@@ -491,19 +381,9 @@ msgctxt "descriptions.ability_law_desc"
 msgid "Load MO or PO file."
 msgstr ""
 
-#: descriptions.ability_leadership
-msgctxt "descriptions.ability_leadership"
-msgid "Leadership"
-msgstr ""
-
 #: descriptions.ability_leadership_desc
 msgctxt "descriptions.ability_leadership_desc"
 msgid "Load MO or PO file."
-msgstr ""
-
-#: descriptions.ability_linguistics
-msgctxt "descriptions.ability_linguistics"
-msgid "Linguistics"
 msgstr ""
 
 #: descriptions.ability_linguistics_desc
@@ -519,6 +399,10 @@ msgstr ""
 #: descriptions.ability_lipreading_desc
 msgctxt "descriptions.ability_lipreading_desc"
 msgid "Load MO or PO file."
+msgstr ""
+
+#: descriptions.ability_lore
+msgid "Lore"
 msgstr ""
 
 #: descriptions.ability_loreblackhand
@@ -570,6 +454,11 @@ msgctxt "descriptions.ability_loreunderworld_desc"
 msgid "Load MO or PO file."
 msgstr ""
 
+#: descriptions.ability_lore_desc
+msgctxt "descriptions.ability_lore_desc"
+msgid "Load MO or PO file."
+msgstr ""
+
 #: descriptions.ability_malkaviantime
 msgctxt "descriptions.ability_malkaviantime"
 msgid "Malkavian Time"
@@ -590,11 +479,6 @@ msgctxt "descriptions.ability_masquerade_desc"
 msgid "Load MO or PO file."
 msgstr ""
 
-#: descriptions.ability_medicine
-msgctxt "descriptions.ability_medicine"
-msgid "Medicine"
-msgstr ""
-
 #: descriptions.ability_medicine_desc
 msgctxt "descriptions.ability_medicine_desc"
 msgid "Load MO or PO file."
@@ -608,11 +492,6 @@ msgstr ""
 #: descriptions.ability_meditation_desc
 msgctxt "descriptions.ability_meditation_desc"
 msgid "Load MO or PO file."
-msgstr ""
-
-#: descriptions.ability_melee
-msgctxt "descriptions.ability_melee"
-msgid "Melee"
 msgstr ""
 
 #: descriptions.ability_melee_desc
@@ -630,11 +509,6 @@ msgctxt "descriptions.ability_mimicry_desc"
 msgid "Load MO or PO file."
 msgstr ""
 
-#: descriptions.ability_occult
-msgctxt "descriptions.ability_occult"
-msgid "Occult"
-msgstr ""
-
 #: descriptions.ability_occult_desc
 msgctxt "descriptions.ability_occult_desc"
 msgid "Load MO or PO file."
@@ -650,11 +524,6 @@ msgctxt "descriptions.ability_panhandling_desc"
 msgid "Load MO or PO file."
 msgstr ""
 
-#: descriptions.ability_perfomance
-msgctxt "descriptions.ability_perfomance"
-msgid "Perfomance"
-msgstr ""
-
 #: descriptions.ability_perfomance_desc
 msgctxt "descriptions.ability_perfomance_desc"
 msgid "Load MO or PO file."
@@ -668,11 +537,6 @@ msgstr ""
 #: descriptions.ability_piloting_desc
 msgctxt "descriptions.ability_piloting_desc"
 msgid "Load MO or PO file."
-msgstr ""
-
-#: descriptions.ability_politics
-msgctxt "descriptions.ability_politics"
-msgid "Politics"
 msgstr ""
 
 #: descriptions.ability_politics_desc
@@ -720,11 +584,6 @@ msgctxt "descriptions.ability_ride_desc"
 msgid "Load MO or PO file."
 msgstr ""
 
-#: descriptions.ability_science
-msgctxt "descriptions.ability_science"
-msgid "Science"
-msgstr ""
-
 #: descriptions.ability_science_desc
 msgctxt "descriptions.ability_science_desc"
 msgid "Load MO or PO file."
@@ -750,11 +609,6 @@ msgctxt "descriptions.ability_search_desc"
 msgid "Load MO or PO file."
 msgstr ""
 
-#: descriptions.ability_security
-msgctxt "descriptions.ability_security"
-msgid "Security"
-msgstr ""
-
 #: descriptions.ability_security_desc
 msgctxt "descriptions.ability_security_desc"
 msgid "Load MO or PO file."
@@ -770,19 +624,9 @@ msgctxt "descriptions.ability_sleightofhand_desc"
 msgid "Load MO or PO file."
 msgstr ""
 
-#: descriptions.ability_stealth
-msgctxt "descriptions.ability_stealth"
-msgid "Stealth"
-msgstr ""
-
 #: descriptions.ability_stealth_desc
 msgctxt "descriptions.ability_stealth_desc"
 msgid "Load MO or PO file."
-msgstr ""
-
-#: descriptions.ability_streetwise
-msgctxt "descriptions.ability_streetwise"
-msgid "Streetwise"
 msgstr ""
 
 #: descriptions.ability_streetwise_desc
@@ -800,19 +644,9 @@ msgctxt "descriptions.ability_style_desc"
 msgid "Load MO or PO file."
 msgstr ""
 
-#: descriptions.ability_subterfuge
-msgctxt "descriptions.ability_subterfuge"
-msgid "Subterfuge"
-msgstr ""
-
 #: descriptions.ability_subterfuge_desc
 msgctxt "descriptions.ability_subterfuge_desc"
 msgid "Load MO or PO file."
-msgstr ""
-
-#: descriptions.ability_survival
-msgctxt "descriptions.ability_survival"
-msgid "Survival"
 msgstr ""
 
 #: descriptions.ability_survival_desc
@@ -1264,19 +1098,9 @@ msgctxt "descriptions.archetype_visionary_desc"
 msgid "Load MO or PO file."
 msgstr ""
 
-#: descriptions.attribute_appearance
-msgctxt "descriptions.attribute_appearance"
-msgid "Appearance"
-msgstr ""
-
 #: descriptions.attribute_appearance_desc
 msgctxt "descriptions.attribute_appearance_desc"
 msgid "Load MO or PO file."
-msgstr ""
-
-#: descriptions.attribute_charisma
-msgctxt "descriptions.attribute_charisma"
-msgid "Charisma"
 msgstr ""
 
 #: descriptions.attribute_charisma_desc
@@ -1284,19 +1108,9 @@ msgctxt "descriptions.attribute_charisma_desc"
 msgid "Load MO or PO file."
 msgstr ""
 
-#: descriptions.attribute_dexterity
-msgctxt "descriptions.attribute_dexterity"
-msgid "Dexterity"
-msgstr ""
-
 #: descriptions.attribute_dexterity_desc
 msgctxt "descriptions.attribute_dexterity_desc"
 msgid "Load MO or PO file."
-msgstr ""
-
-#: descriptions.attribute_intellegence
-msgctxt "descriptions.attribute_intellegence"
-msgid "Intellegence"
 msgstr ""
 
 #: descriptions.attribute_intellegence_desc
@@ -1304,19 +1118,9 @@ msgctxt "descriptions.attribute_intellegence_desc"
 msgid "Load MO or PO file."
 msgstr ""
 
-#: descriptions.attribute_manipulation
-msgctxt "descriptions.attribute_manipulation"
-msgid "Manipulation"
-msgstr ""
-
 #: descriptions.attribute_manipulation_desc
 msgctxt "descriptions.attribute_manipulation_desc"
 msgid "Load MO or PO file."
-msgstr ""
-
-#: descriptions.attribute_perception
-msgctxt "descriptions.attribute_perception"
-msgid "Perception"
 msgstr ""
 
 #: descriptions.attribute_perception_desc
@@ -1324,29 +1128,14 @@ msgctxt "descriptions.attribute_perception_desc"
 msgid "Load MO or PO file."
 msgstr ""
 
-#: descriptions.attribute_stamina
-msgctxt "descriptions.attribute_stamina"
-msgid "Stamina"
-msgstr ""
-
 #: descriptions.attribute_stamina_desc
 msgctxt "descriptions.attribute_stamina_desc"
 msgid "Load MO or PO file."
 msgstr ""
 
-#: descriptions.attribute_strenght
-msgctxt "descriptions.attribute_strenght"
-msgid "Strenght"
-msgstr ""
-
 #: descriptions.attribute_strenght_desc
 msgctxt "descriptions.attribute_strenght_desc"
 msgid "Load MO or PO file."
-msgstr ""
-
-#: descriptions.attribute_wits
-msgctxt "descriptions.attribute_wits"
-msgid "Wits"
 msgstr ""
 
 #: descriptions.attribute_wits_desc
@@ -1455,15 +1244,6 @@ msgctxt "descriptions.background_alternateidentity_desc"
 msgid "Load MO or PO file."
 msgstr ""
 
-#: descriptions.background_armory
-msgid "Armory"
-msgstr ""
-
-#: descriptions.background_armory_desc
-msgctxt "descriptions.background_armory_desc"
-msgid "Load MO or PO file."
-msgstr ""
-
 #: descriptions.background_blackhandmembership
 msgid "Black Hand Membership"
 msgstr ""
@@ -1569,6 +1349,15 @@ msgstr ""
 
 #: descriptions.background_mentor_desc
 msgctxt "descriptions.background_mentor_desc"
+msgid "Load MO or PO file."
+msgstr ""
+
+#: descriptions.background_militaryforce
+msgid "Military Force"
+msgstr ""
+
+#: descriptions.background_militaryforce_desc
+msgctxt "descriptions.background_militaryforce_desc"
 msgid "Load MO or PO file."
 msgstr ""
 
@@ -1828,12 +1617,13 @@ msgctxt "descriptions.derangement_berserk_desc"
 msgid "Load MO or PO file."
 msgstr ""
 
-#: descriptions.derangement_bloodweats
+#: descriptions.derangement_bloodsweats
+msgctxt "descriptions.derangement_bloodsweats"
 msgid "Blood Sweats"
 msgstr ""
 
-#: descriptions.derangement_bloodweats_desc
-msgctxt "descriptions.derangement_bloodweats_desc"
+#: descriptions.derangement_bloodsweats_desc
+msgctxt "descriptions.derangement_bloodsweats_desc"
 msgid "Load MO or PO file."
 msgstr ""
 
@@ -3400,7 +3190,7 @@ msgid "Load MO or PO file."
 msgstr ""
 
 #: descriptions.merit_friendoftheunderground
-msgid "FriendoftheUnderground"
+msgid "Friend of the Underground"
 msgstr ""
 
 #: descriptions.merit_friendoftheunderground_desc
@@ -3435,12 +3225,12 @@ msgctxt "descriptions.merit_glowingeyes_desc"
 msgid "Load MO or PO file."
 msgstr ""
 
-#: descriptions.merit_gridofthedamned
-msgid "Grid of the Damned"
+#: descriptions.merit_gripofthedamned
+msgid "Grip of the Damned"
 msgstr ""
 
-#: descriptions.merit_gridofthedamned_desc
-msgctxt "descriptions.merit_gridofthedamned_desc"
+#: descriptions.merit_gripofthedamned_desc
+msgctxt "descriptions.merit_gripofthedamned_desc"
 msgid "Load MO or PO file."
 msgstr ""
 
@@ -4498,11 +4288,22 @@ msgid "Load MO or PO file."
 msgstr ""
 
 #: descriptions.merit_scholarofenemies
+msgctxt "descriptions.merit_scholarofenemies"
 msgid "Scholar of Enemies"
 msgstr ""
 
 #: descriptions.merit_scholarofenemies_desc
 msgctxt "descriptions.merit_scholarofenemies_desc"
+msgid "Load MO or PO file."
+msgstr ""
+
+#: descriptions.merit_scholarofothers
+msgctxt "descriptions.merit_scholarofothers"
+msgid "Scholar of Others"
+msgstr ""
+
+#: descriptions.merit_scholarofothers_desc
+msgctxt "descriptions.merit_scholarofothers_desc"
 msgid "Load MO or PO file."
 msgstr ""
 
@@ -4732,7 +4533,7 @@ msgid "Load MO or PO file."
 msgstr ""
 
 #: descriptions.merit_thirstforinnocence
-msgid "ThirstForInnocence"
+msgid "Thirst For Innocence"
 msgstr ""
 
 #: descriptions.merit_thirstforinnocence_desc
@@ -4948,7 +4749,7 @@ msgid "Load MO or PO file."
 msgstr ""
 
 #: descriptions.merit_victimofthemasquerade
-msgid "VictimoftheMasquerade"
+msgid "Victim of the Masquerade"
 msgstr ""
 
 #: descriptions.merit_victimofthemasquerade_desc
@@ -5071,6 +4872,10 @@ msgstr ""
 #: descriptions.necromancy_vitreouspath_desc
 msgctxt "descriptions.necromancy_vitreouspath_desc"
 msgid "Load MO or PO file."
+msgstr ""
+
+#: descriptions.notselect
+msgid "Not Select"
 msgstr ""
 
 #: descriptions.obfuscate_cloakofshadows
@@ -5668,7 +5473,7 @@ msgstr ""
 
 #: tbackground.label1.caption
 msgctxt "tbackground.label1.caption"
-msgid "Значение"
+msgid "Rating"
 msgstr ""
 
 #: tderangements.button1.caption
@@ -5691,6 +5496,10 @@ msgstr ""
 
 #: textraline.label2.caption
 msgid "Dicepool Modificator"
+msgstr ""
+
+#: tframe0.button1.caption
+msgid "-"
 msgstr ""
 
 #: tmain.button10.caption
@@ -5990,6 +5799,11 @@ msgstr ""
 msgid "Will Power (Temporary)"
 msgstr ""
 
+#: tmain.label46.caption
+msgctxt "tmain.label46.caption"
+msgid "Blood Pool"
+msgstr ""
+
 #: tmain.label5.caption
 msgctxt "tmain.label5.caption"
 msgid "Manipulation"
@@ -6034,11 +5848,6 @@ msgstr ""
 #: tmain.labelbio.caption
 msgctxt "tmain.labelbio.caption"
 msgid "Backgrounds"
-msgstr ""
-
-#: tmain.labelblood.caption
-msgctxt "tmain.labelblood.caption"
-msgid "Blood Pool"
 msgstr ""
 
 #: tmain.labelclan.caption
@@ -6168,7 +5977,8 @@ msgid "Add"
 msgstr ""
 
 #: tvtmdisciplines.caption
-msgid "Выбор дисциплин"
+msgctxt "tvtmdisciplines.caption"
+msgid "Disciplines"
 msgstr ""
 
 #: tvtmdisciplines.label1.caption

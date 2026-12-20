@@ -9,12 +9,7 @@ uses
   Descriptions, CharacterData, DefaultTranslator, LCLTranslator, Generics.Collections;
 
 type
-  TDerangementBlock = record
-    DifficultyEffect, DicepoolEffect: integer;
-  end;
-
-type
-  TDerangementsData = specialize TDictionary<string, TDerangementBlock>;
+  TDerangementsData = specialize TDictionary<string, TMeritBlock>;
 
 type
   { TDerangements }
@@ -35,15 +30,23 @@ type
 function GetDerangement: Merit;
 procedure MerBlock(Name: string; InpDifficulty: integer = 0; InpDicepool: integer = 0);
 procedure DerangementsDictionaryFill;
-procedure DerangementsDictionaryFree;
 
+var
+  Derangements: TDerangements;
+  i, j: integer;
+  DerangementsData: TDerangementsData;
+  SelectedDerangement: TMeritBlock;
+
+implementation
+
+function GetDerangement: Merit;
 const
   DerangementsList: array of TTreeList = ((Name: @BackgroundType_Common;
     List: (@Derangement_ObsessiveCompulsive, @Derangement_MultiplePersonalities,
     @Derangement_Schizophrenia, @Derangement_Paranoia, @Derangement_Megalomania,
     @Derangement_Bulimia, @Derangement_Hysteria, @Derangement_ManicDepression,
     @Derangement_Fugue, @Derangement_SanguinaryAnimism)), (Name: @BackgroundType_Sabbat;
-    List: (@Derangement_Berserk, @Derangement_Bloodweats, @Derangement_Gluttony,
+    List: (@Derangement_Berserk, @Derangement_Bloodsweats, @Derangement_Gluttony,
     @Derangement_Overcompensation, @Derangement_Phobia)), (Name: @Clan_Malkavian;
     List: (@Derangement_Desensitization, @Derangement_DisassociativeBloodSpending,
     @Derangement_Masochism, @Derangement_MemoryLapses,
@@ -63,16 +66,8 @@ const
     @Derangement_Obtenebration, @Derangement_Potence, @Derangement_Presence,
     @Derangement_Protean, @Derangement_Chimerstry, @Derangement_Vicissitude,
     @Derangement_Quietus, @Derangement_Serpentis)));
-
 var
-  Derangements: TDerangements;
-  i, j: integer;
-  DerangementsData: TDerangementsData;
-  SelectedDerangement: TDerangementBlock;
-
-implementation
-
-function GetDerangement: Merit;
+  treepointer: TTreeNode;
 begin
   with TDerangements.Create(Application) do
     // Создание экземпляра формы.
@@ -80,9 +75,9 @@ begin
     for i := 0 to High(DerangementsList) do
     begin
       TreeView1.Items.Add(nil, string(DerangementsList[i].Name^));
+      treepointer := TreeView1.Items.GetLastNode;
       for j := 0 to High(DerangementsList[i].List) do
-        TreeView1.Items.AddChild(TreeView1.Items.FindNodeWithText(
-          string(DerangementsList[i].Name^)), string(DerangementsList[i].List[j]^));
+        TreeView1.Items.AddChild(treepointer, string(DerangementsList[i].List[j]^));
     end;
     TreeView1.FullCollapse;
     TreeView1.AlphaSort;
@@ -113,9 +108,10 @@ begin
   if Node.Parent = nil then
     Label1.Caption := ''
   else
+  begin
     Label1.Caption := Node.Text;
-  if DerangementsData.ContainsKey(Label1.Caption) = True then
     SelectedDerangement := DerangementsData[Label1.Caption];
+  end;
   GetMemoText(Memo1, Label1.Caption, 1);
 end;
 
@@ -123,8 +119,8 @@ function TDerangements.Derangement: Merit;
 begin
   with Result do
   begin
-    Effect.MeritDicepoolEffect := SelectedDerangement.DicepoolEffect;
-    Effect.MeritDifficultyEffect := SelectedDerangement.DifficultyEffect;
+    Effect.MeritDicepoolEffect := SelectedDerangement.Effect.MeritDicepoolEffect;
+    Effect.MeritDifficultyEffect := SelectedDerangement.Effect.MeritDifficultyEffect;
     Effect.DaredevilRemoveOne := False;
     Effect.ExtraHealth := False;
     Rating := 0;
@@ -137,12 +133,12 @@ end;
 
 procedure MerBlock(Name: string; InpDifficulty: integer = 0; InpDicepool: integer = 0);
 var
-  temp: TDerangementBlock;
+  temp: TMeritBlock;
 begin
   with temp do
   begin
-    DifficultyEffect := InpDifficulty;
-    DicepoolEffect := InpDicepool;
+    Effect.MeritDifficultyEffect := InpDifficulty;
+    Effect.MeritDicepoolEffect := InpDicepool;
   end;
   DerangementsData.Add(Name, temp);
 end;
@@ -161,7 +157,7 @@ begin
   MerBlock(Derangement_Fugue);
   MerBlock(Derangement_SanguinaryAnimism);
   MerBlock(Derangement_Berserk, 2);
-  MerBlock(Derangement_Bloodweats);
+  MerBlock(Derangement_Bloodsweats);
   MerBlock(Derangement_Gluttony);
   MerBlock(Derangement_Overcompensation);
   MerBlock(Derangement_Phobia);
@@ -183,10 +179,10 @@ begin
   MerBlock(Derangement_AnimalisticHysteria, 3);
   MerBlock(Derangement_SelfdefeatingPersonalityDisorder);
   MerBlock(Derangement_DependentPersonalityDisorder);
-  MerBlock(Derangement_DissociativePerceptionsSyndrome); 
+  MerBlock(Derangement_DissociativePerceptionsSyndrome);
   MerBlock(Derangement_Animalism);
-  MerBlock(Derangement_Auspex,1);
-  MerBlock(Derangement_Celerity,1);
+  MerBlock(Derangement_Auspex, 1);
+  MerBlock(Derangement_Celerity, 1);
   MerBlock(Derangement_Dominate);
   MerBlock(Derangement_Fortitude);
   MerBlock(Derangement_Obfuscate);
@@ -198,14 +194,6 @@ begin
   MerBlock(Derangement_Vicissitude);
   MerBlock(Derangement_Quietus);
   MerBlock(Derangement_Serpentis);
-  {
-  MerBlock(Derangement_);
-  }
-end;
-
-procedure DerangementsDictionaryFree;
-begin
-  DerangementsData.Free;
 end;
 
 end.
