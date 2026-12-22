@@ -58,6 +58,7 @@ object Frame0: TFrame0
     Top = 2
     Width = 112
     ItemHeight = 20
+    ItemIndex = 0
     Items.Strings = (
       ''
     )

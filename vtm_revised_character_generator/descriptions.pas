@@ -5,11 +5,8 @@ unit Descriptions;
 interface
 
 uses
-  Classes, SysUtils, StdCtrls, Generics.Collections, DefaultTranslator, LCLTranslator;
-
-procedure GetMemoText(Memo: TMemo; line: string; DictionaryType: byte);
-procedure DictionaryFill;
-procedure DictFill;
+  Classes, SysUtils, StdCtrls, ComCtrls, Generics.Collections,
+  DefaultTranslator, LCLTranslator;
 
 type
   TData = specialize TDictionary<string, TStringArray>;
@@ -27,6 +24,11 @@ type
       MeritDifficultyEffect, MeritDicepoolEffect: integer;
       end;
   end;
+
+procedure GetMemoText(Memo: TMemo; line: string; DictionaryType: byte);
+procedure DictionaryFill;
+procedure DictFill;
+procedure TreeFill(Tree: TTreeView; List: Array of TTreeList);
 
 const
   NoLOC = 'Load MO or PO file.';
@@ -1805,6 +1807,22 @@ begin
     Memo.Clear;
   if Memo.Text <> '' then Memo.ScrollBy(0, Memo.Lines.Count);
 end;
+
+procedure TreeFill(Tree: TTreeView; List: Array of TTreeList);
+var
+  treepointer: TTreeNode;
+begin
+  for i := 0 to High(List) do
+  begin
+    Tree.Items.Add(nil, string(List[i].Name^));
+    treepointer := Tree.Items.GetLastNode;
+    for j := 0 to High(List[i].List) do
+      Tree.Items.AddChild(treepointer, string(List[i].List[j]^));
+  end;
+  Tree.FullCollapse;
+  Tree.AlphaSort;
+end;
+
 {
   //Extra Abilitys
   DataBlock.Add('Знания Сеттитов',

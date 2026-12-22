@@ -10,27 +10,27 @@ uses
 type
 
   BackGrAndDisc = record
-    Name: string;
-    Rating: integer;
+    Name: String;
+    Rating: Byte;
   end;
 
   Merit = record
-    Name, MeritType: string;
-    Rating: integer;
-    CanBeActivated: boolean;
+    Name, MeritType: String;
+    Rating: Byte;
+    CanBeActivated: Boolean;
     Effect: record
-      MeritDifficultyEffect, MeritDicepoolEffect: integer;
-      ExtraHealth, DaredevilRemoveOne: boolean
+      MeritDifficultyEffect, MeritDicepoolEffect: SmallInt;
+      ExtraHealth, DaredevilRemoveOne: Boolean;
       end;
   end;
 
   ExtraAbility = record
-    Name, AbilityType: string;
-    Rating: integer;
+    Name, AbilityType: String;
+    Rating: Byte;
   end;
 
   TCharacterData = record
-    CharacterName, PlayerName, ChronicleName, Clan, Concept, Nature, Demeanor: string;
+    CharacterName, PlayerName, ChronicleName, Clan, Concept, Nature, Demeanor: String;
     Experience, Strenght, Dexterity, Stamina, Charisma, Manipulation,
     Appearance, Perception, Intellegence, Wits, Alertness, Athletics,
     Brawl, Dodge, Empathy, Expression, Intimidation, Leadership, Streetwise,
@@ -39,7 +39,7 @@ type
     Investigation, Law, Linguistics, Medicine, Occult, Politics, Science,
     ConscienceConviction, SelfControlInstincts, Courage, HumanityPath,
     WillpowerMax, Willpower, Bloodpool, Damage,
-    AggravatedDamage: integer;
+    AggravatedDamage: Byte;
     ExtraAbilitys: array of ExtraAbility;
     Merits: array of Merit;
     Disciplines, Backgrounds: array of BackGrAndDisc;

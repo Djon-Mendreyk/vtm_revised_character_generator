@@ -21,22 +21,21 @@ type
     procedure TreeView1Change(Sender: TObject; Node: TTreeNode);
 
   private
-    function Nature: string;
+    function Nature: String;
   public
-    property GetNat: string read Nature;
+    property GetNat: String read Nature;
   end;
 
 function Nat: string;
 
 var
   VTMNature: TVTMNature;
-  i, j: integer;
 
 implementation
 
-function Nat: string;
+function Nat: String;
 const
-  NatureList: array of TTreeList = ((Name: @BackgroundType_Common;
+  NatureList: Array of TTreeList = ((Name: @BackgroundType_Common;
     List: (@Archetype_Architect, @Archetype_Autocrat, @Archetype_Conformist,
     @Archetype_Director, @Archetype_Judge, @Archetype_Masochist,
     @Archetype_Pedagogue, @Archetype_Traditionalist, @Archetype_Trickster,
@@ -54,21 +53,11 @@ const
     List: (@Archetype_Capitalist, @Archetype_Chameleon, @Archetype_CreepShow,
     @Archetype_Enigma, @Archetype_EyeoftheStorm, @Archetype_Guru,
     @Archetype_Sadist, @Archetype_Sociopath)));
-var
-  treepointer: TTreeNode;
 begin
   with TVTMNature.Create(Application) do
     // Создание экземпляра формы.
   try    // Установка начального значения.
-    for i := 0 to High(NatureList) do
-    begin
-      TreeView1.Items.Add(nil, string(NatureList[i].Name^));
-      treepointer := TreeView1.Items.GetLastNode;
-      for j := 0 to High(NatureList[i].List) do
-        TreeView1.Items.AddChild(treepointer, string(NatureList[i].List[j]^));
-    end;
-    TreeView1.FullCollapse;
-    TreeView1.AlphaSort;
+    TreeFill(TreeView1, NatureList);
     ShowModal;
     // Вывод формы на экран в модальном режиме.
     if ModalResult = mrOk then
@@ -85,7 +74,7 @@ end;
 
 { TVTMNature }
 
-function TVTMNature.Nature: string;
+function TVTMNature.Nature: String;
 begin
   Result := label1.Caption;
 end;

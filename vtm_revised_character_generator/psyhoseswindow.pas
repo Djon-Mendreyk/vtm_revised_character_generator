@@ -28,12 +28,11 @@ type
   end;
 
 function GetDerangement: Merit;
-procedure MerBlock(Name: string; InpDifficulty: integer = 0; InpDicepool: integer = 0);
+procedure MerBlock(Name: string; InpDifficulty: SmallInt = 0; InpDicepool: SmallInt = 0);
 procedure DerangementsDictionaryFill;
 
 var
   Derangements: TDerangements;
-  i, j: integer;
   DerangementsData: TDerangementsData;
   SelectedDerangement: TMeritBlock;
 
@@ -66,21 +65,11 @@ const
     @Derangement_Obtenebration, @Derangement_Potence, @Derangement_Presence,
     @Derangement_Protean, @Derangement_Chimerstry, @Derangement_Vicissitude,
     @Derangement_Quietus, @Derangement_Serpentis)));
-var
-  treepointer: TTreeNode;
 begin
   with TDerangements.Create(Application) do
     // Создание экземпляра формы.
   try    // Установка начального значения.
-    for i := 0 to High(DerangementsList) do
-    begin
-      TreeView1.Items.Add(nil, string(DerangementsList[i].Name^));
-      treepointer := TreeView1.Items.GetLastNode;
-      for j := 0 to High(DerangementsList[i].List) do
-        TreeView1.Items.AddChild(treepointer, string(DerangementsList[i].List[j]^));
-    end;
-    TreeView1.FullCollapse;
-    TreeView1.AlphaSort;
+    TreeFill(TreeView1, DerangementsList);
     ShowModal;
     // Вывод формы на экран в модальном режиме.
     if ModalResult = mrOk then
@@ -131,7 +120,7 @@ begin
   end;
 end;
 
-procedure MerBlock(Name: string; InpDifficulty: integer = 0; InpDicepool: integer = 0);
+procedure MerBlock(Name: string; InpDifficulty: SmallInt = 0; InpDicepool: SmallInt = 0);
 var
   temp: TMeritBlock;
 begin

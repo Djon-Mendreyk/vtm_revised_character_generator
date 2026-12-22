@@ -187,6 +187,7 @@ type
     procedure Button6Click(Sender: TObject);
     procedure CheckBox2Change(Sender: TObject);
     procedure CheckGroup1ItemClick(Sender: TObject; Index: integer);
+    procedure ComboBox1Change(Sender: TObject);
     procedure ComboBox2Change(Sender: TObject);
     procedure FormClose(Sender: TObject; var CloseAction: TCloseAction);
     procedure FormCreate(Sender: TObject);
@@ -200,9 +201,9 @@ type
     procedure StringGrid1DblClick(Sender: TObject);
     procedure StringGrid2SelectCell(Sender: TObject; aCol, aRow: integer;
       var CanSelect: boolean);
-    procedure Memo2Text(Item: string; TypeData: byte);
+    procedure Memo2Text(Item: String; TypeData: byte);
     procedure GridUpdate(namegrid: integer = 0);
-    procedure NewExtraAbility(AbilityType: string; AddToData: boolean = True);
+    procedure NewExtraAbility(AbilityType: String; AddToData: boolean = True);
     procedure NameEdit(Sender: TObject);
     procedure ValueEdit(Sender: TObject; Index: integer);
     procedure Grid1Fill;
@@ -259,8 +260,7 @@ var
   Main: TMain;
   filename, line: string;
   i, j, k: integer;
-  opened: boolean;
-  rowsread: boolean = False;
+  opened, rowsread: boolean;
   gl: array[1..3] of integer;
   json, jsonobj: TJsonObject;
   jsonArray: TJSONArray;
@@ -278,13 +278,13 @@ implementation
 
 { TMain }
 
-procedure TMain.Memo2Text(Item: string; TypeData: byte);
+procedure TMain.Memo2Text(Item: String; TypeData: byte);
 begin
   GetMemoText(Memo1, Item, TypeData);
   if Memo1.Text = '' then GetMemoText(Memo1, Item.Split('(')[0], TypeData);
 end;
 
-procedure TMain.SetValue(NameVar: string; Value: variant);
+procedure TMain.SetValue(NameVar: String; Value: variant);
 begin
   case NameVar of
     'Strenght': Character.Strenght := Value;
@@ -342,13 +342,10 @@ begin
     'Concept': Character.Concept := Value;
     'ChronicleName': Character.ChronicleName := Value;
     'Clan': Character.Clan := Value;
-    else
-      ShowMessage(Format('Параметр %s отсутствует в записи.',
-        [NameVar]));
   end;
 end;
 
-function TMain.GetValue(NameVar: string): variant;
+function TMain.GetValue(NameVar: String): variant;
 begin
   case NameVar of
     'Strenght': Result := Character.Strenght;
@@ -406,9 +403,6 @@ begin
     'Concept': Result := Character.Concept;
     'ChronicleName': Result := Character.ChronicleName;
     'Clan': Result := Character.Clan;
-    else
-      ShowMessage(Format('Параметр %s отсутствует в записи.',
-        [NameVar]))
   end;
 end;
 
@@ -861,7 +855,7 @@ begin
   end;
 end;
 
-procedure TMain.NewExtraAbility(AbilityType: string; AddToData: boolean = True);
+procedure TMain.NewExtraAbility(AbilityType: String; AddToData: boolean = True);
 var
   lastpos: integer;
 begin
@@ -1025,6 +1019,12 @@ begin
   (Sender as TPointValue).SetIndex(Index);
   i := Fields.IndexOf(Sender);
   SetValue(FieldsName[i], (Sender as TPointValue).Value);
+end;
+
+procedure TMain.ComboBox1Change(Sender: TObject);
+begin
+  SetValue(TextFieldsName[(Sender as TComponent).Tag - 1],
+    TEdit(EditList[byte((Sender as TComponent).Tag)]).Text);
 end;
 
 procedure TMain.ComboBox2Change(Sender: TObject);//Lang change

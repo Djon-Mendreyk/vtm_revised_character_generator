@@ -140,11 +140,13 @@ object Main: TMain
     OnClick = Label1Click
   end
   object Edit2: TEdit
+    Tag = 2
     Left = 7
     Height = 28
     Top = 214
     Width = 150
     TabOrder = 4
+    OnChange = ComboBox1Change
     OnClick = Label1Click
   end
   object Button1: TButton
@@ -167,11 +169,13 @@ object Main: TMain
     TabOrder = 10
   end
   object Edit3: TEdit
+    Tag = 3
     Left = 9
     Height = 28
     Top = 281
     Width = 150
     TabOrder = 6
+    OnChange = ComboBox1Change
     OnClick = Label1Click
   end
   object Button2: TButton
@@ -184,11 +188,13 @@ object Main: TMain
     OnClick = Button1Click
   end
   object Edit1: TEdit
+    Tag = 1
     Left = 127
     Height = 28
     Top = 8
     Width = 129
     TabOrder = 0
+    OnChange = ComboBox1Change
   end
   object LabelName: TLabel
     Left = 9
@@ -2277,11 +2283,13 @@ object Main: TMain
     Caption = 'Player Name'
   end
   object Edit4: TEdit
+    Tag = 4
     Left = 103
     Height = 28
     Top = 84
     Width = 100
     TabOrder = 2
+    OnChange = ComboBox1Change
   end
   object Label63: TLabel
     Left = 9
@@ -2291,11 +2299,13 @@ object Main: TMain
     Caption = 'Concept'
   end
   object Edit5: TEdit
+    Tag = 5
     Left = 103
     Height = 28
     Top = 120
     Width = 100
     TabOrder = 3
+    OnChange = ComboBox1Change
   end
   object LabelClan: TLabel
     Left = 9
@@ -2305,6 +2315,7 @@ object Main: TMain
     Caption = 'Clan'
   end
   object ComboBox1: TComboBox
+    Tag = 7
     Left = 59
     Height = 28
     Top = 49
@@ -2328,6 +2339,7 @@ object Main: TMain
       '14'
     )
     TabOrder = 1
+    OnChange = ComboBox1Change
   end
   object CheckBox1: TCheckBox
     Left = 7
@@ -2355,11 +2367,13 @@ object Main: TMain
     ParentFont = False
   end
   object Edit6: TEdit
+    Tag = 6
     Left = 103
     Height = 28
     Top = 158
     Width = 100
     TabOrder = 18
+    OnChange = ComboBox1Change
   end
   object Label64: TLabel
     Left = 9

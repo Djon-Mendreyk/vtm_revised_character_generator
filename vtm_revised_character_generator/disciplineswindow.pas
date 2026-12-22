@@ -24,7 +24,7 @@ type
     procedure CheckGroup1ItemClick(Sender: TObject; Index: integer);
     procedure TreeView1Change(Sender: TObject; Node: TTreeNode);
   private
-    power: integer;
+    power: Byte;
     function Dist: BackGrAndDisc;
   public
     property PlayerDist: BackGrAndDisc read Dist;
@@ -34,13 +34,13 @@ function GetDist(More: boolean = False): BackGrAndDisc;
 
 var
   VTMDisciplines: TVTMDisciplines;
-  i, j: integer;
+  i: Byte;
 
 implementation
 
-function GetDist(More: boolean = False): BackGrAndDisc;
+function GetDist(More: Boolean = False): BackGrAndDisc;
 const
-  DisciplinesList: array of TTreeList = ((Name: @Discipline_Animalism;
+  DisciplinesList: Array of TTreeList = ((Name: @Discipline_Animalism;
     List: (@Animalism_FeralWhispers, @Animalism_Beckoning,
     @Animalism_QuelltheBeast, @Animalism_SubsumetheSpirit,
     @Animalism_DrawingOuttheBeast)),
@@ -96,21 +96,11 @@ const
     @Serpentis_SkinoftheAdder, @Serpentis_TheFormoftheCobra,
     @Serpentis_TheHeartofDarkness)),
     (Name: @Discipline_Countermagic; List: ()));
-var
-  treepointer: TTreeNode;
 begin
   with TVTMDisciplines.Create(Application) do
   try
     power := 1;
-    for i := 0 to High(DisciplinesList) do
-    begin
-      TreeView1.Items.Add(nil, string(DisciplinesList[i].Name^));
-      treepointer := TreeView1.Items.GetLastNode;
-      for j := 0 to High(DisciplinesList[i].List) do
-        TreeView1.Items.AddChild(treepointer, string(DisciplinesList[i].List[j]^));
-    end;
-    TreeView1.FullCollapse;
-    TreeView1.AlphaSort;
+    TreeFill(TreeView1, DisciplinesList);
     if More = True then for i := 0 to 4 do CheckGroup1.Items.Add('');
     ShowModal;
     if ModalResult = mrOk then

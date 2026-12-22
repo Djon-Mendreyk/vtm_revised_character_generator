@@ -22,7 +22,7 @@ type
     procedure CheckGroup1ItemClick(Sender: TObject; Index: integer);
     procedure TreeView1Change(Sender: TObject; Node: TTreeNode);
   private
-    power: integer;
+    power: Byte;
     function Background: BackGrAndDisc;
   public
     property PlayerBackground: BackGrAndDisc read Background;
@@ -32,7 +32,7 @@ function GetBackground(More: boolean = False): BackGrAndDisc;
 
 var
   VTMBiography: TBackground;
-  i, j: integer;
+  i, j: Byte;
 
 implementation
 
