@@ -5527,6 +5527,10 @@ msgctxt "tmain.button14.caption"
 msgid "Remove"
 msgstr ""
 
+#: tmain.button15.caption
+msgid "Calculate"
+msgstr ""
+
 #: tmain.button16.caption
 msgctxt "tmain.button16.caption"
 msgid "Add"
@@ -5804,6 +5808,10 @@ msgctxt "tmain.label46.caption"
 msgid "Blood Pool"
 msgstr ""
 
+#: tmain.label47.caption
+msgid "Request freebie points:"
+msgstr ""
+
 #: tmain.label5.caption
 msgctxt "tmain.label5.caption"
 msgid "Manipulation"
@@ -5895,6 +5903,12 @@ msgid "Talents"
 msgstr ""
 
 #: tmain.lazintegeredit1.text
+msgctxt "tmain.lazintegeredit1.text"
+msgid "0"
+msgstr ""
+
+#: tmain.lazintegeredit2.text
+msgctxt "tmain.lazintegeredit2.text"
 msgid "0"
 msgstr ""
 

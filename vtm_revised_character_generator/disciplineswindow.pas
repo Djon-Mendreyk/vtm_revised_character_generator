@@ -24,7 +24,7 @@ type
     procedure CheckGroup1ItemClick(Sender: TObject; Index: integer);
     procedure TreeView1Change(Sender: TObject; Node: TTreeNode);
   private
-    power: Byte;
+    power: byte;
     function Dist: BackGrAndDisc;
   public
     property PlayerDist: BackGrAndDisc read Dist;
@@ -34,13 +34,13 @@ function GetDist(More: boolean = False): BackGrAndDisc;
 
 var
   VTMDisciplines: TVTMDisciplines;
-  i: Byte;
+  i: byte;
 
 implementation
 
-function GetDist(More: Boolean = False): BackGrAndDisc;
+function GetDist(More: boolean = False): BackGrAndDisc;
 const
-  DisciplinesList: Array of TTreeList = ((Name: @Discipline_Animalism;
+  DisciplinesList: array of TTreeList = ((Name: @Discipline_Animalism;
     List: (@Animalism_FeralWhispers, @Animalism_Beckoning,
     @Animalism_QuelltheBeast, @Animalism_SubsumetheSpirit,
     @Animalism_DrawingOuttheBeast)),
@@ -141,7 +141,7 @@ end;
 
 procedure TVTMDisciplines.Button1Click(Sender: TObject);
 begin
-  ModalResult := mrOk;
+  if Edit1.Text <> '' then ModalResult := mrOk;
 end;
 
 procedure TVTMDisciplines.TreeView1Change(Sender: TObject; Node: TTreeNode);
