@@ -9,8 +9,7 @@
         <Filename Value="project1.lpr"/>
         <IsPartOfProject Value="True"/>
         <EditorIndex Value="-1"/>
-        <TopLine Value="13"/>
-        <CursorPos Y="42"/>
+        <CursorPos X="139" Y="20"/>
         <UsageCount Value="200"/>
       </Unit>
       <Unit>
@@ -21,10 +20,9 @@
         <ResourceBaseClass Value="Form"/>
         <UnitName Value="MainWindow"/>
         <IsVisibleTab Value="True"/>
-        <EditorIndex Value="5"/>
-        <TopLine Value="841"/>
-        <CursorPos X="3" Y="853"/>
-        <FoldState Value=" T3nQ042 pjWjg05]9lfm90D[I4Ok00!116 pie]KK6]KgkX075]IdjF0z5 Pi5jO07"/>
+        <TopLine Value="614"/>
+        <CursorPos X="9" Y="632"/>
+        <FoldState Value=" T3nR042 pjYk1051211[D4Er20p016]B8kb0N5]9JkB07]IigjK0z6 PiAjZ0#"/>
         <UsageCount Value="200"/>
         <Loaded Value="True"/>
         <LoadedDesigner Value="True"/>
@@ -36,11 +34,10 @@
         <HasResources Value="True"/>
         <ResourceBaseClass Value="Form"/>
         <UnitName Value="NatureWindow"/>
+        <EditorIndex Value="-1"/>
         <TopLine Value="10"/>
         <CursorPos X="25" Y="32"/>
         <UsageCount Value="200"/>
-        <Loaded Value="True"/>
-        <LoadedDesigner Value="True"/>
       </Unit>
       <Unit>
         <Filename Value="disciplineswindow.pas"/>
@@ -49,12 +46,10 @@
         <HasResources Value="True"/>
         <ResourceBaseClass Value="Form"/>
         <UnitName Value="DisciplinesWindow"/>
-        <EditorIndex Value="1"/>
-        <TopLine Value="121"/>
-        <CursorPos X="135" Y="141"/>
+        <EditorIndex Value="-1"/>
+        <TopLine Value="112"/>
+        <CursorPos Y="141"/>
         <UsageCount Value="200"/>
-        <Loaded Value="True"/>
-        <LoadedDesigner Value="True"/>
       </Unit>
       <Unit>
         <Filename Value="meritswindow.pas"/>
@@ -63,13 +58,11 @@
         <HasResources Value="True"/>
         <ResourceBaseClass Value="Form"/>
         <UnitName Value="MeritsWindow"/>
-        <EditorIndex Value="3"/>
-        <TopLine Value="41"/>
-        <CursorPos X="24" Y="560"/>
-        <FoldState Value=" T3iB0{-011 PnQkc0Q"/>
+        <EditorIndex Value="-1"/>
+        <TopLine Value="487"/>
+        <CursorPos X="48" Y="528"/>
+        <FoldState Value=" T6kV01 T1kX0bb"/>
         <UsageCount Value="200"/>
-        <Loaded Value="True"/>
-        <LoadedDesigner Value="True"/>
       </Unit>
       <Unit>
         <Filename Value="backgroundswindow.pas"/>
@@ -90,22 +83,19 @@
         <HasResources Value="True"/>
         <ResourceBaseClass Value="Form"/>
         <UnitName Value="PsyhosesWindow"/>
-        <EditorIndex Value="4"/>
+        <EditorIndex Value="-1"/>
         <TopLine Value="81"/>
-        <CursorPos X="27" Y="93"/>
+        <CursorPos X="5" Y="93"/>
         <UsageCount Value="200"/>
-        <Loaded Value="True"/>
-        <LoadedDesigner Value="True"/>
       </Unit>
       <Unit>
         <Filename Value="descriptions.pas"/>
         <IsPartOfProject Value="True"/>
         <UnitName Value="Descriptions"/>
-        <EditorIndex Value="2"/>
-        <TopLine Value="26"/>
-        <CursorPos X="28" Y="38"/>
+        <EditorIndex Value="-1"/>
+        <TopLine Value="31"/>
+        <CursorPos X="15" Y="36"/>
         <UsageCount Value="268"/>
-        <Loaded Value="True"/>
       </Unit>
       <Unit>
         <Filename Value="extraabilityframe.pas"/>
@@ -123,9 +113,9 @@
         <Filename Value="characterdata.pas"/>
         <IsPartOfProject Value="True"/>
         <UnitName Value="CharacterData"/>
-        <EditorIndex Value="6"/>
-        <TopLine Value="21"/>
-        <CursorPos X="12" Y="13"/>
+        <EditorIndex Value="1"/>
+        <TopLine Value="19"/>
+        <CursorPos X="15" Y="34"/>
         <UsageCount Value="203"/>
         <Loaded Value="True"/>
       </Unit>
@@ -156,81 +146,17 @@
         <EditorIndex Value="-1"/>
         <TopLine Value="42"/>
         <CursorPos X="5" Y="72"/>
-        <UsageCount Value="197"/>
+        <UsageCount Value="196"/>
       </Unit>
       <Unit>
-        <Filename Value="C:\lazarus\lcl\include\treeview.inc"/>
+        <Filename Value="C:\lazarus\lcl\include\canvas.inc"/>
         <EditorIndex Value="-1"/>
-        <TopLine Value="427"/>
-        <CursorPos Y="442"/>
-        <UsageCount Value="1"/>
+        <TopLine Value="1358"/>
+        <CursorPos Y="1373"/>
+        <UsageCount Value="10"/>
       </Unit>
     </Units>
     <JumpHistory HistoryIndex="29">
-      <Position>
-        <Filename Value="descriptions.pas"/>
-        <Caret Line="17" Column="60"/>
-      </Position>
-      <Position>
-        <Filename Value="descriptions.pas"/>
-        <Caret Line="1814" Column="17" TopLine="1799"/>
-      </Position>
-      <Position>
-        <Filename Value="descriptions.pas"/>
-        <Caret Line="1812" Column="52" TopLine="1806"/>
-      </Position>
-      <Position>
-        <Filename Value="descriptions.pas"/>
-        <Caret Line="1814" Column="26" TopLine="1802"/>
-      </Position>
-      <Position>
-        <Filename Value="naturewindow.pas"/>
-        <Caret Line="74" Column="22" TopLine="60"/>
-      </Position>
-      <Position>
-        <Filename Value="naturewindow.pas"/>
-        <Caret Line="95" Column="47" TopLine="80"/>
-      </Position>
-      <Position>
-        <Filename Value="naturewindow.pas"/>
-        <Caret Line="17" Column="18" TopLine="2"/>
-      </Position>
-      <Position>
-        <Filename Value="descriptions.pas"/>
-        <Caret Line="27" Column="63" TopLine="10"/>
-      </Position>
-      <Position>
-        <Filename Value="mainwindow.pas"/>
-        <Caret Line="284" Column="34" TopLine="233"/>
-      </Position>
-      <Position>
-        <Filename Value="mainwindow.pas"/>
-        <Caret Line="1328" Column="25" TopLine="1147"/>
-      </Position>
-      <Position>
-        <Filename Value="mainwindow.pas"/>
-        <Caret Line="1326" Column="136" TopLine="1148"/>
-      </Position>
-      <Position>
-        <Filename Value="mainwindow.pas"/>
-        <Caret Line="1339" Column="8" TopLine="1155"/>
-      </Position>
-      <Position>
-        <Filename Value="mainwindow.pas"/>
-        <Caret Line="851" Column="28" TopLine="635"/>
-      </Position>
-      <Position>
-        <Filename Value="mainwindow.pas"/>
-        <Caret Line="635" Column="19" TopLine="621"/>
-      </Position>
-      <Position>
-        <Filename Value="mainwindow.pas"/>
-        <Caret Line="444" Column="8" TopLine="430"/>
-      </Position>
-      <Position>
-        <Filename Value="mainwindow.pas"/>
-        <Caret Line="441" Column="16" TopLine="434"/>
-      </Position>
       <Position>
         <Filename Value="mainwindow.pas"/>
         <Caret Line="443" Column="31" TopLine="428"/>
@@ -286,6 +212,70 @@
       <Position>
         <Filename Value="mainwindow.pas"/>
         <Caret Line="881" Column="55" TopLine="855"/>
+      </Position>
+      <Position>
+        <Filename Value="mainwindow.pas"/>
+        <Caret Line="886" Column="14" TopLine="872"/>
+      </Position>
+      <Position>
+        <Filename Value="mainwindow.pas"/>
+        <Caret Line="866" Column="104" TopLine="841"/>
+      </Position>
+      <Position>
+        <Filename Value="mainwindow.pas"/>
+        <Caret Line="859" Column="51" TopLine="841"/>
+      </Position>
+      <Position>
+        <Filename Value="mainwindow.pas"/>
+        <Caret Line="890" Column="56" TopLine="873"/>
+      </Position>
+      <Position>
+        <Filename Value="mainwindow.pas"/>
+        <Caret Line="903" TopLine="420"/>
+      </Position>
+      <Position>
+        <Filename Value="mainwindow.pas"/>
+        <Caret Line="198" Column="15" TopLine="183"/>
+      </Position>
+      <Position>
+        <Filename Value="mainwindow.pas"/>
+        <Caret Line="763" Column="139" TopLine="750"/>
+      </Position>
+      <Position>
+        <Filename Value="mainwindow.pas"/>
+        <Caret Line="458" Column="60" TopLine="435"/>
+      </Position>
+      <Position>
+        <Filename Value="mainwindow.pas"/>
+        <Caret Line="756" Column="33" TopLine="742"/>
+      </Position>
+      <Position>
+        <Filename Value="mainwindow.pas"/>
+        <Caret Line="903" Column="21" TopLine="754"/>
+      </Position>
+      <Position>
+        <Filename Value="mainwindow.pas"/>
+        <Caret Line="684" Column="32" TopLine="640"/>
+      </Position>
+      <Position>
+        <Filename Value="mainwindow.pas"/>
+        <Caret Line="405" Column="40" TopLine="386"/>
+      </Position>
+      <Position>
+        <Filename Value="mainwindow.pas"/>
+        <Caret Line="445" Column="19" TopLine="292"/>
+      </Position>
+      <Position>
+        <Filename Value="mainwindow.pas"/>
+        <Caret Line="632" Column="13" TopLine="621"/>
+      </Position>
+      <Position>
+        <Filename Value="mainwindow.pas"/>
+        <Caret Line="461" Column="5" TopLine="440"/>
+      </Position>
+      <Position>
+        <Filename Value="mainwindow.pas"/>
+        <Caret Line="528" Column="57" TopLine="512"/>
       </Position>
     </JumpHistory>
     <RunParams>

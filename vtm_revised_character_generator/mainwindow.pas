@@ -92,6 +92,7 @@ type
     Edit1: TEdit;
     Edit4: TEdit;
     Image1: TImage;
+    Image2: TImage;
     Label1: TLabel;
     Label47: TLabel;
     Label64: TLabel;
@@ -195,6 +196,7 @@ type
     procedure FormClose(Sender: TObject; var CloseAction: TCloseAction);
     procedure FormCreate(Sender: TObject);
     procedure Label1Click(Sender: TObject);
+    procedure LazIntegerEdit1Change(Sender: TObject);
     procedure MenuItem1Click(Sender: TObject);
     procedure ButtonDeleteClick(Sender: TObject);
     procedure StringGrid1ColRowInserted(Sender: TObject; IsColumn: boolean;
@@ -234,7 +236,7 @@ const
     'Investigation', 'Law', 'Linguistics', 'Medicine', 'Occult',
     'Politics', 'Science', 'ConscienceConviction', 'SelfControlInstincts',
     'Courage', 'HumanityPath', 'WillpowerMax', 'Willpower', 'Bloodpool',
-    'Damage', 'AggravatedDamage');
+    'Damage', 'AggravatedDamage', 'Experience');
   TextFieldsName: array of string =
     ('CharacterName', 'Nature', 'Demeanor', 'PlayerName', 'Concept',
     'ChronicleName', 'Clan');
@@ -274,7 +276,6 @@ var
   EditList: array[1..7] of TComponent;
   Character: TCharacterData;
   FileStrings: TStringList;
-  Image: TImage;
 
 implementation
 
@@ -346,6 +347,7 @@ begin
     'Concept': Character.Concept := Value;
     'ChronicleName': Character.ChronicleName := Value;
     'Clan': Character.Clan := Value;
+    'Experience': Character.Experience := Value;
   end;
 end;
 
@@ -407,6 +409,7 @@ begin
     'Concept': Result := Character.Concept;
     'ChronicleName': Result := Character.ChronicleName;
     'Clan': Result := Character.Clan;
+    'Experience': Result := Character.Experience;
   end;
 end;
 
@@ -439,24 +442,23 @@ var
   col, row: integer;
   morehealth, varDOSNED: boolean;
 begin
-  Image := TImage.Create(Button1);
-  Image.Picture := image1.Picture;
+  Image2 := image1;
   morehealth := False;
-  if Edit1.Text <> '' then SaveDialog1.FileName := Edit1.Text
+  if Character.CharacterName <> '' then SaveDialog1.FileName := Character.CharacterName
   else
     SaveDialog1.FileName := 'VTM Sheet';
   if SaveDialog1.Execute then
   begin
-    Image.Canvas.Brush.Style := bsClear;
-    Image.Canvas.Font.Size := 12;
-    Image.Canvas.TextOut(190, 195, Edit1.Text);//Character name
-    Image.Canvas.TextOut(430, 245, ComboBox1.Text);//Clan
-    Image.Canvas.TextOut(430, 195, Edit2.Text);//Nature
-    Image.Canvas.TextOut(430, 220, Edit3.Text);//Demeanor
-    Image.Canvas.TextOut(190, 220, Edit4.Text);//Player
-    Image.Canvas.TextOut(700, 245, Edit5.Text);//Concept
-    Image.Canvas.TextOut(620, 1210, IntToStr(LazIntegerEdit1.Value));//Exp
-    Image.Canvas.TextOut(190, 245, Edit6.Text);//Chonicle
+    Image2.Canvas.Brush.Style := bsClear;
+    Image2.Canvas.Font.Size := 12;
+    Image2.Canvas.TextOut(190, 195, Character.CharacterName);
+    Image2.Canvas.TextOut(430, 245, Character.Clan);
+    Image2.Canvas.TextOut(430, 195, Character.Nature);
+    Image2.Canvas.TextOut(430, 220, Character.Demeanor);
+    Image2.Canvas.TextOut(190, 220, Character.PlayerName);
+    Image2.Canvas.TextOut(700, 245, Character.Concept);
+    Image2.Canvas.TextOut(620, 1210, IntToStr(Character.Experience));
+    Image2.Canvas.TextOut(190, 245, Character.ChronicleName);
     for i := Low(Character.Merits) to High(Character.Merits) do
     begin//Merits
       varDOSNED := False;
@@ -475,19 +477,19 @@ begin
           Character.Merits[i].MeritType])
       else if Character.Merits[i].Name = Merit_HugeSize then
       begin//Extra HP
-        Image.Canvas.Rectangle(806, 978, 817, 990);
+        Image2.Canvas.Rectangle(806, 978, 817, 990);
         line := Character.Merits[i].Name;
-        Image.Canvas.TextOut(612, 977, HP_ExtraHP);
+        Image2.Canvas.TextOut(612, 977, HP_ExtraHP);
         morehealth := True;
       end
       else if Character.Merits[i].Name = Merit_DeadenedNerves then
       begin
-        Image.Canvas.Brush.Color := clWhite;
-        Image.Canvas.FillRect(752, 1020, 785, 1135);
-        Image.Canvas.Brush.Style := bsClear;
-        Image.Canvas.TextOut(764, 1067, '-1');
-        Image.Canvas.TextOut(764, 1090, '-1');
-        Image.Canvas.TextOut(764, 1113, '-2');
+        Image2.Canvas.Brush.Color := clWhite;
+        Image2.Canvas.FillRect(752, 1020, 785, 1135);
+        Image2.Canvas.Brush.Style := bsClear;
+        Image2.Canvas.TextOut(764, 1067, '-1');
+        Image2.Canvas.TextOut(764, 1090, '-1');
+        Image2.Canvas.TextOut(764, 1113, '-2');
         line := Character.Merits[i].Name;
       end//Change HP decrease
       else if (Character.Merits[i].Name = Merit_14thGeneration) or
@@ -498,55 +500,54 @@ begin
       end//14 or 15 Generation
       else
         line := Character.Merits[i].Name;
-      if Image.Canvas.TextWidth(line) >= 260 then
+      if Image2.Canvas.TextWidth(line) >= 260 then
       begin//Line Length Check
         j := 12;
-        while Image.Canvas.TextWidth(line) > 260 do
+        while Image2.Canvas.TextWidth(line) > 260 do
         begin
           j := j - 1;
-          Image.Canvas.Font.Size := j;
+          Image2.Canvas.Font.Size := j;
           //Smaller font size if too long line
         end;
-        Image.Canvas.TextOut(82, 983 + 25 * (i), line);
-        Image.Canvas.Font.Size := 12;
+        Image2.Canvas.TextOut(82, 983 + 25 * (i), line);
+        Image2.Canvas.Font.Size := 12;
       end
       else
-        Image.Canvas.TextOut(82, 980 + 25 * (i), line);
+        Image2.Canvas.TextOut(82, 980 + 25 * (i), line);
     end;
     for i := Low(Character.Backgrounds) to High(Character.Backgrounds) do
     begin//Backgrounds
-      Image.Canvas.TextOut(90, 758 + 25 * i, Character.Backgrounds[i].Name);
+      Image2.Canvas.TextOut(90, 758 + 25 * i, Character.Backgrounds[i].Name);
       if Character.Backgrounds[i].Name = Background_Generation then
         col := Character.Backgrounds[i].Rating;
       if Character.Backgrounds[i].Rating > 5 then
-        Image.Canvas.TextOut(322, 758 + 25 * i,
+        Image2.Canvas.TextOut(322, 758 + 25 * i,
           IntToStr(Character.Backgrounds[i].Rating));
     end;
     if (ComboBox1.Text <> '') and (ComboBox1.Text <> BackgroundType_Ghouls) then
-      Image.Canvas.TextOut(725, 195, string(13 - col));
-    //Generation
+      Image2.Canvas.TextOut(725, 195, IntToStr(13 - col));//Generation
     for i := Low(Character.Disciplines) to High(Character.Disciplines) do
     begin//Disciplines
-      Image.Canvas.TextOut(347, 760 + 25 * i, Character.Disciplines[i].Name);
+      Image2.Canvas.TextOut(347, 760 + 25 * i, Character.Disciplines[i].Name);
       if Character.Disciplines[i].Rating > 5 then
-        Image.Canvas.TextOut(347, 760 + 25 * i,
+        Image2.Canvas.TextOut(347, 760 + 25 * i,
           IntToStr(Character.Disciplines[i].Rating));
     end;
     for i := 0 to 8 do if TPointValue(Fields[i]).Value > 5 then
       begin
         col := 312 + (i div 3) * 256;
         row := 350 + (i mod 3) * 22;
-        Image.Canvas.TextOut(col, row, IntToStr(TPointValue(Fields[i]).Value));
+        Image2.Canvas.TextOut(col, row, IntToStr(TPointValue(Fields[i]).Value));
       end;
     for i := 0 to 2 do for j := 0 to 9 do
         if TPointValue(Fields[9 + i * 10 + j]).Value > 5 then
         begin
           col := 240 + i * 256;
           row := 463 + 21 * j;
-          Image.Canvas.TextOut(col, row,
+          Image2.Canvas.TextOut(col, row,
             IntToStr(TPointValue(Fields[9 + i * 10 + j]).Value));
         end;
-    Image.Canvas.Brush.Color := clBlack;
+    Image2.Canvas.Brush.Color := clBlack;
     //Dot paint
     for i := 0 to 8 do
     begin//Attributes
@@ -572,7 +573,7 @@ begin
       row := 770 + 24 * (i);
       if Character.Backgrounds[i].Rating > 0 then
         for j := 0 to min(Character.Backgrounds[i].Rating, 5) - 1 do
-          Image.Canvas.ellipse(col + 12 * j, row, col + 13 + 12 * j, row + 13);
+          Image2.Canvas.ellipse(col + 12 * j, row, col + 13 + 12 * j, row + 13);
     end;
     col := 516;
     for i := Low(Character.Disciplines) to min(High(Character.Disciplines), 5) do
@@ -580,37 +581,37 @@ begin
       row := 770 + 24 * (i);
       if Character.Disciplines[i].Rating > 0 then
         for j := 0 to min(Character.Disciplines[i].Rating, 5) - 1 do
-          Image.Canvas.ellipse(col + 12 * j, row, col + 13 + 12 * j, row + 13);
+          Image2.Canvas.ellipse(col + 12 * j, row, col + 13 + 12 * j, row + 13);
     end;
-    Image.Canvas.Pen.Color := clRed;
-    Image.Canvas.Pen.Width := 3;
+    Image2.Canvas.Pen.Color := clRed;
+    Image2.Canvas.Pen.Width := 3;
     for i := 0 to 9 do
     begin//Will powers and Humanity
       if Character.HumanityPath > i then
       begin//Humanity
-        Image.Canvas.MoveTo(349 + i * 24, 1017);
-        Image.Canvas.LineTo(361 + i * 24, 1028);
+        Image2.Canvas.MoveTo(349 + i * 24, 1017);
+        Image2.Canvas.LineTo(361 + i * 24, 1028);
       end;
       if Character.WillpowerMax > i then
       begin//Constant Will
-        Image.Canvas.MoveTo(349 + i * 24, 1094);
-        Image.Canvas.LineTo(361 + i * 24, 1105);
+        Image2.Canvas.MoveTo(349 + i * 24, 1094);
+        Image2.Canvas.LineTo(361 + i * 24, 1105);
       end
       else
-        Image.Canvas.FillRect(349 + i * 24, 1120, 361 + i * 24, 1133);
+        Image2.Canvas.FillRect(349 + i * 24, 1120, 361 + i * 24, 1133);
       if CheckBox1.Checked then
         if Character.Willpower > i then
         begin//Temperary Will
-          Image.Canvas.MoveTo(349 + i * 24, 1120);
-          Image.Canvas.LineTo(361 + i * 24, 1133);
+          Image2.Canvas.MoveTo(349 + i * 24, 1120);
+          Image2.Canvas.LineTo(361 + i * 24, 1133);
         end;
     end;
     if CheckBox1.Checked then
     begin
       for i := 0 to Character.Bloodpool - 1 do//BloodPool
       begin
-        Image.Canvas.MoveTo(350 + ((i mod 10) * 24), 1194 + (i div 10) * 30);
-        Image.Canvas.LineTo(360 + ((i mod 10) * 24), 1204 + (i div 10) * 30);
+        Image2.Canvas.MoveTo(350 + ((i mod 10) * 24), 1194 + (i div 10) * 30);
+        Image2.Canvas.LineTo(360 + ((i mod 10) * 24), 1204 + (i div 10) * 30);
       end;
       if morehealth = True then k := 1
       else
@@ -619,19 +620,18 @@ begin
       begin//HP
         if i <= TPointValue(Fields[47]).Value then
         begin
-          Image.Canvas.MoveTo(806, 979 + (i - 1) * 22);
-          Image.Canvas.LineTo(817, 990 + (i - 1) * 22);
+          Image2.Canvas.MoveTo(806, 979 + (i - 1) * 22);
+          Image2.Canvas.LineTo(817, 990 + (i - 1) * 22);
         end;
         if i <= TPointValue(Fields[48]).Value then
         begin
-          Image.Canvas.MoveTo(806, 990 + (i - 1) * 22);
-          Image.Canvas.LineTo(817, 979 + (i - 1) * 22);
+          Image2.Canvas.MoveTo(806, 990 + (i - 1) * 22);
+          Image2.Canvas.LineTo(817, 979 + (i - 1) * 22);
         end;
       end;
     end;
-    Image.Picture.SaveToFile(Utf8ToSys(SaveDialog1.FileName));
+    Image2.Picture.SaveToFile(Utf8ToSys(SaveDialog1.FileName));
   end;
-  Image.Destroy;
 end;
 
 procedure TMain.PointPaint(col, row, Value: integer; mode: boolean = False);
@@ -640,13 +640,13 @@ var
 begin
   if (Value = 0) and (mode = False) then
   begin
-    Image.Canvas.Brush.Color := clWhite;
-    Image.Canvas.ellipse(col, row, col + 13, row + 13);
-    Image.Canvas.Brush.Color := clBlack;
+    Image2.Canvas.Brush.Color := clWhite;
+    Image2.Canvas.ellipse(col, row, col + 13, row + 13);
+    Image2.Canvas.Brush.Color := clBlack;
   end
   else
     for t := 0 to min(Value, 5) - 1 do
-      Image.Canvas.ellipse(col + 12 * t, row, col + 13 + 12 * t, row + 13);
+      Image2.Canvas.ellipse(col + 12 * t, row, col + 13 + 12 * t, row + 13);
 end;
 
 procedure TMain.Button11Click(Sender: TObject);//Reset Button
@@ -682,7 +682,7 @@ begin
     for i := 0 to High(TextFieldsName) do
       SetValue(TextFieldsName[i], json.Get(TextFieldsName[i], ''));
     for i := 0 to High(FieldsName) do
-      SetValue(FieldsName[i], integer(json.Get(FieldsName[i])));
+      SetValue(FieldsName[i], (json.Get(FieldsName[i])));
     if json.FindPath('Backgrounds').Count <> 0 then
     begin
       SetLength(Character.Backgrounds, json.FindPath('Backgrounds').Count);
@@ -761,6 +761,7 @@ begin
     FreeAndNil(JsonParser);
     FreeAndNil(FileStrings);
   end;
+  LazIntegerEdit1.Value := Character.Experience;
 end;
 
 procedure TMain.Button13Click(Sender: TObject);//Save
@@ -844,39 +845,39 @@ begin
   if Button = mbRight then PopupMenu1.PopUp;
 end;
 
-procedure TMain.Button15Click(Sender: TObject);
+procedure TMain.Button15Click(Sender: TObject);//Free Points
 begin
   k := 0;
   for i := 0 to 8 do
-    if TPointValue(Fields[i]).Value > 0 then k := k + TPointValue(Fields[i]).Value - 1;
+    if TPointValue(Fields[i]).Value > 0 then k += TPointValue(Fields[i]).Value - 1;
   LazIntegerEdit2.Value := max((k - 15), 0) * 4;
   k := 0;
   for i := 9 to 38 do
-    k := k + 2*TPointValue(Fields[i]).Value;
+    k += 2 * TPointValue(Fields[i]).Value;
   if ExtraAbilitys.Count > 0 then
     for i := 0 to ExtraAbilitys.Count - 1 do
-      k := k + TFrame0(ExtraAbilitys[i]).Value;
-  LazIntegerEdit2.Value := LazIntegerEdit2.Value + max(k - 54,0);
+      k += TFrame0(ExtraAbilitys[i]).Value;
+  LazIntegerEdit2.Value := LazIntegerEdit2.Value + max(k - 54, 0);
   k := 0;
   for i := 39 to 41 do
-    if TPointValue(Fields[i]).Value > 0 then k := k + TPointValue(Fields[i]).Value - 1;
+    if TPointValue(Fields[i]).Value > 0 then k += TPointValue(Fields[i]).Value - 1;
   LazIntegerEdit2.Value := LazIntegerEdit2.Value + max((k - 7), 0) * 2;
   LazIntegerEdit2.Value := LazIntegerEdit2.Value + TPointValue(Fields[42]).Value -
     (TPointValue(Fields[39]).Value + TPointValue(Fields[40]).Value);
-  LazIntegerEdit2.Value := LazIntegerEdit2.Value +
-    TPointValue(Fields[43]).Value - TPointValue(Fields[41]).Value;
+  LazIntegerEdit2.Value := LazIntegerEdit2.Value + TPointValue(Fields[43]).Value -
+    TPointValue(Fields[41]).Value;
   if Length(Character.Backgrounds) > 0 then
   begin
     k := 0;
     for i := 0 to High(Character.Backgrounds) do
-      k := k + Character.Backgrounds[i].Rating;
+      k += Character.Backgrounds[i].Rating;
     LazIntegerEdit2.Value := LazIntegerEdit2.Value + max(k - 5, 0);
   end;
   if Length(Character.Disciplines) > 0 then
   begin
     k := 0;
     for i := 0 to High(Character.Disciplines) do
-      k := k + Character.Disciplines[i].Rating;
+      k += Character.Disciplines[i].Rating;
     LazIntegerEdit2.Value := LazIntegerEdit2.Value + max(k - 3, 0) * 7;
   end;
   if Length(Character.Merits) > 0 then
@@ -884,16 +885,17 @@ begin
     k := 0;
     for i := 0 to High(Character.Merits) do
       if Character.Merits[i].MeritType = MeritType_Merit then
-        k := k + Character.Merits[i].Rating
+        k += Character.Merits[i].Rating
       else
-        k := k - Character.Merits[i].Rating;
+        k -= Character.Merits[i].Rating;
     LazIntegerEdit2.Value := LazIntegerEdit2.Value + k;
   end;
   Memo1.Clear;
-  if TPointValue(Fields[42]).Value - (TPointValue(Fields[39]).Value + TPointValue(Fields[40]).Value) < 0 then
-  Memo1.Append('Внимание. Значение Человечности меньше суммы значений дободеятелей.');
+  if TPointValue(Fields[42]).Value - (TPointValue(Fields[39]).Value +
+    TPointValue(Fields[40]).Value) < 0 then
+    Memo1.Append(HumanityError);
   if TPointValue(Fields[43]).Value - TPointValue(Fields[41]).Value < 0 then
-  Memo1.Append('Внимание. Значение Силы Воли меньше значения Храбрости.');
+    Memo1.Append(WillPowerError);
 end;
 
 procedure TMain.Button9Click(Sender: TObject);//Exp
@@ -1183,6 +1185,11 @@ begin
     else
       Memo1.Clear;
   end;
+end;
+
+procedure TMain.LazIntegerEdit1Change(Sender: TObject);
+begin
+  Character.Experience := LazIntegerEdit1.CurrentValue;
 end;
 
 procedure TMain.MenuItem1Click(Sender: TObject);//Save as

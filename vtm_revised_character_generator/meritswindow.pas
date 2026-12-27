@@ -38,13 +38,13 @@ type
   end;
 
 function GetMerFlaw: Merit;
-procedure MerBlock(Name: String; InpRating: array of Byte;
-  InpMeritType: String; InpDicepool: SmallInt = 0; InpDifficulty: SmallInt = 0);
+procedure MerBlock(Name: string; InpRating: array of byte; InpMeritType: string;
+  InpDicepool: smallint = 0; InpDifficulty: smallint = 0);
 procedure DisDictionaryFill;
 
 var
   VTMDosNed: TVTMDosNed;
-  i: Byte;
+  i: byte;
   Checked, j: integer;
   RadioPoints: array[1..7] of TRadioButton;
   MeritData: TMeritData;
@@ -155,7 +155,9 @@ const
     @Merit_EmotionalIsolation, @Merit_Ennui, @Merit_MatricidePatricide,
     @Merit_JiltedParamour, @Merit_ExtremeParanoia, @Merit_Poverty,
     @Merit_PrestationDebt, @Merit_RecentlyArisen, @Merit_Routine,
-    @Merit_Vainglorious, @Merit_LoyalChilde, @Merit_Enlightened)));
+    @Merit_Vainglorious, @Merit_LoyalChilde, @Merit_Enlightened)), (Name: @Clan_Brujah;
+    List: (@Merit_Compassionate, @Merit_DynamicPersonality,
+    @Merit_ObviousPredator, @Merit_Uncontrollable)));
 var
   treepointer: TTreeNode;
 begin
@@ -197,8 +199,8 @@ begin
   end;
 end;
 
-procedure MerBlock(Name: String; InpRating: array of Byte;
-  InpMeritType: String; InpDicepool: SmallInt = 0; InpDifficulty: SmallInt = 0);
+procedure MerBlock(Name: string; InpRating: array of byte; InpMeritType: string;
+  InpDicepool: smallint = 0; InpDifficulty: smallint = 0);
 var
   temp: TMeritBlock;
 begin
@@ -503,6 +505,10 @@ begin
   MerBlock(Merit_Vainglorious, [1, 2, 3], MeritType_Flaw, 0, 1);
   MerBlock(Merit_LoyalChilde, [3], MeritType_Merit);
   MerBlock(Merit_Enlightened, [1, 2, 3, 4, 5, 6, 7], MeritType_Merit, 0, 1);
+  MerBlock(Merit_Compassionate, [4], MeritType_Merit);
+  MerBlock(Merit_DynamicPersonality, [5], MeritType_Merit);
+  MerBlock(Merit_ObviousPredator, [2], MeritType_Flaw, 0, 2);
+  MerBlock(Merit_Uncontrollable, [5], MeritType_Flaw);
 end;
 
 function TVTMDosNed.State: Merit;//Form Output

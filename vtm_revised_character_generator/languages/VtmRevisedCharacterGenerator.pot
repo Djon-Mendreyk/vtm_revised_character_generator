@@ -2251,6 +2251,10 @@ msgstr ""
 msgid "Wounded"
 msgstr ""
 
+#: descriptions.humanityerror
+msgid "Warning. Value of Humanity is less than summ of Values of two Virtues."
+msgstr ""
+
 #: descriptions.humanitypath
 msgctxt "descriptions.humanitypath"
 msgid "Humanity / Path"
@@ -2676,6 +2680,15 @@ msgctxt "descriptions.merit_commonsense_desc"
 msgid "Load MO or PO file."
 msgstr ""
 
+#: descriptions.merit_compassionate
+msgid "Compassionate"
+msgstr ""
+
+#: descriptions.merit_compassionate_desc
+msgctxt "descriptions.merit_compassionate_desc"
+msgid "Load MO or PO file."
+msgstr ""
+
 #: descriptions.merit_computeraptitude
 msgid "Computer Aptitude"
 msgstr ""
@@ -2943,6 +2956,15 @@ msgstr ""
 
 #: descriptions.merit_dulledbite_desc
 msgctxt "descriptions.merit_dulledbite_desc"
+msgid "Load MO or PO file."
+msgstr ""
+
+#: descriptions.merit_dynamicpersonality
+msgid "Dynamic Personality"
+msgstr ""
+
+#: descriptions.merit_dynamicpersonality_desc
+msgctxt "descriptions.merit_dynamicpersonality_desc"
 msgid "Load MO or PO file."
 msgstr ""
 
@@ -3780,6 +3802,15 @@ msgstr ""
 
 #: descriptions.merit_ninelives_desc
 msgctxt "descriptions.merit_ninelives_desc"
+msgid "Load MO or PO file."
+msgstr ""
+
+#: descriptions.merit_obviouspredator
+msgid "Obvious Predator"
+msgstr ""
+
+#: descriptions.merit_obviouspredator_desc
+msgctxt "descriptions.merit_obviouspredator_desc"
 msgid "Load MO or PO file."
 msgstr ""
 
@@ -4631,12 +4662,21 @@ msgctxt "descriptions.merit_unbroken_desc"
 msgid "Load MO or PO file."
 msgstr ""
 
+#: descriptions.merit_uncontrollable
+msgid "Uncontrollable"
+msgstr ""
+
 #: descriptions.merit_uncontrollablenightsight
 msgid "Uncontrollable Night Sight"
 msgstr ""
 
 #: descriptions.merit_uncontrollablenightsight_desc
 msgctxt "descriptions.merit_uncontrollablenightsight_desc"
+msgid "Load MO or PO file."
+msgstr ""
+
+#: descriptions.merit_uncontrollable_desc
+msgctxt "descriptions.merit_uncontrollable_desc"
 msgid "Load MO or PO file."
 msgstr ""
 
@@ -5459,6 +5499,10 @@ msgstr ""
 #: descriptions.virtue_selfcontrolinstincts_desc
 msgctxt "descriptions.virtue_selfcontrolinstincts_desc"
 msgid "Load MO or PO file."
+msgstr ""
+
+#: descriptions.willpowererror
+msgid "Warning. Value of Will Power is less than value of Courage."
 msgstr ""
 
 #: tbackground.button1.caption

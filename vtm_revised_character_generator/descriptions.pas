@@ -44,6 +44,8 @@ resourcestring
   HP_Mauled = 'Mauled';
   HP_Crippled = 'Crippled';
   HP_Incapacitated = 'Incapacitated';
+  HumanityError = 'Warning. Value of Humanity is less than summ of Values of two Virtues.';
+  WillPowerError = 'Warning. Value of Will Power is less than value of Courage.';
 
   Attribute_Strenght_Desc = NoLOC;
   Attribute_Dexterity_Desc = NoLOC;
@@ -1150,6 +1152,14 @@ resourcestring
   Merit_LoyalChilde_Desc = NoLOC;
   Merit_Enlightened = 'Enlightened';
   Merit_Enlightened_Desc = NoLOC;
+  Merit_Compassionate = 'Compassionate';
+  Merit_Compassionate_Desc = NoLOC;
+  Merit_DynamicPersonality = 'Dynamic Personality';
+  Merit_DynamicPersonality_Desc = NoLOC;
+  Merit_ObviousPredator = 'Obvious Predator';
+  Merit_ObviousPredator_Desc = NoLOC;
+  Merit_Uncontrollable = 'Uncontrollable';
+  Merit_Uncontrollable_Desc = NoLOC;
 
   Derangement_ObsessiveCompulsive = 'Obsessive/Compulsive';
   Derangement_ObsessiveCompulsive_Desc = NoLOC;
@@ -1748,7 +1758,11 @@ const
     (@Derangement_Chimerstry, @Derangement_Chimerstry_Desc),
     (@Derangement_Vicissitude, @Derangement_Vicissitude_Desc),
     (@Derangement_Quietus, @Derangement_Quietus_Desc),
-    (@Derangement_Serpentis, @Derangement_Serpentis_Desc));
+    (@Derangement_Serpentis, @Derangement_Serpentis_Desc),
+    (@Merit_Compassionate, @Merit_Compassionate_Desc),
+    (@Merit_DynamicPersonality, @Merit_DynamicPersonality_Desc),
+    (@Merit_ObviousPredator, @Merit_ObviousPredator_Desc),
+    (@Merit_Uncontrollable, @Merit_Uncontrollable_Desc));
 
 var
   DataBlock, DataBackgrounds, DataNature, DataDisciplines, DataMerits: TData;

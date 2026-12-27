@@ -2567,8 +2567,8 @@ object Main: TMain
     Top = 625
     Width = 32
     Value = 0
-    MinValue = -9223372036854775808
-    MaxValue = 9223372036854775807
+    MinValue = 0
+    MaxValue = 100
     SetDecimalKeys = '#'
     HexIndicator = '$'
     ToggleHexKeys = '$x'
@@ -2576,8 +2576,10 @@ object Main: TMain
     ToggleOctKeys = '&'
     BinIndicator = '%'
     ToggleBinKeys = '%'
+    NumbersOnly = True
     TabOrder = 31
     Text = '0'
+    OnChange = LazIntegerEdit1Change
   end
   object CheckGroup5: TPointValue
     Tag = 5
@@ -8069,6 +8071,13 @@ object Main: TMain
     ToggleBinKeys = '%'
     TabOrder = 35
     Text = '0'
+  end
+  object Image2: TImage
+    Left = 852
+    Height = 113
+    Top = 39
+    Width = 113
+    Visible = False
   end
   object SaveDialog1: TSaveDialog
     Title = 'Сохранить лист персонажа как'

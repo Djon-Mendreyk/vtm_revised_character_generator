@@ -2262,6 +2262,10 @@ msgstr ""
 msgid "Wounded"
 msgstr ""
 
+#: descriptions.humanityerror
+msgid "Warning. Value of Humanity is less than summ of Values of two Virtues."
+msgstr ""
+
 #: descriptions.humanitypath
 msgctxt "descriptions.humanitypath"
 msgid "Humanity / Path"
@@ -2688,6 +2692,15 @@ msgctxt "descriptions.merit_commonsense_desc"
 msgid "Load MO or PO file."
 msgstr "You have a significant amount of practical, everyday wisdom. Whenever the character is about to act in a way contrary to common sense, the Storyteller can make suggestions or warnings about the implications of said action. This is a very useful Merit to give to beginning players unfamiliar with the game."
 
+#: descriptions.merit_compassionate
+msgid "Compassionate"
+msgstr ""
+
+#: descriptions.merit_compassionate_desc
+msgctxt "descriptions.merit_compassionate_desc"
+msgid "Load MO or PO file."
+msgstr "You have the moral character of the Brujah of old, the proud warrior-poets who did what they did because their hearts called to them. If you ever fail a Conscience (but not Conviction) roll, you may spend a point of Willpower and attempt the roll again, at a difficulty of 1 higher than the last. If you succeed on this roll, it counts as if you succeeded on the first. You may do this only once per Conscience roll; you must accept the results of the re-roll. If you botch this second roll, you lose one permanent point of Willpower in addition to any consequences of the failed Conscience roll."
+
 #: descriptions.merit_computeraptitude
 msgid "Computer Aptitude"
 msgstr ""
@@ -2957,6 +2970,15 @@ msgstr ""
 msgctxt "descriptions.merit_dulledbite_desc"
 msgid "Load MO or PO file."
 msgstr "For some reason your fangs never developed fully — they may not have manifested at all. When feeding, you need to find some other method of making the blood flow. Failing that, you must achieve double the normal number of successes in order to make your bite penetrate properly. A number of Caitiff and high-generation vampires often manifest this Flaw."
+
+#: descriptions.merit_dynamicpersonality
+msgid "Dynamic Personality"
+msgstr ""
+
+#: descriptions.merit_dynamicpersonality_desc
+msgctxt "descriptions.merit_dynamicpersonality_desc"
+msgid "Load MO or PO file."
+msgstr "People are drawn to you, due to some characteristic appeal you exude. You may purchase additional Backgrounds using your experience points at the end of each story - two experience points earn you one Background dot from the following group: Allies, Contacts, Herd, Retainers."
 
 #: descriptions.merit_earlyriser
 msgid "Early Riser"
@@ -3794,6 +3816,15 @@ msgstr ""
 msgctxt "descriptions.merit_ninelives_desc"
 msgid "Load MO or PO file."
 msgstr "Fate has granted you the opportunity to come as close to Final Death as anyone can get and still survive. When a roll occurs that would result in your death, the roll is made again. If the next roll succeeds, then you live — and one of your nine lives is used up. If that subsequent roll fails, then another reroll is made, until either a successful roll occurs or your nine lives are used up. The Storyteller should keep careful count of how many lives the character has remaining."
+
+#: descriptions.merit_obviouspredator
+msgid "Obvious Predator"
+msgstr ""
+
+#: descriptions.merit_obviouspredator_desc
+msgctxt "descriptions.merit_obviouspredator_desc"
+msgid "Load MO or PO file."
+msgstr "Either your face or your immediate disposition lets people know that you have nothing good in store for them, Mortals react poorly to people who exude such a blatant air of menace, and all your difficulties for Social rolls incrense hy two (with the exception of Intimidation-related rolls)."
 
 #: descriptions.merit_oldflame
 msgid "Old Flame"
@@ -4643,6 +4674,10 @@ msgctxt "descriptions.merit_unbroken_desc"
 msgid "Load MO or PO file."
 msgstr "For whatever reason, the Tremere curse was stronger in you than in most of your clanmates. This was no great liability while all of you were so afflicted. However, when ur-Shulgi cast the Breaking, the great ritual's power did not fully cleanse you. You now share your caste's thirst for Cainite blood — but for you, the very substance you crave is still a poison.|The Tremere curse that once affected your clan has been weakened in you, but it is not completely gone. When you drink non-Assamite Cainite vitae, each blood point enters your blood pool normally. However, on the way down, it inflicts one automatic, unsoakable level of lethal damage in a combination of unnatural toxic shock and internal acid burns. On the plus side, all your difficulties to resist the warrior caste's addiction are at -1 difficulty — think of it as aversion therapy. If you are a sorcerer or vizier, this Flaw is worth one additional point (for a total of 4), but you gain the warrior caste's addiction in addition to your own caste's weakness."
 
+#: descriptions.merit_uncontrollable
+msgid "Uncontrollable"
+msgstr ""
+
 #: descriptions.merit_uncontrollablenightsight
 msgid "Uncontrollable Night Sight"
 msgstr ""
@@ -4651,6 +4686,11 @@ msgstr ""
 msgctxt "descriptions.merit_uncontrollablenightsight_desc"
 msgid "Load MO or PO file."
 msgstr "Light and dark are permanently inverted for you. Pitch-black darkness seems bright and uniformly lit to you, while any light brighter than a hundred watts creates a zone of pure darkness. The penalties for partial darkness apply to weak illumination instead. This Flaw doesn't allow you to see through Obtenebration-created darkness, which glows with pure white light that obscures all details.|This is a very difficult Flaw to handle in a story, both for Storytellers and players. Storytellers, be sure you know what you're getting yourself into if you allow a player to assign this Flaw to her character."
+
+#: descriptions.merit_uncontrollable_desc
+msgctxt "descriptions.merit_uncontrollable_desc"
+msgid "Load MO or PO file."
+msgstr "Rage and passion constantly war in the soul of a volatile Brujah. Perhaps you were ill tempered before the Embrace, or perhaps your Brujah lineage awakened some latent fury, In any case, even more so than your clanmates, you are prone to frenzy, Difficulties to resist frenzy are always 10 for this character. Prepare for a short, hellish ride."
 
 #: descriptions.merit_unconvinced
 msgid "Unconvinced"
@@ -5479,6 +5519,10 @@ msgstr ""
 msgctxt "descriptions.virtue_selfcontrolinstincts_desc"
 msgid "Load MO or PO file."
 msgstr "You are Bound to a vampire who provides you with blood and may offer you protection. Of course, you cannot think to abuse your domitor's generosity. The purchase of this Background does imply, though, that your master has at least a passing interest in your continued well-be ing. The level of this Background implies two things: the general generation and power of your domitor (which influences the level of Disciplines you may learn), and how well he favors you. The more ancient and powerful die domitor, the less likely he is to care about the welfare of an ail-too-replaceable servant. Conversely, less powerful vampires tend to take better care of their ghouls, as they possess fewer resources and usualEy value what they have.||• Your domitor is 11th generation or lower, and considers you a valued confidant.|•• Your master is ninth or 10th generation, and is passing fond of you.|••• Your domitor is eighth generation, and will sometimes let you get a word in edgewise.|•••• Your domitor is seventh generation, and expects you to do your job — nothing more.|••••• Your master is sixth generation, and remarkably has not yet grown sick of the sight of your face."
+
+#: descriptions.willpowererror
+msgid "Warning. Value of Will Power is less than value of Courage."
+msgstr ""
 
 #: tbackground.button1.caption
 msgctxt "tbackground.button1.caption"
