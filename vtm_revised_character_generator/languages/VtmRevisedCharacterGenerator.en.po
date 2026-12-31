@@ -2349,6 +2349,15 @@ msgctxt "descriptions.merit_addiction_desc"
 msgid "Load MO or PO file."
 msgstr "You suffer from an addiction to a substance, which must now be present in the blood you drink. This can be alcohol, nicotine, hard drugs or simply adrenaline. This substance always impairs you in some fashion."
 
+#: descriptions.merit_addictiveblood
+msgid "* Addictive Blood"
+msgstr ""
+
+#: descriptions.merit_addictiveblood_desc
+msgctxt "descriptions.merit_addictiveblood_desc"
+msgid "Load MO or PO file."
+msgstr "Your blood is especially delicious to others, Kindred or Kine, containing a substance they find physically addictive. Once they have drunk it, they must drink again, or spent a Willpower point at inconvenient moments to avoid the pangs of craving. Setites with this Merit find it much easier to Blood Bond an opponent, as once they have tasted the tainted vitae, they will do almost anything to drink it again."
+
 #: descriptions.merit_additionaldiscipline
 msgid "Additional Discipline"
 msgstr ""
@@ -2412,6 +2421,15 @@ msgctxt "descriptions.merit_artificiallyaged_desc"
 msgid "Load MO or PO file."
 msgstr "You have been fleshcrafted to look like an adult, although true maturity is still some time in your future. Although you can pass as older than you actually feel, you have difficulty dealing with complex situations. Your difficulty to resist frenzy is only one less than that of a vampire (or one more than normal, in the case of Bratovitches); tantrums come easily to you. You must also subtract one die from all Social Dice Pools that involve subtlety or sophistication."
 
+#: descriptions.merit_artisticallyinept
+msgid "* Artistically Inept"
+msgstr ""
+
+#: descriptions.merit_artisticallyinept_desc
+msgctxt "descriptions.merit_artisticallyinept_desc"
+msgid "Load MO or PO file."
+msgstr "You must work harder than most artists to accomplish great work. You are still capable of creating a masterpiece, but it is tougher for you than for someone else of equal training. All difficulties on Creativity rolls and Artistic Expression rolls are increased by two to a maximum of nine."
+
 #: descriptions.merit_attunedtaste
 msgid "Attuned Taste"
 msgstr ""
@@ -2420,6 +2438,15 @@ msgstr ""
 msgctxt "descriptions.merit_attunedtaste_desc"
 msgid "Load MO or PO file."
 msgstr "For whatever reason, your character finds blood magic instinctive - more so than for most Tremere. When your Tremere tastes blood, she naturally tastes the subtle currents and occult correspondences in the vitae. To her, it's not even magic; it's just a heightened state of taste stemming from the Embrace and the Tremere clan's long experience with blood.|When your character tastes blood, she may automatically glean one fact about the source, as per the Level One Path of Blood power, A Taste for Blood. No blood cost or roll is required; the vampire simply garners information as if with one success. You may still choose to use the Discipline itself in order to gain more specific information, in which case the normal systems apply and the results of the Discipline use supersede this affinity.|This affinity is not always beneficial - your character may accidentally taste undercurrents of fear, extraordinary power or poison in vitae, and such tastes can cause nausea or incapacitation at the Storyteller's discretion. This sensitivity cannot be turned off."
+
+#: descriptions.merit_auraofthewyrm
+msgid "* Aura of the Wyrm"
+msgstr ""
+
+#: descriptions.merit_auraofthewyrm_desc
+msgctxt "descriptions.merit_auraofthewyrm_desc"
+msgid "Load MO or PO file."
+msgstr "You radiate corruption to such a degree that any Garou in the locale are drawn towards you. This is a serious Flaw, as your unlife is constantly threatened by frenzied attacks directed against you by enraged werewolves."
 
 #: descriptions.merit_badsight
 msgid "Bad Sight"
@@ -2431,7 +2458,7 @@ msgid "Load MO or PO file."
 msgstr "Your sight is defective. The difficulties of any die rolls involving the use of your eyesight are increased by two. As a one-point Flaw, this condition can be corrected with glasses or contacts; as a three-point Flaw, the condition is too severe to be corrected."
 
 #: descriptions.merit_bastardchilder
-msgid "Bastard Childer"
+msgid "* Bastard Childer"
 msgstr ""
 
 #: descriptions.merit_bastardchilder_desc
@@ -2465,6 +2492,15 @@ msgstr ""
 msgctxt "descriptions.merit_benevolentdomitor_desc"
 msgid "Load MO or PO file."
 msgstr "You must purchase the Domitor Background to buy this Merit. For whatever reason, your domitor is acnially rather fond of you. Perhaps your service has been exemplary, or perhaps you simply remind him of someone in his past — given the alien nature of the vampire mind, you may never know for sure. Your domitor treats you with some measure of compassion and does not casually endanger your life. Of course, he still expects you to give your life for his if need he, but until that night, the two of you are something akin to friends."
+
+#: descriptions.merit_blase
+msgid "* Blasé"
+msgstr ""
+
+#: descriptions.merit_blase_desc
+msgctxt "descriptions.merit_blase_desc"
+msgid "Load MO or PO file."
+msgstr "You are not easily impressed by others. You automatically resist all Presence powers. However, if the Kindred using Presence is far more powerful than yourself, the Storyteller might require you to spend a point of Willpower to resist."
 
 #: descriptions.merit_blind
 msgid "Blind"
@@ -2618,6 +2654,15 @@ msgstr ""
 msgctxt "descriptions.merit_catspaw_desc"
 msgid "Load MO or PO file."
 msgstr "You’ve done dirty work for someone high up in the city’s hierarchy in the past — the sheriff, the primogen or even the prince. However, instead of granting you favor, your deeds have made you an embarrassment or a liability. For the moment, your former employer’s concern is to keep you quiet. In the long term, it’s to get rid of you."
+
+#: descriptions.merit_charmedsamadji
+msgid "* Charmed Samadji"
+msgstr ""
+
+#: descriptions.merit_charmedsamadji_desc
+msgctxt "descriptions.merit_charmedsamadji_desc"
+msgid "Load MO or PO file."
+msgstr "Your family or sire has gifted you with an item of power. You are expected to carry this powerful draba until you sire your own progeny, then pass the gift to her. Power levels of samadji vary greatly; a samadji might reduce target numbers on certain actions (1-2 pt), or even provide the user with effects equivalent to lowlevel Disciplines, such as Unseen Presence (4 pt). Samadji may be activated in any of a number of ways. Design your samadji with the Storyteller, who will assign a final value to it."
 
 #: descriptions.merit_child
 msgctxt "descriptions.merit_child"
@@ -2837,7 +2882,7 @@ msgid "Load MO or PO file."
 msgstr "You cast a reflection normally, which would cancel out the clan weakness — except that your reflection always shows the state you'd be in if you were dead. Any Lasombra more than a few decades old looks in reflection like an ambling skeleton. Younger vampires appear as rotting corpses."
 
 #: descriptions.merit_deathwish
-msgid "Death Wish"
+msgid "* Death Wish"
 msgstr ""
 
 #: descriptions.merit_deathwish_desc
@@ -2917,6 +2962,15 @@ msgctxt "descriptions.merit_disfigured_desc"
 msgid "Load MO or PO file."
 msgstr "A hideous disfigurement makes your appearance disturbing and memorable. The difficulties of all die rolls relating to social interaction are increased by two. You may not have an Appear- ance rating greater than 2."
 
+#: descriptions.merit_disgraced
+msgid "* Disgraced"
+msgstr ""
+
+#: descriptions.merit_disgraced_desc
+msgctxt "descriptions.merit_disgraced_desc"
+msgid "Load MO or PO file."
+msgstr "You broke the laws of the khabar at some point during your training, and though you have since partially made amends (enough to prevent yourself from being destroyed on the spot, and to be grudgingly accepted as a rafiq), your name still bears the stain of your misdeed. All dealings with other Assamites are at +1 difficulty, though the Storyteller has the discretion to vary this penalty for individuals who know you well or whom you have served well or badly in the past. Clearing your name will be a strong motivation for performing well in all respects while on an assignment."
+
 #: descriptions.merit_disgracetotheblood
 msgid "Disgrace To the Blood"
 msgstr ""
@@ -2925,6 +2979,15 @@ msgstr ""
 msgctxt "descriptions.merit_disgracetotheblood_desc"
 msgid "Load MO or PO file."
 msgstr "Your sire regards the fact that he Embraced you to be a titanic mistake, and has let everyone know it. You are mocked in Elysium, taunted by your peers and actively despised by the one who should be giving you guidance. Any request or petition you make is likely to be looked down upon by friends of your sire, and your achievements are likely to be discounted."
+
+#: descriptions.merit_disgusting
+msgid "* Disgusting"
+msgstr ""
+
+#: descriptions.merit_disgusting_desc
+msgctxt "descriptions.merit_disgusting_desc"
+msgid "Load MO or PO file."
+msgstr "You have the ability to contort your body and face in all sorts of shocking and grotesque ways. You can drool blood, pop your eyes out to double their width, spontaneously grow and burst boils on your flesh, extend your tongue three feet out of your mouth, etc. In addition, you are an accomplished practitioner of the fine art of disgusting others, and take considerable pride in your abiliry to goss out anyone or anything, By concentrating for a turn and spending a Blood Point, you may will your body to do something vile, making a Wits + Intimidation roll (difficulty of the opponent's Wits + Self-Control). Each success on this roll subtracts one from the opponent's Dice Pool for any action taken next turn (the opponent is so repulsed and hoerified by your antics that concentrarion is broken)."
 
 #: descriptions.merit_domain
 msgid "Domain"
@@ -2961,6 +3024,25 @@ msgstr ""
 msgctxt "descriptions.merit_draconstemperament_desc"
 msgid "Load MO or PO file."
 msgstr "Taking the notion of Azhi Dahaka to new levels, you've emulated the permutable nature of change and evolution into your very psyche. Like the protean Dracon, you are a whirlwind of temperaments. Unlike multiple personalities, which gives you more than one identity, you are the same person but with different and changing Natures. Essentially, you either have no anchored sense of self, or you're so mutable that you can be anybody. At the beginning of each story, until its conclusion, you may choose one Personality Archetype to function as your Nature. This doesn't change your identity; it simply alters the way you perceive situations and how you deal with others. You also regain Willpower according to your new Nature and may be affected by other effects or Discipline powers as per your new Nature as well."
+
+#: descriptions.merit_drugresistance
+msgid "* Drug Resistance"
+msgstr ""
+
+#: descriptions.merit_drugresistance_desc
+msgctxt "descriptions.merit_drugresistance_desc"
+msgid "Load MO or PO file."
+msgstr "You are unusually resistant to drugs. Alcohol, narcotics and similar addictive substances have little or no effect upon you. You can drink from winos with impunity, or pretend to be far drunker than you are in order to take advantage of an opponent."
+
+#: descriptions.merit_duatenemy
+msgid "* Du`at Enemy"
+msgstr ""
+
+#: descriptions.merit_duatenemy_desc
+#, fuzzy
+msgctxt "descriptions.merit_duatenemy_desc"
+msgid "Load MO or PO file."
+msgstr "During your apprenticeship at Alamut, you somehow incurred the displeasure of one of the du'at, and your existence will be considerably more difficult as a result. Your enemy is unlikely to be your direct commander (the caliph in the case of warriors), and you may not even know his identity - though you may certainly try to find out and make your peace somehow."
 
 #: descriptions.merit_dulledbite
 msgid "Dulled Bite"
@@ -3044,7 +3126,7 @@ msgid "Load MO or PO file."
 msgstr "When your character was Embraced, her sire dispensed with Tremere tradition, or perhaps didn't have the means necessary to finish the job, or just died before it could be done right. Your Tremere was drained of blood and then brought across, but never went through the Transubstantiation of Seven. Asa result, even if your character took the oath, she didn't undertake any steps toward a blood bond with the Council of Seven. Because your character has no imperative toward the Seven. her loyalty to the Tremere clan comes solely from her own conscience. Effectively, you can do as you damn well please without any unnatural feelings getting in the way.|Of course, if any loyal Tremere find out about this oversight, your character will probably wind up hauled in for the Transubstantiation of Seven, as well as some detailed questioning about why she didn't come forward to fix this oversight of her own volition. This may result in a binding to the council, or a tribunal of some sort, and ignorance may not be a valid excuse..."
 
 #: descriptions.merit_emotionalisolation
-msgid "Emotional Isolation"
+msgid "* Emotional Isolation"
 msgstr ""
 
 #: descriptions.merit_emotionalisolation_desc
@@ -3080,7 +3162,7 @@ msgid "Load MO or PO file."
 msgstr "You have an enemy, or perhaps a group of enemies, who seek to harm you. The power of the enemy depends upon how many points the player wishes to spend (five points indicate the wrath of a Methuselah, archmage or other potent supernatural foe)."
 
 #: descriptions.merit_enlightened
-msgid "Enlightened"
+msgid "* Enlightened"
 msgstr ""
 
 #: descriptions.merit_enlightened_desc
@@ -3088,8 +3170,17 @@ msgctxt "descriptions.merit_enlightened_desc"
 msgid "Load MO or PO file."
 msgstr "You have taken at least the first few steps on the steep and complex road to Golconda. Although you have by no means achieved this exalted state of being, you are more aware of the proper approach than the vast majority of your kind will ever be. Much of your time is spent in the quest for further information on Golconda and on attempting to progress towards this distant goal.|You are already capable of controlling yourself far better than most Kindred and have a number of dice equal to your rating in this Merit that you may add to your rolls to resist Frenzy. These dice may only be used on yourself. You must have a Humanity of 8 or higher to have this Merit."
 
+#: descriptions.merit_enmityofshadows
+msgid "* Enmity of Shadows"
+msgstr ""
+
+#: descriptions.merit_enmityofshadows_desc
+msgctxt "descriptions.merit_enmityofshadows_desc"
+msgid "Load MO or PO file."
+msgstr "A few unlucky Lasombra are afflicted with an Enmity of Shadows, wherein the shadows that the unfortunate Lasombra summons may well turn and attack him without provocation (a Lasombra with this Flaw must make a Willpower roll [difficulty 6] each time he uses an Obtenebration power of Level 3 or above. A success indicates that the power functions normally; with a failure the summoned shadows attack their putative master)."
+
 #: descriptions.merit_ennui
-msgid "Ennui"
+msgid "* Ennui"
 msgstr ""
 
 #: descriptions.merit_ennui_desc
@@ -3116,13 +3207,22 @@ msgid "Load MO or PO file."
 msgstr "Someone in power doesn’t want you around. Maybe she wants territory you possess, or is jealous of the attention you’re getting from a prize mortal retainer — the details are irrelevant. What does matter is that she has the power to maneuver you into dangerous situations “for the good of the Camarilla,” and has no compunctions about doing so."
 
 #: descriptions.merit_extremeparanoia
-msgid "Paranoia, Extreme"
+msgid "* Paranoia, Extreme"
 msgstr ""
 
 #: descriptions.merit_extremeparanoia_desc
 msgctxt "descriptions.merit_extremeparanoia_desc"
 msgid "Load MO or PO file."
 msgstr "You are certain that the world is full of creatures and people who wish to see you destroyed. However, you do not worry overmuch about those individuals who loathe you from a distance. It is the ones you let get near you, the ones who profess some caring towards you, who are the real danger. Of course, not all your associates and so-called friends are actually your enemies (at least they probably all aren't). However, you know that no one ever does anything they don't believe to be for their own benefit. You are constantly alert for signs that one or more of your acquaintances are actually seeking to commit diablerie upon you, stake you, or worse. Whenever someone you know performs an act that appears selfless, you must make a successful Self-Control roll to resist branding them a traitorous, implacable enemy bent on your destruction (and taking appropriate actions against such a monster!). The Storyteller may also decide that your companions' actions are suspiciously altruistic and necessitate such a roll."
+
+#: descriptions.merit_eyeforbeauty
+msgid "* Eye for Beauty"
+msgstr ""
+
+#: descriptions.merit_eyeforbeauty_desc
+msgctxt "descriptions.merit_eyeforbeauty_desc"
+msgid "Load MO or PO file."
+msgstr "Because Toreador spend so much time around mortals, resisting Frenzy caused by the smell, sight or taste of blood is easier for them. Whenever the Kindred makes a Frenzy roll over blood, reduce the difficulty by three."
 
 #: descriptions.merit_failure
 msgid "Failure"
@@ -3133,6 +3233,15 @@ msgctxt "descriptions.merit_failure_desc"
 msgid "Load MO or PO file."
 msgstr "You once held a title in the city, but failed catastrophically in your duties. Now you are branded incompetent, excluded from circles of power and responsibility and generally ostracized by those on their way up. Your exclusion may make you a target for recruitment by the Sabbat (or so the whispers run, making you even more distrusted). Conversely, the consequences of your error — a breach of the Masquerade, an unauthorized Embrace, a lawbreaker allowed to escape—might come back to haunt you."
 
+#: descriptions.merit_faintreflection
+msgid "* Faint Reflection"
+msgstr ""
+
+#: descriptions.merit_faintreflection_desc
+msgctxt "descriptions.merit_faintreflection_desc"
+msgid "Load MO or PO file."
+msgstr "Those with this talent, which I feel is well worth cultivating, can actually appear in mirrors, albeit in extremely pale, ghostly guises. Objects moving behind a Lasombra casting a faint reflection will be clearly seen through her form. However, often even a faint reflection is enough to allay the suspicions of kine or Camarilla."
+
 #: descriptions.merit_falsereflection
 msgid "False Reflection"
 msgstr ""
@@ -3141,6 +3250,24 @@ msgstr ""
 msgctxt "descriptions.merit_falsereflection_desc"
 msgid "Load MO or PO file."
 msgstr "When using Mask of a Thousand Faces, a Nosferatu with this Merit can create a false impression of his disguise on recording media. He can have his picture taken, show up on videotape and even record an imitation of the subject's voice. Nosferatu without this Merit cannot disguise themselves to machines using the Obfuscate Discipline."
+
+#: descriptions.merit_familyallegiance
+msgid "* Family Allegiance"
+msgstr ""
+
+#: descriptions.merit_familyallegiance_desc
+msgctxt "descriptions.merit_familyallegiance_desc"
+msgid "Load MO or PO file."
+msgstr "Through your travels, you have gained the favor of a mortal Gypsy family. The family aids you in your exploits whenever possible, providing shelter from enemies or acting as a method of transportation to or from a city. All difficulty numbers involving social interaction with the family in question are reduced by two. So long as you do not abuse your trust (such as using family members as steady sources of blood), the family will not turn away from you. Note: You may not take a Family Allegiance with the Tsurara or Ravnos families."
+
+#: descriptions.merit_familyenmity
+msgid "* Family Enmity"
+msgstr ""
+
+#: descriptions.merit_familyenmity_desc
+msgctxt "descriptions.merit_familyenmity_desc"
+msgid "Load MO or PO file."
+msgstr "By an act of betrayal, or perhaps a simple \"misunderstanding,\" you have gained the scorn of one of the families. They will not offer any assistance to you, and may even alert your enemies to your presence in a city. Until you redeem yourself, be it through unrewarded loyalty or perhaps remarkable cunning, they will interfere with your plans and darken your name wherever they travel. Note: You may not take a Family Enmity with the Tsurara or the Ravnos families."
 
 #: descriptions.merit_fangless
 msgid "Fangless"
@@ -3177,6 +3304,15 @@ msgstr ""
 msgctxt "descriptions.merit_fleshofthecorpse_desc"
 msgid "Load MO or PO file."
 msgstr "Your flesh does not fully regenerate itself once it is damaged. While you are able to heal yourself to the point of regaining full functionality, your skin still retains the cuts, tears, bullet holes, etc., which you have incurred. Depending on the nature of the damage, this Flaw will make social dealings exceedingly difficult."
+
+#: descriptions.merit_forkedtongue
+msgid "* Forked Tongue"
+msgstr ""
+
+#: descriptions.merit_forkedtongue_desc
+msgctxt "descriptions.merit_forkedtongue_desc"
+msgid "Load MO or PO file."
+msgstr "Your tongue is forked and flickering, like that of a snake. You speak with a hiss. Upholding the Masquerade becomes difficult for you. Note that this tongue does not inflict aggravated damage, nor draw blood."
 
 #: descriptions.merit_formerghoul
 msgid "Former Ghoul"
@@ -3250,6 +3386,24 @@ msgctxt "descriptions.merit_ghoulunbondable_desc"
 msgid "Load MO or PO file."
 msgstr "You cannot be Blood Bound to a vampire, no matter how often you drink from his veins. This Merit is obviously very useful for one whose powers depend on vitae, and its cost is accordingly high for ghoul characters."
 
+#: descriptions.merit_gifted
+msgid "* Gifted"
+msgstr ""
+
+#: descriptions.merit_gifted_desc
+msgctxt "descriptions.merit_gifted_desc"
+msgid "Load MO or PO file."
+msgstr "The difficulty on all Creativity rolls and Artistic Expression rolls are reduced by three."
+
+#: descriptions.merit_giftofproteus
+msgid "* Gift of Proteus"
+msgstr ""
+
+#: descriptions.merit_giftofproteus_desc
+msgctxt "descriptions.merit_giftofproteus_desc"
+msgid "Load MO or PO file."
+msgstr "This merit allows the Gangrel to \"fine-tune\" the shapes achieved by the Protean Discipline. The number of points spent determines the scope of the variation, which must be specific, approved by the Storyteller, and defined when the merit is chosen.|Examples:|For 1 point, the character can vary the special effects. The character may modify the incidental effects of a form. Red Eyes might glow an eerie green instead of red.|For 2 points, the character may achieve a minor variation on a form. For instance, a player may determine the actual breed of wolf which her character may become.|For 4 points the character may make a significant variation in one of the Protean shapes, (as long as it is still a shape traditionally associated with Vampires), such as becoming a black cat instead of a wolf. Among the forms traditionally ascribed to Vampires were those of cats, crows, black dogs, wolves, toads and bats."
+
 #: descriptions.merit_glowingeyes
 msgid "Glowing Eyes"
 msgstr ""
@@ -3258,6 +3412,15 @@ msgstr ""
 msgctxt "descriptions.merit_glowingeyes_desc"
 msgid "Load MO or PO file."
 msgstr "You have the stereotypical glowing eyes of vampire legend, which gives you a -1 difficulty on Intimidation rolls when you’re dealing with mortals. However, the tradeoffs are many; you are a walking tear in the Masquerade and must constantly disguise your condition (no, contacts don’t cut it); the glow impairs your vision and puts you at +1 difficulty on all sight-based rolls (including the use of ranged weapons); and the radiance emanating from your eye sockets makes it difficult to hide (+2 difficulty to Stealth rolls) in the dark."
+
+#: descriptions.merit_greatercolors
+msgid "* Greater Colors"
+msgstr ""
+
+#: descriptions.merit_greatercolors_desc
+msgctxt "descriptions.merit_greatercolors_desc"
+msgid "Load MO or PO file."
+msgstr "The vampire sees colors more distinctly and with greater definition. The world is far more colorful. Unfortunately, the vampire is more likely to become enraptured by colorful objects. Despite the drawback, when used in conjunction with Aura Perception, the vampire will discover far more information about her target. The difficulty for reading a target's aura is reduced to five. The player may ask the Storyteller one question about the target for every success, and the Storyteller must provide accurate information. This may be used only once per story on a particular target. Finally, all Artistic Expression difficulties involving color are reduced by one."
 
 #: descriptions.merit_gripofthedamned
 msgid "Grip of the Damned"
@@ -3331,6 +3494,15 @@ msgctxt "descriptions.merit_healingtouch_desc"
 msgid "Load MO or PO file."
 msgstr "Normally vampires can only seal the wounds they inflict by licking them. With but a touch, you can achieve the same effect."
 
+#: descriptions.merit_heartless
+msgid "* Heartless"
+msgstr ""
+
+#: descriptions.merit_heartless_desc
+msgctxt "descriptions.merit_heartless_desc"
+msgid "Load MO or PO file."
+msgstr "Having removed your heart via the fifth level of Serpentis, you have lost it. The heart might be in the possession of a foe, or simply missing. If it is possessed by some other Cainite, (perhaps a Setite elder, or your sire) you must obey their every command. If it is lost, the anxiety this causes you interferes with your nightly existence."
+
 #: descriptions.merit_hemetic
 msgid "Hemetic"
 msgstr ""
@@ -3359,7 +3531,7 @@ msgid "Load MO or PO file."
 msgstr "You currently hold one of the official Camarilla positions in your city. The degree of power you possess depends on the cost of the Merit."
 
 #: descriptions.merit_holdings
-msgid "Holdings"
+msgid "* Holdings"
 msgstr ""
 
 #: descriptions.merit_holdings_desc
@@ -3393,6 +3565,15 @@ msgstr "Another sect or group of vampires—be it an independent clan or the Sab
 msgctxt "descriptions.merit_hunted_desc"
 msgid "Load MO or PO file."
 msgstr "You are pursued by a fanatical witch-hunter who believes (perhaps correctly) that you are a danger to humanity. All those with whom you associate, be they mortal or Kindred, may be hunted as well."
+
+#: descriptions.merit_imageobsession
+msgid "* Image Obsession"
+msgstr ""
+
+#: descriptions.merit_imageobsession_desc
+msgctxt "descriptions.merit_imageobsession_desc"
+msgid "Load MO or PO file."
+msgstr "As we cannot see our appearance, a large number of our kin find themselves hypnotized by the vagaries of their own appearance. The compulsive behavior may be small at first (1 point), manifesting itself as a repeated questioning of others as to one's looks (\"Does my hair look all right? Really?\"), to obsessive behaviors such as brushing hair, adjusting clothes and the like. The symptoms occasionally run the gamut to full-fledged mania (5 points), wherein the afflicted Lasombra are constantly attended by ghouls intent on grooming them and can speak of little save their appearance. Fortunately, such cases are rare and are usually fatal in a matter of weeks.|A great many Lasombra, incidentally, find that they can harness this obsession by wearing masks. This allows for some manner of control over the appearance the mask wearer presents to the world, as well as granting each Lasombra the opportunity to create a sort of iconic visage to display. Indeed, there seems to be a developing fetishistic competition among our younger clan members as to the complexity and ferocity of their masks. Older Lasombra who tend toward masks, on the other hand, prefer plainer or even featureless vizards."
 
 #: descriptions.merit_immaculateaura
 msgid "Immaculate Aura"
@@ -3512,7 +3693,7 @@ msgid "Load MO or PO file."
 msgstr "When you are determined and your mind is set, nothing can thwart you from your goals. When you are affected by a Dominate power, you may spend a point of Willpower to shake off the effects. In addition, you receive three extra dice to resist the effects of any mind-altering magic, spell or Thaumaturgy path. This Merit does not affect Presence or other powers dealing with the emotions."
 
 #: descriptions.merit_jiltedparamour
-msgid "Paramour, Jilted"
+msgid "* Paramour, Jilted"
 msgstr ""
 
 #: descriptions.merit_jiltedparamour_desc
@@ -3530,7 +3711,7 @@ msgid "Load MO or PO file."
 msgstr "Whether you know it or not, you are kin to a werewolf tribe. You carry the blood of the Garou in your veins, and your own children may be Garou.|For ghouls, being Kinfolk can be an advantage or a hindrance. If purchased as a Merit, then you are still on amicable terms with your relatives (Garou and Kinfolk alike), Although they will never allow you to bring any vampire \"friends\" into their territory (and may well use lethal means to enforce their privacy), they have an interest in your well-being and give you aid so long as this doesn't compromise their principles. Of course, your kin do not want you to be a ghoul forever, as they would like you to return to their society and raise a family of your own. Typically, only independent ghouls may purchase Kinfolk as a Merit.|However, it's more likely that the Garou consider a ghoul Kinfolk to be a serious threat. If bought as a Flaw, then your extended family believes you may compromise their security. They seek either to remove you entirely from your diet and/or domitor's influence, or to kill you as a favor to your corrupted soul. This Flaw earns you dangerous enemies, one from whom your domitor (if any) is very unlikely to intercede and rescue you. This Flaw is more appropriate for vassal ghouls, as no werewolf would agree to let one of their precious Kin be sworn to a vampire.|Revenants cannot be Kinfolk, either as a Merit or as a Flaw."
 
 #: descriptions.merit_knowndiabolist
-msgid "Diabolist, Known"
+msgid "* Diabolist, Known"
 msgstr ""
 
 #: descriptions.merit_knowndiabolist_desc
@@ -3584,7 +3765,7 @@ msgid "Load MO or PO file."
 msgstr "You can awaken instantly at any sign of trouble or danger, and do so without any sleepiness or hesitation. You may ignore rules regarding how Humanity/Path restricts the number of dice available during the day."
 
 #: descriptions.merit_limitedparanoia
-msgid "Paranoia, Limited"
+msgid "* Paranoia, Limited"
 msgstr ""
 
 #: descriptions.merit_limitedparanoia_desc
@@ -3629,7 +3810,7 @@ msgid "Load MO or PO file."
 msgstr "Buzzing harbingers of decay swirl around you everywhere. Their constant presence makes it difficult for you to interact socially (+1 difficulty when appropriate) and nearly impossible to sneak up on someone or hide effectively. The buzzing of the flies inevitably gives you away — all Stealth rolls are at +2 difficulty"
 
 #: descriptions.merit_loyalchilde
-msgid "Childe, Loyal"
+msgid "* Childe, Loyal"
 msgstr ""
 
 #: descriptions.merit_loyalchilde_desc
@@ -3673,6 +3854,24 @@ msgctxt "descriptions.merit_magicresistance_desc"
 msgid "Load MO or PO file."
 msgstr "You have an inherent resistance to the rituals of the Tremere and the spells of the mages of other creeds and orders. The difficulty of all such magic, both malicious and beneficent, is two higher when directed at you. You may never learn the Discipline of Thaumaturgy."
 
+#: descriptions.merit_marhime
+msgid "* Marhime"
+msgstr ""
+
+#: descriptions.merit_marhime_desc
+msgctxt "descriptions.merit_marhime_desc"
+msgid "Load MO or PO file."
+msgstr "You have committed some grievous crime against the Rom, and are now shunned by their families (including the Ravnos). Though they do not work against you, they avoid contact, as you might contaminate them (difficulties of all Social rolls involving other Gypsies increase by two). Cleansing yourself of your crime is an arduous uphill battle; until you are redeemed by a kris, you are unable to travel in the company of your people for anything longer than a few nights before they drive you away."
+
+#: descriptions.merit_marijavacontact
+msgid "* Marijava Contact"
+msgstr ""
+
+#: descriptions.merit_marijavacontact_desc
+msgctxt "descriptions.merit_marijavacontact_desc"
+msgid "Load MO or PO file."
+msgstr "You have an ally who is a member of the Marijava ghoul family (see Dirty Secrets of the Black Hand), and can becalled upon for a favor from time to time. Likewise, your Marijava friend may call upon you for help occasionally. The clan is aware of this relationship and will normally grant you leave to help your ally (knowing that you have given your word to do so), provided that the clan's interests are not compromised in the process. The Storyteller creates the ghoul character, but should not reveal Trait scores and other game-sensitive information to you."
+
 #: descriptions.merit_masqueradebreaker
 msgid "Masquerade Breaker"
 msgstr ""
@@ -3683,7 +3882,7 @@ msgid "Load MO or PO file."
 msgstr "In your first nights as a member of the Kindred, you accidentally broke the Masquerade — and were spotted doing so. Someone else covered for your mistake, but holds the favor over you. Now you exist in fear that your error will be revealed. In the meantime, your “savior” takes pitiless advantage of you."
 
 #: descriptions.merit_matricidepatricide
-msgid "Matricide / Patricide"
+msgid "* Matricide / Patricide"
 msgstr ""
 
 #: descriptions.merit_matricidepatricide_desc
@@ -3727,8 +3926,17 @@ msgctxt "descriptions.merit_monstrous_desc"
 msgid "Load MO or PO file."
 msgstr "Your physical form was twisted during the Embrace, and now reflects the Beast that rages inside you. Characters with this Flaw appear to be savage monsters and have Appearance ratings of zero. Even Nosferatu have difficulty interacting with such individuals."
 
+#: descriptions.merit_mortaldouble
+msgid "* Mortal Double"
+msgstr ""
+
+#: descriptions.merit_mortaldouble_desc
+msgctxt "descriptions.merit_mortaldouble_desc"
+msgid "Load MO or PO file."
+msgstr "You have the services of someone alive who looks just like you. This person might be your actual twin. (Other explanations are possible: a long-lost brother, a master of disguise, a Progenitor clone, a victim of Vicissitude, etc.) However, unless he is made into a ghoul, he will continue to age normally. Eventually, he will no longer be your exact double. The double may move about freely during the day, aiding you in hiding your vampiric nature. The double must be fully aware of your personal life, including all your relationships and activities. He must also be a good actor."
+
 #: descriptions.merit_mummycompanion
-msgid "Mummy Companion"
+msgid "* Mummy Companion"
 msgstr ""
 
 #: descriptions.merit_mummycompanion_desc
@@ -3816,6 +4024,15 @@ msgstr ""
 msgctxt "descriptions.merit_ninelives_desc"
 msgid "Load MO or PO file."
 msgstr "Fate has granted you the opportunity to come as close to Final Death as anyone can get and still survive. When a roll occurs that would result in your death, the roll is made again. If the next roll succeeds, then you live — and one of your nine lives is used up. If that subsequent roll fails, then another reroll is made, until either a successful roll occurs or your nine lives are used up. The Storyteller should keep careful count of how many lives the character has remaining."
+
+#: descriptions.merit_nosferatucaitiff
+msgid "* Nosferatu Caitiff"
+msgstr ""
+
+#: descriptions.merit_nosferatucaitiff_desc
+msgctxt "descriptions.merit_nosferatucaitiff_desc"
+msgid "Load MO or PO file."
+msgstr "You were Embraced by a Nosferatu, but failed to meet the standards of even that clan, and were subsequently rejected by your sire. As you did not complete the Becoming process, you were not fully transformed, but you still look rather odd. You begin the game with an Appearance rating of 1, and raising your Appcarince costs double the usual number of experience points.|In addition, you present a tempting target for just about uny bully - other Caitiff may not have much to kick atound, but a \"Nosferatu reject\" certainly offers possibilities for abuse.|Not all Caitiff sired by Nosferatu have this flaw; nobody knows why some do and some don't."
 
 #: descriptions.merit_obviouspredator
 msgid "Obvious Predator"
@@ -3926,7 +4143,7 @@ msgid "Load MO or PO file."
 msgstr "The Embrace has awakened within you an aspect of personality that others find particularly compelling. You may select one Background from the following group: Allies, Black Hand Membership, Clan Prestige, Contacts, Fame, Herd, Influence, Mentor, Resources, Retainers, Sabbar Status or Status. Your maximum Trait score in that Background may exceed your normal generation limit by one. For example, a 10th-generation Kindred may take this Merit and enjoy the benefits of a Contacts Background of 6. You may take this Merit for only one Background, which may drop (and thereafter possibly rise again) at the Storyteller's discretion. Players should choose this Merit only for a Background that makes sense - a Camarilla archon is unlikely to have a Black Hand Membership Background of 7, for example."
 
 #: descriptions.merit_paramour
-msgid "Paramour"
+msgid "* Paramour"
 msgstr ""
 
 #: descriptions.merit_paramour_desc
@@ -3953,7 +4170,7 @@ msgid "Load MO or PO file."
 msgstr "Leathery wings fold up into your horrid little body. Picture the gliding wings of a pterodactyl or a flying squirrel. Now visualize them hanging off the twisted skeleton of batlike wings. With the aid of an updraft or a strong wind, you can glide for short distances-rather useful for Nosferatu who skulk along rooftops, don't you think? Storytellers should know that a vampire with this Merit can glide at his normal walking speed."
 
 #: descriptions.merit_patience
-msgid "Patience"
+msgid "* Patience"
 msgstr ""
 
 #: descriptions.merit_patience_desc
@@ -4015,6 +4232,15 @@ msgctxt "descriptions.merit_phobia_desc"
 msgid "Load MO or PO file."
 msgstr "You have an overpowering fear of something. Spiders, snakes, crowds and heights are examples of common phobias. You must make a Courage roll every time you encounter the object of your fear. The difficulty of the roll is determined by the Storyteller, and if you fail the roll you must retreat from the object."
 
+#: descriptions.merit_phralmulo
+msgid "* Phralmulo"
+msgstr ""
+
+#: descriptions.merit_phralmulo_desc
+msgctxt "descriptions.merit_phralmulo_desc"
+msgid "Load MO or PO file."
+msgstr "You were Embraced from within the Rom, from one of the families of power (see A World of Darkness: Gypsies). Because of your heritage, you may be able to regain Blood Affinities by feeding on Rom and may begin with Abilities or Backgrounds available only to Gypsy characters. In addition, phralmulo characters need not pick a specific crime as their weakness; the phralmulo show a general (but compulsive) contempt and disregard for all the laws of the gaje. Note: Without this Merit, a Ravnos player character is assumed to be georgio."
+
 #: descriptions.merit_piscine
 msgid "Piscine"
 msgstr ""
@@ -4023,6 +4249,24 @@ msgstr ""
 msgctxt "descriptions.merit_piscine_desc"
 msgid "Load MO or PO file."
 msgstr "You are abnormally comfortable underwater and vastly prefer swimming to walking. You get a -1 difficulty on any Physical dice pool related to underwater movement."
+
+#: descriptions.merit_poisonousbite
+msgid "* Poisonous Bite"
+msgstr ""
+
+#: descriptions.merit_poisonousbite_desc
+msgctxt "descriptions.merit_poisonousbite_desc"
+msgid "Load MO or PO file."
+msgstr "You have developed poison glands in the roof of your mouth. The poison is virulent, although Kindred and other supernatural creatures are unaffected by it. You, of course, are immune. When you bite, you always inject this poison, usually killing your human victims. You must learn to feed in other ways, perhaps drawing the blood you need with a syringe or razor, if you do not wish to kill every time you feed."
+
+#: descriptions.merit_poortaste
+msgid "* Poor Taste"
+msgstr ""
+
+#: descriptions.merit_poortaste_desc
+msgctxt "descriptions.merit_poortaste_desc"
+msgid "Load MO or PO file."
+msgstr "You can never have the Art Appreciation skill. You are forever a Poseur, and you have no ability to judge a masterpiece from trash. In fact, if you had the choice, you would choose the trash."
 
 #: descriptions.merit_poseidonscall
 msgid "Poseidon`s Call"
@@ -4034,7 +4278,7 @@ msgid "Load MO or PO file."
 msgstr "Your self-control varies with the weather. Make rolls to resist frenzy at -1 difficulty in completely calm weather, but +1 difficulty on rough seas, +2 in thunderstorms and +3 in hurricanes."
 
 #: descriptions.merit_poverty
-msgid "Poverty"
+msgid "* Poverty"
 msgstr ""
 
 #: descriptions.merit_poverty_desc
@@ -4043,13 +4287,22 @@ msgid "Load MO or PO file."
 msgstr "You are very poor for an elder vampire. Either you never bothered to save anything over the years, or you throw away any accumulated wealth for your own, obscure reasons. You may not take any Resources."
 
 #: descriptions.merit_powerfulchilde
-msgid "Powerful Childe"
+msgid "* Powerful Childe"
 msgstr ""
 
 #: descriptions.merit_powerfulchilde_desc
 msgctxt "descriptions.merit_powerfulchilde_desc"
 msgid "Load MO or PO file."
 msgstr "You have a childe in a position of power within vampiric society. This childe is loyal, and often serves as both an information font and protection. Although she sometimes asks favors of you, you are most definitely in control of the relationship, as it is right for a sire to be. The cost of this Merit depends upon the power and position of the childe (1 for leading anarch, 2 for an Archon, 3 for a primogen, etc., determined in conjunction with the Storyteller). This Merit must be taken separately for each such childe. Having this childe Blood Bound to you costs an extra two points."
+
+#: descriptions.merit_powerfulghoul
+msgid "* Powerful Ghoul"
+msgstr ""
+
+#: descriptions.merit_powerfulghoul_desc
+msgctxt "descriptions.merit_powerfulghoul_desc"
+msgid "Load MO or PO file."
+msgstr "You have a very powerful ghoul Blood Bound to you. The ghoul has six points to put into any Disciplines other than Thaumaturgy, although at least one point must be put into Potence. The ghoul is also very competent, possessing 15 points to distribute among Attributes, 27 points to distribute among Abilities and 5 points to put into Backgrounds. The ghoul has reasonably good Virtues and Willpower ratings and will do anything you say, since it loves you so much. However, the ghoul might also get jealous of any relationships you have with others."
 
 #: descriptions.merit_precocious
 msgid "Precocious"
@@ -4061,7 +4314,7 @@ msgid "Load MO or PO file."
 msgstr "You learn quickly. The time for you to pick up a particular Ability (or Abilities, at Storyteller discretion) is cut in half, as is the experience cost."
 
 #: descriptions.merit_prestationdebt
-msgid "Prestation Debt"
+msgid "* Prestation Debt"
 msgstr ""
 
 #: descriptions.merit_prestationdebt_desc
@@ -4070,7 +4323,7 @@ msgid "Load MO or PO file."
 msgstr "You currently owe a boon to one or more other Kindred. This debt could have been incurred far in the past, or only last week, but the Kindred to whom you owe the debt is still extant. As such, she has gained some Status over you, and you are at a slight disadvantage in any dealings you have with her. It is also conceivable that your debt could be called in, and that you could be asked to perform some service or favor for any such vampire to whom you are indebted.|The number of points in Prestation Debt must be determined by both the player and Storyteller. The number and magnitude of such debts and to whom they are owed determine the rating of the Flaw. You also receive a +1 to the difficulty level of any checks made when attempting to influence such Kindred. The exact nature of this Flaw should be worked into the elder character's memoirs."
 
 #: descriptions.merit_prestationgifts
-msgid "Prestation Gifts"
+msgid "* Prestation Gifts"
 msgstr ""
 
 #: descriptions.merit_prestationgifts_desc
@@ -4113,6 +4366,15 @@ msgstr "The ruling council of the city values you and your opinions. You are cal
 msgctxt "descriptions.merit_primogen_desc"
 msgid "Load MO or PO file."
 msgstr "You are part of the ruling coterie of vampires in the city in which you reside. Your voice is one of the few to which the prince must listen, and you have tremendous influence in your clan. On the other hand, there are always others plotting to take your place, making your position a precarious one."
+
+#: descriptions.merit_privacyobsession
+msgid "* Privacy Obsession"
+msgstr ""
+
+#: descriptions.merit_privacyobsession_desc
+msgctxt "descriptions.merit_privacyobsession_desc"
+msgid "Load MO or PO file."
+msgstr "You carry the Tzimisce respect for privacy to extremes. You must make a Willpower roll (difficulty 6) to enter another being's dwelling without being invited (though you will go to fiendishly clever lengths to garner an unwitting invitation). When disturbed in your manse by an uninvited guest, you must make a Self-Control or Instincts roll (difficulty 7) to avoid a frenzy."
 
 #: descriptions.merit_probationarysectmember
 msgid "Probationary Sect Member"
@@ -4169,7 +4431,7 @@ msgid "Load MO or PO file."
 msgstr "The curse of Caine did not grant you immortality. You still age, just very slowly -perhaps one mortal year for every 20 calendar years. Most of the time, neither you nor anyone else would notice, but eventually you will grow old and die. Sometimes your aging speeds up: Like a ghoul, your deferred aging can return in a rush. Whenever you heal aggravated wounds, you age a year in the course of a single day's sleep. That may not sound like much, but over the course of a century it can really add up. It gives a great incentive to avoid sunlight, fire and the fangs of one's fellow vampires."
 
 #: descriptions.merit_recentlyarisen
-msgid "Recently Arisen"
+msgid "* Recently Arisen"
 msgstr ""
 
 #: descriptions.merit_recentlyarisen_desc
@@ -4194,6 +4456,15 @@ msgstr ""
 msgctxt "descriptions.merit_redlist_desc"
 msgid "Load MO or PO file."
 msgstr "You are either being considered for or are already on the dreaded Red List, the registry of those vampires the Camarilla most wants extinguished. Any Camarilla vampire will either attack you on sight or, more likely, call in for a great deal of help."
+
+#: descriptions.merit_refined
+msgid "* Refined"
+msgstr ""
+
+#: descriptions.merit_refined_desc
+msgctxt "descriptions.merit_refined_desc"
+msgid "Load MO or PO file."
+msgstr "You a member of the elite. You are at home in high society and you never feel out of place around the \"beautiful people.\" The difficulty on all Etiquette rolls involving high society is reduced by three. In addition, you are often invited to Toreador socials reserved for those of higher Toreador Prestige (or Camarilla Status) than yourself."
 
 #: descriptions.merit_rep
 msgid "Rep"
@@ -4258,6 +4529,10 @@ msgctxt "descriptions.merit_risingstar_desc"
 msgid "Load MO or PO file."
 msgstr "You’re one of the up and comers in your city, a rising star in the Camarilla’s firmament. Everyone wants to know you and be your friend, even as those in power groom you for positions at higher responsibility. You are at -1 difficulty on all Social rolls against any Camarilla vampires who aren’t actively opposing your ascent."
 
+#: descriptions.merit_rival
+msgid "* Rival"
+msgstr ""
+
 #: descriptions.merit_rivalsires
 msgid "Rival Sires"
 msgstr ""
@@ -4266,6 +4541,11 @@ msgstr ""
 msgctxt "descriptions.merit_rivalsires_desc"
 msgid "Load MO or PO file."
 msgstr "Not one, but two vampires wanted to gift you with the Embrace. One succeeded, one failed—and she’s not happy about that failure. Either you, your actual sire or both of you have become the target of the failed suitor’s ire. Regardless, your persecutor is at +2 difficulty to refrain from frenzy in your presence. In addition, she may well be working actively to discredit or destroy you."
+
+#: descriptions.merit_rival_desc
+msgctxt "descriptions.merit_rival_desc"
+msgid "Load MO or PO file."
+msgstr "You have an intense rivalry with another Kindred. You are always competing with this individual, either for fun or out of spite. In besting this individual, you go to extremes, and he behaves similarly towards you. Your rival occasionally gets the best of you, but you do the same to him."
 
 #: descriptions.merit_romanticnotions
 msgid "Romantic Notions"
@@ -4277,7 +4557,7 @@ msgid "Load MO or PO file."
 msgstr "You believe your entire existence as a ghoul to be head and shoulders above your previous life. You feel that your domitor needs you, and that every feeding is nothing short of an act of purest love. Revenants with this Flaw want nothing more than to serve the glorious ideals of the Sabbat, and leap to indulge any Sabbat vampire's whim.|Your Willpower is considered to be two points lower when the object of your romanticism attempts to use Dominate or Presence on you. For a vassal, the domitor triggers this penalty; for revenants, any vampire known to be Sabbat may easily influence a ghoul with this Flaw. Independents may not take this Flaw unless die Storyteller approves a common sort of vampire whom the ghoul idolizes, and with whom the ghoul puts herself at a disadvantage in dealings, due to her romanticized ideas."
 
 #: descriptions.merit_routine
-msgid "Routine"
+msgid "* Routine"
 msgstr ""
 
 #: descriptions.merit_routine_desc
@@ -4293,6 +4573,15 @@ msgstr ""
 msgctxt "descriptions.merit_ruggedbadlooks_desc"
 msgid "Load MO or PO file."
 msgstr "Your face is hideous, but it could almost pass for that of a really ugly human. If you were to cover every other part of your body, you could shamble into mortal society looking only slightly suspicious. While you might have a hunchback, reptilian scales over parts of your flesh or a foul stench that never dissipates, you can actually walk among mortals - with extensive precautions - without automatically breaking the Masquerade. Other vampires give you no end of grief for not looking like a \"real\" Nosferatu. By the way, this is as \"attractive\" as a Nosferatu ever gets; no Merit will ever increase a Nosferatu's Appearance above zero."
+
+#: descriptions.merit_ruseofthewolfsclothing
+msgid "* Ruse of the Wolf`s Clothing"
+msgstr ""
+
+#: descriptions.merit_ruseofthewolfsclothing_desc
+msgctxt "descriptions.merit_ruseofthewolfsclothing_desc"
+msgid "Load MO or PO file."
+msgstr "In animal form only, the vampire still smells alive, even to the super-sensitive nostrils of the Lupines. This is essentially a \"Baby Face\" merit for altered forms, and may include other lifelike symptoms at the Storyteller's discretion, as well as a defense against the werewolf gift Sense Wyrm. If this is the case, then the Storyteller may well want to increase the cost of this merit."
 
 #: descriptions.merit_sabbatsurvivor
 msgid "Sabbat Survivor"
@@ -4320,6 +4609,15 @@ msgstr ""
 msgctxt "descriptions.merit_sanguineincongruity_desc"
 msgid "Load MO or PO file."
 msgstr "Giovanni with this atavism are few and far between -fewer than a dozen reported instances have occurred since the clan rose from the ashes of the elan thar preceded them. Kindred possessing it do not bear the Curse of Lamia; their Kiss causes no more: damage than the blood loss itself. These vampires acquire a peculiar pallor upon their Embrace, however - they look like corpses, and no amount of blood ingestion can flush their features (as other vampires are able to do). Giovanni with this Merit are afforded wide berth, as the Giovanni tend to be quite superstitious about it."
+
+#: descriptions.merit_scales
+msgid "* Scales"
+msgstr ""
+
+#: descriptions.merit_scales_desc
+msgctxt "descriptions.merit_scales_desc"
+msgid "Load MO or PO file."
+msgstr "During your Embrace, a portion of your skin became scales. If only a small area, one easily hidden, such as a patch of skin on your shoulder, this is only a one-point Flaw. Having an entire limb affected, such as an arm, forcing you to wear long gloves at all times, is a two-point Flaw, while having a scaled, lipless face is a three-point Flaw."
 
 #: descriptions.merit_scarface
 msgid "Scarface"
@@ -4351,7 +4649,7 @@ msgid "Load MO or PO file."
 msgstr "This Merit functions identically to Scholar of Enemies, except that it applies to a group that is not necessarily inimical to the Camarilla"
 
 #: descriptions.merit_secretdiabolist
-msgid "Diabolist, Secret"
+msgid "* Diabolist, Secret"
 msgstr ""
 
 #: descriptions.merit_secretdiabolist_desc
@@ -4403,6 +4701,15 @@ msgstr ""
 msgctxt "descriptions.merit_shy_desc"
 msgid "Load MO or PO file."
 msgstr "You are distinctly ill at ease when dealing with people and try to avoid social situations whenever possible. Difficulties for all rolls involving social interaction with strangers are increased by two. If the character becomes the center of attention in a large group, difficulties are increased by three."
+
+#: descriptions.merit_silsilaenemy
+msgid "* Silsila Enemy"
+msgstr ""
+
+#: descriptions.merit_silsilaenemy_desc
+msgctxt "descriptions.merit_silsilaenemy_desc"
+msgid "Load MO or PO file."
+msgstr "A member of the silsila has taken against you for some reason - faction enmity, for example - and will exert influence to thwart your chances of promotion, make sure you get difficult or inglorious jobs, and generally make your existence uncomfortable. The Storyteller should decide whether you know who your enemy is at the start of the game, though you may do what you can to find out."
 
 #: descriptions.merit_siresresentment
 msgid "Sire`s Resentment"
@@ -4457,6 +4764,15 @@ msgstr ""
 msgctxt "descriptions.merit_smellofthegrave_desc"
 msgid "Load MO or PO file."
 msgstr "You exude an odor of dampness and newly turned earth, which no amount of scents or perfumes will cover. Mortals in your immediate presence become uncomfortable, so the difficulties of all Social rolls to affect mortals increase by one."
+
+#: descriptions.merit_socialoutcast
+msgid "* Social Outcast"
+msgstr ""
+
+#: descriptions.merit_socialoutcast_desc
+msgctxt "descriptions.merit_socialoutcast_desc"
+msgid "Load MO or PO file."
+msgstr "You have severed your ties to the Artistes and Poseurs. You no longer play their silly games. You will never rise in Clan Prestige, and you are the equivalent of an anarch. However, the anarchs will not accept you due to some past transgressions you have committed against them. You have no place in the world of the Damned."
 
 #: descriptions.merit_softhearted
 msgid "Soft-Hearted"
@@ -4521,6 +4837,15 @@ msgctxt "descriptions.merit_stigmata_desc"
 msgid "Load MO or PO file."
 msgstr "You constantly seep blood from phantom wounds; even though your flesh remains unbroken, you bleed. The bleeding is fairly slight, but is incessant, costing you an extra blood point each evening (marked off just before dawn). If you bleed from visible locations (such as the palms, a common place for stigmata), you are at + 1 difficulty to all Social rolls, although certain vampires will probably take your reputation as a seer more seriously.|The 4-point version of this Flaw indicates that you bleed from your eyesockets; this obviously makes it almost impossible to travel within human society unveiled, and very much disturbs other Cainites (the difficulty of all Social rolls is increased by +2 rather than +1). In addition, the constant bleeding interferes with your vision, adding one to the difficulty of all visual Perception rolls."
 
+#: descriptions.merit_strenghtofshadows
+msgid "* Strenght of Shadows"
+msgstr ""
+
+#: descriptions.merit_strenghtofshadows_desc
+msgctxt "descriptions.merit_strenghtofshadows_desc"
+msgid "Load MO or PO file."
+msgstr "Strength of Shadows permits us to strengthen the shadows we call so that even daylight will not immediately dispel them. Even Strengthened shadows dissipate after four hours in the sun (according to one of my most trusted research assistants), but it certainly does provide a nasty surprise to enemies when, even after sunrise, shadows hound them."
+
 #: descriptions.merit_supernaturalcompanion
 msgid "Supernatural Companion"
 msgstr ""
@@ -4529,6 +4854,33 @@ msgstr ""
 msgctxt "descriptions.merit_supernaturalcompanion_desc"
 msgid "Load MO or PO file."
 msgstr "You are allied with a supernatural being, but not a vampire. This may be a werewolf comrade, the ghost of a relative, or even a friendly mage. You may ask for her help in times of need, but she may not always be able to help. She may also require your help at inconvenient times (such is the cost of friendship). It is highly improbable that your allegiance is looked on favorably by her kind, and any Kindred who discovered your relationship would almost certainly disapprove. The Storyteller will create your companion, be it werewolf, wraith, mage or something else entirely, and won't reveal her full capabilities.|(Note: This Merit supersedes those of Werewolf Companion and Spirit Mentor in The Vampire Players Guide.)"
+
+#: descriptions.merit_supernaturalspouse
+msgid "* Supernatural Spouse"
+msgstr ""
+
+#: descriptions.merit_supernaturalspouse_desc
+msgctxt "descriptions.merit_supernaturalspouse_desc"
+msgid "Load MO or PO file."
+msgstr "You share a relationship equivalent to marriage with a supernatural creature other than another Kindred. Both of you receive the benefits of the True Love Merit for one another. This creature may be a mage, a werewolf, a changeling, a wraith or something even more unusual. Unfortunately, both of your kind would consider you threats if they knew of your relationship. You may declare your love for one another openly, although you risk becoming an outcast- or worse. You and your spouse would die or kill for one another."
+
+#: descriptions.merit_superstitious
+msgid "* Superstitious"
+msgstr ""
+
+#: descriptions.merit_superstitious_desc
+msgctxt "descriptions.merit_superstitious_desc"
+msgid "Load MO or PO file."
+msgstr "The character has misconceptions about what he is. In the absence of a sire, he becomes what he believes himself to be. \"Hollywood-itis,\" the belief that one has the powers and limitations of one of the several movie vampires, is the most common form. A more severe manifestation (possibly worth more points to the Storyteller) is a Gangrel who believes himself a Lupine."
+
+#: descriptions.merit_swarmattractor
+msgid "* Swarm Attractor"
+msgstr ""
+
+#: descriptions.merit_swarmattractor_desc
+msgctxt "descriptions.merit_swarmattractor_desc"
+msgid "Load MO or PO file."
+msgstr "You must have at least one dot in Animalism to take this Merit. Your skin exudes a grease that attracts flies, gnats, bees and other flying insects. While these insects normally burt puslvely about you in a thick cloud, you may command them in a limited fashion. The bugs may travel up to 20 feet from you to sting and distract your foes. The swarm does no actual damage, but any being caught in the swarm must make a Willpower roll (difficulty 7). If the roll fails, the victim loses two dice from her Dice Pool that turn; if it botches, she may take no action whatsoever."
 
 #: descriptions.merit_sympatheticbond
 msgid "Sympathetic Bond"
@@ -4592,6 +4944,15 @@ msgstr ""
 msgctxt "descriptions.merit_timesense_desc"
 msgid "Load MO or PO file."
 msgstr "You have an innate sense of time and are able to estimate the passage of time accurately without using a watch or other mechanical device."
+
+#: descriptions.merit_torturedartist
+msgid "* Tortured Artist"
+msgstr ""
+
+#: descriptions.merit_torturedartist_desc
+msgctxt "descriptions.merit_torturedartist_desc"
+msgid "Load MO or PO file."
+msgstr "You must suffer for your work. Your work is never good enough to suit you. You often suffer ennui for extended periods of time, preventing you from working steadily. In addition, you constantly find yourself in heartbreaking positions; perhaps you subconsciously lead yourself into those situations to acquire the experience you need for your work."
 
 #: descriptions.merit_touchoffrost
 msgid "Touch of Frost"
@@ -4674,6 +5035,24 @@ msgctxt "descriptions.merit_unbroken_desc"
 msgid "Load MO or PO file."
 msgstr "For whatever reason, the Tremere curse was stronger in you than in most of your clanmates. This was no great liability while all of you were so afflicted. However, when ur-Shulgi cast the Breaking, the great ritual's power did not fully cleanse you. You now share your caste's thirst for Cainite blood — but for you, the very substance you crave is still a poison.|The Tremere curse that once affected your clan has been weakened in you, but it is not completely gone. When you drink non-Assamite Cainite vitae, each blood point enters your blood pool normally. However, on the way down, it inflicts one automatic, unsoakable level of lethal damage in a combination of unnatural toxic shock and internal acid burns. On the plus side, all your difficulties to resist the warrior caste's addiction are at -1 difficulty — think of it as aversion therapy. If you are a sorcerer or vizier, this Flaw is worth one additional point (for a total of 4), but you gain the warrior caste's addiction in addition to your own caste's weakness."
 
+#: descriptions.merit_unconqueredally
+msgid "* Unconquered Ally"
+msgstr ""
+
+#: descriptions.merit_unconqueredally_desc
+msgctxt "descriptions.merit_unconqueredally_desc"
+msgid "Load MO or PO file."
+msgstr "You have a friend and ally among the Unconquered. The Storyteller creates this character, but should not reveal any information to you beyond that warranted by the two characters' acquaintance. Your Unconquered ally may be called upon for assistance and may also enlist your support from time to time. Naturally, neither of you may do anything which endangers your side of the clan without incurring the considerable wrath of your superiors."
+
+#: descriptions.merit_unconqueredenemy
+msgid "* Unconquered Enemy"
+msgstr ""
+
+#: descriptions.merit_unconqueredenemy_desc
+msgctxt "descriptions.merit_unconqueredenemy_desc"
+msgid "Load MO or PO file."
+msgstr "You have an enemy among the Unconquered who will try to thwart your plans and may even try to destroy you if this can be done without being found out. Your enemy has been blackening your name, and as a result you find that all dealings with the Unconquered are at +1 difficulty."
+
 #: descriptions.merit_uncontrollable
 msgid "Uncontrollable"
 msgstr ""
@@ -4720,7 +5099,7 @@ msgid "Load MO or PO file."
 msgstr "You have expertise in a specific field that makes your conversation intriguing to an older Kindred. So long as your knowledge holds the other vampire’s attention, he has a vested interest in keeping you around. Then again, once he’s pumped you for every iota of information you possess, that patronage may suddenly vanish. (Note: This Merit should he played like a 1-dot Mentor with a specific interest. However, unlike a Mentor, Useful Knowledge does not imply a permanent relationship.)"
 
 #: descriptions.merit_vainglorious
-msgid "Vainglorious"
+msgid "* Vainglorious"
 msgstr ""
 
 #: descriptions.merit_vainglorious_desc
@@ -4728,12 +5107,21 @@ msgctxt "descriptions.merit_vainglorious_desc"
 msgid "Load MO or PO file."
 msgstr "You are boastful and know that you deserve any praise you receive. You are particularly fond of Kindred who realize their lesser standing in the face of your obvious superiority, although you tend to view any who speak well of you as more intelligent and deserving than most. Due to your arrogance and love of sycophants, you receive an increase of one to three points on the difficulty level for resisting any attempts at Manipulation using flattery (the modifier is doubled if the flatterer has a flattery specialty). The modifier is determined by the rating of this flaw."
 
+#: descriptions.merit_vampirespouse
+msgid "* Vampire Spouse"
+msgstr ""
+
+#: descriptions.merit_vampirespouse_desc
+msgctxt "descriptions.merit_vampirespouse_desc"
+msgid "Load MO or PO file."
+msgstr "You hold regnant over another Kindred, though she holds regnant over you as well. The two of you are in love, and you automatically have the benefit of the Merit: True Love. Your vampire spouse is your equal in terms of power and status. However, as a couple, you are very formidable. You allow nothing to get in the way of your love. You and your spouse would die or kill for one another."
+
 #: descriptions.merit_vengeful
 msgid "Vengeful"
 msgstr ""
 
 #: descriptions.merit_vengefulchilde
-msgid "Childe, Vengeful"
+msgid "* Childe, Vengeful"
 msgstr ""
 
 #: descriptions.merit_vengefulchilde_desc
@@ -4827,6 +5215,15 @@ msgctxt "descriptions.merit_vitaesink_desc"
 msgid "Load MO or PO file."
 msgstr "For whatever reason, you metabolize vitae more quickly than other ghouls do. You must be fed every two weeks, rather than every month, or lose all supernatural traits and revert to a human once more. Few ghouls with this Flaw last beyond their natural life spans; at this rate, missed feedings do happen..."
 
+#: descriptions.merit_vulgar
+msgid "* Vulgar"
+msgstr ""
+
+#: descriptions.merit_vulgar_desc
+msgctxt "descriptions.merit_vulgar_desc"
+msgid "Load MO or PO file."
+msgstr "You will never fit into high society. You are crude, rude and socially unacceptable, forever a Philistine. You are treated as having one less level of Status when invitations to Toreador socials are prepared. You will never be fully accepted as a Toreador. Many will question your Sire and possibly ridicule him for choosing you."
+
 #: descriptions.merit_vulnerabilitytosilver
 msgid "Vulnerability to Silver"
 msgstr ""
@@ -4871,6 +5268,15 @@ msgstr ""
 msgctxt "descriptions.merit_witheredleg_desc"
 msgid "Load MO or PO file."
 msgstr "For whatever reason, one of your legs does not work as well as the other. You subtract three dice when attempting any action that involves movement, and you move at half normal speed."
+
+#: descriptions.merit_wuzhoenemy
+msgid "* Wuzho Enemy"
+msgstr ""
+
+#: descriptions.merit_wuzhoenemy_desc
+msgctxt "descriptions.merit_wuzhoenemy_desc"
+msgid "Load MO or PO file."
+msgstr "You have drawn the attention of one of the Wuzho. This enemy is quite dangerous, as he wishes nothing more than to send you to your end. Though he does not confront you directly, he works to thwart your plans whenever possible - destroying family ties or angering other mulo against you - waiting for the night when you are no longer able to defend yourself against him."
 
 #: descriptions.necromancy_ashpath
 msgid "Ash Path"
@@ -5524,21 +5930,6 @@ msgstr "You are Bound to a vampire who provides you with blood and may offer you
 msgid "Warning. Value of Will Power is less than value of Courage."
 msgstr ""
 
-#: tbackground.button1.caption
-msgctxt "tbackground.button1.caption"
-msgid "Выбрать"
-msgstr ""
-
-#: tbackground.caption
-msgctxt "tbackground.caption"
-msgid "Backgrounds"
-msgstr ""
-
-#: tbackground.label1.caption
-msgctxt "tbackground.label1.caption"
-msgid "Rating"
-msgstr ""
-
 #: tderangements.button1.caption
 msgctxt "tderangements.button1.caption"
 msgid "Add"
@@ -6055,7 +6446,7 @@ msgstr ""
 
 #: tvtmdisciplines.caption
 msgctxt "tvtmdisciplines.caption"
-msgid "Disciplines"
+msgid "Disciplines & Backgrounds"
 msgstr ""
 
 #: tvtmdisciplines.label1.caption
@@ -6065,7 +6456,7 @@ msgstr ""
 
 #: tvtmdisciplines.label2.caption
 msgctxt "tvtmdisciplines.label2.caption"
-msgid "Discipline"
+msgid "Title"
 msgstr ""
 
 #: tvtmdosned.button1.caption
@@ -6090,6 +6481,12 @@ msgstr ""
 msgid ""
 "Note: according to the rules you can get\n"
 "from flaws a maximum of 7 points."
+msgstr ""
+
+#: tvtmdosned.label4.caption
+msgid ""
+"* Merit or Flaw taken from the first edition\n"
+"of the clanbook."
 msgstr ""
 
 #: tvtmdosned.radiobutton1.caption

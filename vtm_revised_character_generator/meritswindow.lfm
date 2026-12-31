@@ -1,13 +1,15 @@
 object VTMDosNed: TVTMDosNed
-  Left = 250
-  Height = 545
-  Top = 132
+  Left = 367
+  Height = 400
+  Top = 347
   Width = 990
   BorderIcons = [biSystemMenu]
   Caption = 'Merits and Flaws'
-  ClientHeight = 545
+  ClientHeight = 400
   ClientWidth = 990
+  Constraints.MaxHeight = 400
   Constraints.MaxWidth = 990
+  Constraints.MinHeight = 400
   Constraints.MinWidth = 990
   DesignTimePPI = 120
   Position = poMainFormCenter
@@ -32,10 +34,10 @@ object VTMDosNed: TVTMDosNed
     ParentFont = False
   end
   object Memo1: TMemo
-    Left = 674
-    Height = 504
+    Left = 648
+    Height = 382
     Top = 10
-    Width = 308
+    Width = 334
     ReadOnly = True
     ScrollBars = ssAutoVertical
     TabOrder = 1
@@ -106,7 +108,7 @@ object VTMDosNed: TVTMDosNed
   object Label3: TLabel
     Left = 344
     Height = 40
-    Top = 472
+    Top = 304
     Width = 265
     Caption = 'Note: according to the rules you can get'#13#10'from flaws a maximum of 7 points.'
     ParentFont = False
@@ -135,12 +137,19 @@ object VTMDosNed: TVTMDosNed
   end
   object TreeView1: TTreeView
     Left = 16
-    Height = 506
+    Height = 386
     Top = 8
     Width = 320
     ReadOnly = True
     TabOrder = 9
     Options = [tvoAutoItemHeight, tvoHideSelection, tvoKeepCollapsedNodes, tvoReadOnly, tvoShowButtons, tvoShowLines, tvoShowRoot, tvoToolTips, tvoThemedDraw]
     OnChange = TreeView1Change
+  end
+  object Label4: TLabel
+    Left = 344
+    Height = 40
+    Top = 352
+    Width = 278
+    Caption = '* Merit or Flaw taken from the first edition'#13#10'of the clanbook.'
   end
 end

@@ -2337,6 +2337,15 @@ msgctxt "descriptions.merit_addiction_desc"
 msgid "Load MO or PO file."
 msgstr ""
 
+#: descriptions.merit_addictiveblood
+msgid "* Addictive Blood"
+msgstr ""
+
+#: descriptions.merit_addictiveblood_desc
+msgctxt "descriptions.merit_addictiveblood_desc"
+msgid "Load MO or PO file."
+msgstr ""
+
 #: descriptions.merit_additionaldiscipline
 msgid "Additional Discipline"
 msgstr ""
@@ -2400,12 +2409,30 @@ msgctxt "descriptions.merit_artificiallyaged_desc"
 msgid "Load MO or PO file."
 msgstr ""
 
+#: descriptions.merit_artisticallyinept
+msgid "* Artistically Inept"
+msgstr ""
+
+#: descriptions.merit_artisticallyinept_desc
+msgctxt "descriptions.merit_artisticallyinept_desc"
+msgid "Load MO or PO file."
+msgstr ""
+
 #: descriptions.merit_attunedtaste
 msgid "Attuned Taste"
 msgstr ""
 
 #: descriptions.merit_attunedtaste_desc
 msgctxt "descriptions.merit_attunedtaste_desc"
+msgid "Load MO or PO file."
+msgstr ""
+
+#: descriptions.merit_auraofthewyrm
+msgid "* Aura of the Wyrm"
+msgstr ""
+
+#: descriptions.merit_auraofthewyrm_desc
+msgctxt "descriptions.merit_auraofthewyrm_desc"
 msgid "Load MO or PO file."
 msgstr ""
 
@@ -2419,7 +2446,7 @@ msgid "Load MO or PO file."
 msgstr ""
 
 #: descriptions.merit_bastardchilder
-msgid "Bastard Childer"
+msgid "* Bastard Childer"
 msgstr ""
 
 #: descriptions.merit_bastardchilder_desc
@@ -2451,6 +2478,15 @@ msgstr ""
 
 #: descriptions.merit_benevolentdomitor_desc
 msgctxt "descriptions.merit_benevolentdomitor_desc"
+msgid "Load MO or PO file."
+msgstr ""
+
+#: descriptions.merit_blase
+msgid "* Blasé"
+msgstr ""
+
+#: descriptions.merit_blase_desc
+msgctxt "descriptions.merit_blase_desc"
 msgid "Load MO or PO file."
 msgstr ""
 
@@ -2604,6 +2640,15 @@ msgstr ""
 
 #: descriptions.merit_catspaw_desc
 msgctxt "descriptions.merit_catspaw_desc"
+msgid "Load MO or PO file."
+msgstr ""
+
+#: descriptions.merit_charmedsamadji
+msgid "* Charmed Samadji"
+msgstr ""
+
+#: descriptions.merit_charmedsamadji_desc
+msgctxt "descriptions.merit_charmedsamadji_desc"
 msgid "Load MO or PO file."
 msgstr ""
 
@@ -2825,7 +2870,7 @@ msgid "Load MO or PO file."
 msgstr ""
 
 #: descriptions.merit_deathwish
-msgid "Death Wish"
+msgid "* Death Wish"
 msgstr ""
 
 #: descriptions.merit_deathwish_desc
@@ -2905,12 +2950,30 @@ msgctxt "descriptions.merit_disfigured_desc"
 msgid "Load MO or PO file."
 msgstr ""
 
+#: descriptions.merit_disgraced
+msgid "* Disgraced"
+msgstr ""
+
+#: descriptions.merit_disgraced_desc
+msgctxt "descriptions.merit_disgraced_desc"
+msgid "Load MO or PO file."
+msgstr ""
+
 #: descriptions.merit_disgracetotheblood
 msgid "Disgrace To the Blood"
 msgstr ""
 
 #: descriptions.merit_disgracetotheblood_desc
 msgctxt "descriptions.merit_disgracetotheblood_desc"
+msgid "Load MO or PO file."
+msgstr ""
+
+#: descriptions.merit_disgusting
+msgid "* Disgusting"
+msgstr ""
+
+#: descriptions.merit_disgusting_desc
+msgctxt "descriptions.merit_disgusting_desc"
 msgid "Load MO or PO file."
 msgstr ""
 
@@ -2947,6 +3010,24 @@ msgstr ""
 
 #: descriptions.merit_draconstemperament_desc
 msgctxt "descriptions.merit_draconstemperament_desc"
+msgid "Load MO or PO file."
+msgstr ""
+
+#: descriptions.merit_drugresistance
+msgid "* Drug Resistance"
+msgstr ""
+
+#: descriptions.merit_drugresistance_desc
+msgctxt "descriptions.merit_drugresistance_desc"
+msgid "Load MO or PO file."
+msgstr ""
+
+#: descriptions.merit_duatenemy
+msgid "* Du`at Enemy"
+msgstr ""
+
+#: descriptions.merit_duatenemy_desc
+msgctxt "descriptions.merit_duatenemy_desc"
 msgid "Load MO or PO file."
 msgstr ""
 
@@ -3032,7 +3113,7 @@ msgid "Load MO or PO file."
 msgstr ""
 
 #: descriptions.merit_emotionalisolation
-msgid "Emotional Isolation"
+msgid "* Emotional Isolation"
 msgstr ""
 
 #: descriptions.merit_emotionalisolation_desc
@@ -3068,7 +3149,7 @@ msgid "Load MO or PO file."
 msgstr ""
 
 #: descriptions.merit_enlightened
-msgid "Enlightened"
+msgid "* Enlightened"
 msgstr ""
 
 #: descriptions.merit_enlightened_desc
@@ -3076,8 +3157,17 @@ msgctxt "descriptions.merit_enlightened_desc"
 msgid "Load MO or PO file."
 msgstr ""
 
+#: descriptions.merit_enmityofshadows
+msgid "* Enmity of Shadows"
+msgstr ""
+
+#: descriptions.merit_enmityofshadows_desc
+msgctxt "descriptions.merit_enmityofshadows_desc"
+msgid "Load MO or PO file."
+msgstr ""
+
 #: descriptions.merit_ennui
-msgid "Ennui"
+msgid "* Ennui"
 msgstr ""
 
 #: descriptions.merit_ennui_desc
@@ -3104,11 +3194,20 @@ msgid "Load MO or PO file."
 msgstr ""
 
 #: descriptions.merit_extremeparanoia
-msgid "Paranoia, Extreme"
+msgid "* Paranoia, Extreme"
 msgstr ""
 
 #: descriptions.merit_extremeparanoia_desc
 msgctxt "descriptions.merit_extremeparanoia_desc"
+msgid "Load MO or PO file."
+msgstr ""
+
+#: descriptions.merit_eyeforbeauty
+msgid "* Eye for Beauty"
+msgstr ""
+
+#: descriptions.merit_eyeforbeauty_desc
+msgctxt "descriptions.merit_eyeforbeauty_desc"
 msgid "Load MO or PO file."
 msgstr ""
 
@@ -3121,12 +3220,39 @@ msgctxt "descriptions.merit_failure_desc"
 msgid "Load MO or PO file."
 msgstr ""
 
+#: descriptions.merit_faintreflection
+msgid "* Faint Reflection"
+msgstr ""
+
+#: descriptions.merit_faintreflection_desc
+msgctxt "descriptions.merit_faintreflection_desc"
+msgid "Load MO or PO file."
+msgstr ""
+
 #: descriptions.merit_falsereflection
 msgid "False Reflection"
 msgstr ""
 
 #: descriptions.merit_falsereflection_desc
 msgctxt "descriptions.merit_falsereflection_desc"
+msgid "Load MO or PO file."
+msgstr ""
+
+#: descriptions.merit_familyallegiance
+msgid "* Family Allegiance"
+msgstr ""
+
+#: descriptions.merit_familyallegiance_desc
+msgctxt "descriptions.merit_familyallegiance_desc"
+msgid "Load MO or PO file."
+msgstr ""
+
+#: descriptions.merit_familyenmity
+msgid "* Family Enmity"
+msgstr ""
+
+#: descriptions.merit_familyenmity_desc
+msgctxt "descriptions.merit_familyenmity_desc"
 msgid "Load MO or PO file."
 msgstr ""
 
@@ -3163,6 +3289,15 @@ msgstr ""
 
 #: descriptions.merit_fleshofthecorpse_desc
 msgctxt "descriptions.merit_fleshofthecorpse_desc"
+msgid "Load MO or PO file."
+msgstr ""
+
+#: descriptions.merit_forkedtongue
+msgid "* Forked Tongue"
+msgstr ""
+
+#: descriptions.merit_forkedtongue_desc
+msgctxt "descriptions.merit_forkedtongue_desc"
 msgid "Load MO or PO file."
 msgstr ""
 
@@ -3238,12 +3373,39 @@ msgctxt "descriptions.merit_ghoulunbondable_desc"
 msgid "Load MO or PO file."
 msgstr ""
 
+#: descriptions.merit_gifted
+msgid "* Gifted"
+msgstr ""
+
+#: descriptions.merit_gifted_desc
+msgctxt "descriptions.merit_gifted_desc"
+msgid "Load MO or PO file."
+msgstr ""
+
+#: descriptions.merit_giftofproteus
+msgid "* Gift of Proteus"
+msgstr ""
+
+#: descriptions.merit_giftofproteus_desc
+msgctxt "descriptions.merit_giftofproteus_desc"
+msgid "Load MO or PO file."
+msgstr ""
+
 #: descriptions.merit_glowingeyes
 msgid "Glowing Eyes"
 msgstr ""
 
 #: descriptions.merit_glowingeyes_desc
 msgctxt "descriptions.merit_glowingeyes_desc"
+msgid "Load MO or PO file."
+msgstr ""
+
+#: descriptions.merit_greatercolors
+msgid "* Greater Colors"
+msgstr ""
+
+#: descriptions.merit_greatercolors_desc
+msgctxt "descriptions.merit_greatercolors_desc"
 msgid "Load MO or PO file."
 msgstr ""
 
@@ -3319,6 +3481,15 @@ msgctxt "descriptions.merit_healingtouch_desc"
 msgid "Load MO or PO file."
 msgstr ""
 
+#: descriptions.merit_heartless
+msgid "* Heartless"
+msgstr ""
+
+#: descriptions.merit_heartless_desc
+msgctxt "descriptions.merit_heartless_desc"
+msgid "Load MO or PO file."
+msgstr ""
+
 #: descriptions.merit_hemetic
 msgid "Hemetic"
 msgstr ""
@@ -3347,7 +3518,7 @@ msgid "Load MO or PO file."
 msgstr ""
 
 #: descriptions.merit_holdings
-msgid "Holdings"
+msgid "* Holdings"
 msgstr ""
 
 #: descriptions.merit_holdings_desc
@@ -3379,6 +3550,15 @@ msgstr ""
 
 #: descriptions.merit_hunted_desc
 msgctxt "descriptions.merit_hunted_desc"
+msgid "Load MO or PO file."
+msgstr ""
+
+#: descriptions.merit_imageobsession
+msgid "* Image Obsession"
+msgstr ""
+
+#: descriptions.merit_imageobsession_desc
+msgctxt "descriptions.merit_imageobsession_desc"
 msgid "Load MO or PO file."
 msgstr ""
 
@@ -3500,7 +3680,7 @@ msgid "Load MO or PO file."
 msgstr ""
 
 #: descriptions.merit_jiltedparamour
-msgid "Paramour, Jilted"
+msgid "* Paramour, Jilted"
 msgstr ""
 
 #: descriptions.merit_jiltedparamour_desc
@@ -3518,7 +3698,7 @@ msgid "Load MO or PO file."
 msgstr ""
 
 #: descriptions.merit_knowndiabolist
-msgid "Diabolist, Known"
+msgid "* Diabolist, Known"
 msgstr ""
 
 #: descriptions.merit_knowndiabolist_desc
@@ -3572,7 +3752,7 @@ msgid "Load MO or PO file."
 msgstr ""
 
 #: descriptions.merit_limitedparanoia
-msgid "Paranoia, Limited"
+msgid "* Paranoia, Limited"
 msgstr ""
 
 #: descriptions.merit_limitedparanoia_desc
@@ -3617,7 +3797,7 @@ msgid "Load MO or PO file."
 msgstr ""
 
 #: descriptions.merit_loyalchilde
-msgid "Childe, Loyal"
+msgid "* Childe, Loyal"
 msgstr ""
 
 #: descriptions.merit_loyalchilde_desc
@@ -3661,6 +3841,24 @@ msgctxt "descriptions.merit_magicresistance_desc"
 msgid "Load MO or PO file."
 msgstr ""
 
+#: descriptions.merit_marhime
+msgid "* Marhime"
+msgstr ""
+
+#: descriptions.merit_marhime_desc
+msgctxt "descriptions.merit_marhime_desc"
+msgid "Load MO or PO file."
+msgstr ""
+
+#: descriptions.merit_marijavacontact
+msgid "* Marijava Contact"
+msgstr ""
+
+#: descriptions.merit_marijavacontact_desc
+msgctxt "descriptions.merit_marijavacontact_desc"
+msgid "Load MO or PO file."
+msgstr ""
+
 #: descriptions.merit_masqueradebreaker
 msgid "Masquerade Breaker"
 msgstr ""
@@ -3671,7 +3869,7 @@ msgid "Load MO or PO file."
 msgstr ""
 
 #: descriptions.merit_matricidepatricide
-msgid "Matricide / Patricide"
+msgid "* Matricide / Patricide"
 msgstr ""
 
 #: descriptions.merit_matricidepatricide_desc
@@ -3715,8 +3913,17 @@ msgctxt "descriptions.merit_monstrous_desc"
 msgid "Load MO or PO file."
 msgstr ""
 
+#: descriptions.merit_mortaldouble
+msgid "* Mortal Double"
+msgstr ""
+
+#: descriptions.merit_mortaldouble_desc
+msgctxt "descriptions.merit_mortaldouble_desc"
+msgid "Load MO or PO file."
+msgstr ""
+
 #: descriptions.merit_mummycompanion
-msgid "Mummy Companion"
+msgid "* Mummy Companion"
 msgstr ""
 
 #: descriptions.merit_mummycompanion_desc
@@ -3802,6 +4009,15 @@ msgstr ""
 
 #: descriptions.merit_ninelives_desc
 msgctxt "descriptions.merit_ninelives_desc"
+msgid "Load MO or PO file."
+msgstr ""
+
+#: descriptions.merit_nosferatucaitiff
+msgid "* Nosferatu Caitiff"
+msgstr ""
+
+#: descriptions.merit_nosferatucaitiff_desc
+msgctxt "descriptions.merit_nosferatucaitiff_desc"
 msgid "Load MO or PO file."
 msgstr ""
 
@@ -3914,7 +4130,7 @@ msgid "Load MO or PO file."
 msgstr ""
 
 #: descriptions.merit_paramour
-msgid "Paramour"
+msgid "* Paramour"
 msgstr ""
 
 #: descriptions.merit_paramour_desc
@@ -3941,7 +4157,7 @@ msgid "Load MO or PO file."
 msgstr ""
 
 #: descriptions.merit_patience
-msgid "Patience"
+msgid "* Patience"
 msgstr ""
 
 #: descriptions.merit_patience_desc
@@ -4003,12 +4219,39 @@ msgctxt "descriptions.merit_phobia_desc"
 msgid "Load MO or PO file."
 msgstr ""
 
+#: descriptions.merit_phralmulo
+msgid "* Phralmulo"
+msgstr ""
+
+#: descriptions.merit_phralmulo_desc
+msgctxt "descriptions.merit_phralmulo_desc"
+msgid "Load MO or PO file."
+msgstr ""
+
 #: descriptions.merit_piscine
 msgid "Piscine"
 msgstr ""
 
 #: descriptions.merit_piscine_desc
 msgctxt "descriptions.merit_piscine_desc"
+msgid "Load MO or PO file."
+msgstr ""
+
+#: descriptions.merit_poisonousbite
+msgid "* Poisonous Bite"
+msgstr ""
+
+#: descriptions.merit_poisonousbite_desc
+msgctxt "descriptions.merit_poisonousbite_desc"
+msgid "Load MO or PO file."
+msgstr ""
+
+#: descriptions.merit_poortaste
+msgid "* Poor Taste"
+msgstr ""
+
+#: descriptions.merit_poortaste_desc
+msgctxt "descriptions.merit_poortaste_desc"
 msgid "Load MO or PO file."
 msgstr ""
 
@@ -4022,7 +4265,7 @@ msgid "Load MO or PO file."
 msgstr ""
 
 #: descriptions.merit_poverty
-msgid "Poverty"
+msgid "* Poverty"
 msgstr ""
 
 #: descriptions.merit_poverty_desc
@@ -4031,11 +4274,20 @@ msgid "Load MO or PO file."
 msgstr ""
 
 #: descriptions.merit_powerfulchilde
-msgid "Powerful Childe"
+msgid "* Powerful Childe"
 msgstr ""
 
 #: descriptions.merit_powerfulchilde_desc
 msgctxt "descriptions.merit_powerfulchilde_desc"
+msgid "Load MO or PO file."
+msgstr ""
+
+#: descriptions.merit_powerfulghoul
+msgid "* Powerful Ghoul"
+msgstr ""
+
+#: descriptions.merit_powerfulghoul_desc
+msgctxt "descriptions.merit_powerfulghoul_desc"
 msgid "Load MO or PO file."
 msgstr ""
 
@@ -4049,7 +4301,7 @@ msgid "Load MO or PO file."
 msgstr ""
 
 #: descriptions.merit_prestationdebt
-msgid "Prestation Debt"
+msgid "* Prestation Debt"
 msgstr ""
 
 #: descriptions.merit_prestationdebt_desc
@@ -4058,7 +4310,7 @@ msgid "Load MO or PO file."
 msgstr ""
 
 #: descriptions.merit_prestationgifts
-msgid "Prestation Gifts"
+msgid "* Prestation Gifts"
 msgstr ""
 
 #: descriptions.merit_prestationgifts_desc
@@ -4099,6 +4351,15 @@ msgstr ""
 
 #: descriptions.merit_primogen_desc
 msgctxt "descriptions.merit_primogen_desc"
+msgid "Load MO or PO file."
+msgstr ""
+
+#: descriptions.merit_privacyobsession
+msgid "* Privacy Obsession"
+msgstr ""
+
+#: descriptions.merit_privacyobsession_desc
+msgctxt "descriptions.merit_privacyobsession_desc"
 msgid "Load MO or PO file."
 msgstr ""
 
@@ -4157,7 +4418,7 @@ msgid "Load MO or PO file."
 msgstr ""
 
 #: descriptions.merit_recentlyarisen
-msgid "Recently Arisen"
+msgid "* Recently Arisen"
 msgstr ""
 
 #: descriptions.merit_recentlyarisen_desc
@@ -4180,6 +4441,15 @@ msgstr ""
 
 #: descriptions.merit_redlist_desc
 msgctxt "descriptions.merit_redlist_desc"
+msgid "Load MO or PO file."
+msgstr ""
+
+#: descriptions.merit_refined
+msgid "* Refined"
+msgstr ""
+
+#: descriptions.merit_refined_desc
+msgctxt "descriptions.merit_refined_desc"
 msgid "Load MO or PO file."
 msgstr ""
 
@@ -4246,12 +4516,21 @@ msgctxt "descriptions.merit_risingstar_desc"
 msgid "Load MO or PO file."
 msgstr ""
 
+#: descriptions.merit_rival
+msgid "* Rival"
+msgstr ""
+
 #: descriptions.merit_rivalsires
 msgid "Rival Sires"
 msgstr ""
 
 #: descriptions.merit_rivalsires_desc
 msgctxt "descriptions.merit_rivalsires_desc"
+msgid "Load MO or PO file."
+msgstr ""
+
+#: descriptions.merit_rival_desc
+msgctxt "descriptions.merit_rival_desc"
 msgid "Load MO or PO file."
 msgstr ""
 
@@ -4265,7 +4544,7 @@ msgid "Load MO or PO file."
 msgstr ""
 
 #: descriptions.merit_routine
-msgid "Routine"
+msgid "* Routine"
 msgstr ""
 
 #: descriptions.merit_routine_desc
@@ -4279,6 +4558,15 @@ msgstr ""
 
 #: descriptions.merit_ruggedbadlooks_desc
 msgctxt "descriptions.merit_ruggedbadlooks_desc"
+msgid "Load MO or PO file."
+msgstr ""
+
+#: descriptions.merit_ruseofthewolfsclothing
+msgid "* Ruse of the Wolf`s Clothing"
+msgstr ""
+
+#: descriptions.merit_ruseofthewolfsclothing_desc
+msgctxt "descriptions.merit_ruseofthewolfsclothing_desc"
 msgid "Load MO or PO file."
 msgstr ""
 
@@ -4306,6 +4594,15 @@ msgstr ""
 
 #: descriptions.merit_sanguineincongruity_desc
 msgctxt "descriptions.merit_sanguineincongruity_desc"
+msgid "Load MO or PO file."
+msgstr ""
+
+#: descriptions.merit_scales
+msgid "* Scales"
+msgstr ""
+
+#: descriptions.merit_scales_desc
+msgctxt "descriptions.merit_scales_desc"
 msgid "Load MO or PO file."
 msgstr ""
 
@@ -4339,7 +4636,7 @@ msgid "Load MO or PO file."
 msgstr ""
 
 #: descriptions.merit_secretdiabolist
-msgid "Diabolist, Secret"
+msgid "* Diabolist, Secret"
 msgstr ""
 
 #: descriptions.merit_secretdiabolist_desc
@@ -4389,6 +4686,15 @@ msgstr ""
 
 #: descriptions.merit_shy_desc
 msgctxt "descriptions.merit_shy_desc"
+msgid "Load MO or PO file."
+msgstr ""
+
+#: descriptions.merit_silsilaenemy
+msgid "* Silsila Enemy"
+msgstr ""
+
+#: descriptions.merit_silsilaenemy_desc
+msgctxt "descriptions.merit_silsilaenemy_desc"
 msgid "Load MO or PO file."
 msgstr ""
 
@@ -4443,6 +4749,15 @@ msgstr ""
 
 #: descriptions.merit_smellofthegrave_desc
 msgctxt "descriptions.merit_smellofthegrave_desc"
+msgid "Load MO or PO file."
+msgstr ""
+
+#: descriptions.merit_socialoutcast
+msgid "* Social Outcast"
+msgstr ""
+
+#: descriptions.merit_socialoutcast_desc
+msgctxt "descriptions.merit_socialoutcast_desc"
 msgid "Load MO or PO file."
 msgstr ""
 
@@ -4509,12 +4824,48 @@ msgctxt "descriptions.merit_stigmata_desc"
 msgid "Load MO or PO file."
 msgstr ""
 
+#: descriptions.merit_strenghtofshadows
+msgid "* Strenght of Shadows"
+msgstr ""
+
+#: descriptions.merit_strenghtofshadows_desc
+msgctxt "descriptions.merit_strenghtofshadows_desc"
+msgid "Load MO or PO file."
+msgstr ""
+
 #: descriptions.merit_supernaturalcompanion
 msgid "Supernatural Companion"
 msgstr ""
 
 #: descriptions.merit_supernaturalcompanion_desc
 msgctxt "descriptions.merit_supernaturalcompanion_desc"
+msgid "Load MO or PO file."
+msgstr ""
+
+#: descriptions.merit_supernaturalspouse
+msgid "* Supernatural Spouse"
+msgstr ""
+
+#: descriptions.merit_supernaturalspouse_desc
+msgctxt "descriptions.merit_supernaturalspouse_desc"
+msgid "Load MO or PO file."
+msgstr ""
+
+#: descriptions.merit_superstitious
+msgid "* Superstitious"
+msgstr ""
+
+#: descriptions.merit_superstitious_desc
+msgctxt "descriptions.merit_superstitious_desc"
+msgid "Load MO or PO file."
+msgstr ""
+
+#: descriptions.merit_swarmattractor
+msgid "* Swarm Attractor"
+msgstr ""
+
+#: descriptions.merit_swarmattractor_desc
+msgctxt "descriptions.merit_swarmattractor_desc"
 msgid "Load MO or PO file."
 msgstr ""
 
@@ -4578,6 +4929,15 @@ msgstr ""
 
 #: descriptions.merit_timesense_desc
 msgctxt "descriptions.merit_timesense_desc"
+msgid "Load MO or PO file."
+msgstr ""
+
+#: descriptions.merit_torturedartist
+msgid "* Tortured Artist"
+msgstr ""
+
+#: descriptions.merit_torturedartist_desc
+msgctxt "descriptions.merit_torturedartist_desc"
 msgid "Load MO or PO file."
 msgstr ""
 
@@ -4662,6 +5022,24 @@ msgctxt "descriptions.merit_unbroken_desc"
 msgid "Load MO or PO file."
 msgstr ""
 
+#: descriptions.merit_unconqueredally
+msgid "* Unconquered Ally"
+msgstr ""
+
+#: descriptions.merit_unconqueredally_desc
+msgctxt "descriptions.merit_unconqueredally_desc"
+msgid "Load MO or PO file."
+msgstr ""
+
+#: descriptions.merit_unconqueredenemy
+msgid "* Unconquered Enemy"
+msgstr ""
+
+#: descriptions.merit_unconqueredenemy_desc
+msgctxt "descriptions.merit_unconqueredenemy_desc"
+msgid "Load MO or PO file."
+msgstr ""
+
 #: descriptions.merit_uncontrollable
 msgid "Uncontrollable"
 msgstr ""
@@ -4708,11 +5086,20 @@ msgid "Load MO or PO file."
 msgstr ""
 
 #: descriptions.merit_vainglorious
-msgid "Vainglorious"
+msgid "* Vainglorious"
 msgstr ""
 
 #: descriptions.merit_vainglorious_desc
 msgctxt "descriptions.merit_vainglorious_desc"
+msgid "Load MO or PO file."
+msgstr ""
+
+#: descriptions.merit_vampirespouse
+msgid "* Vampire Spouse"
+msgstr ""
+
+#: descriptions.merit_vampirespouse_desc
+msgctxt "descriptions.merit_vampirespouse_desc"
 msgid "Load MO or PO file."
 msgstr ""
 
@@ -4721,7 +5108,7 @@ msgid "Vengeful"
 msgstr ""
 
 #: descriptions.merit_vengefulchilde
-msgid "Childe, Vengeful"
+msgid "* Childe, Vengeful"
 msgstr ""
 
 #: descriptions.merit_vengefulchilde_desc
@@ -4815,6 +5202,15 @@ msgctxt "descriptions.merit_vitaesink_desc"
 msgid "Load MO or PO file."
 msgstr ""
 
+#: descriptions.merit_vulgar
+msgid "* Vulgar"
+msgstr ""
+
+#: descriptions.merit_vulgar_desc
+msgctxt "descriptions.merit_vulgar_desc"
+msgid "Load MO or PO file."
+msgstr ""
+
 #: descriptions.merit_vulnerabilitytosilver
 msgid "Vulnerability to Silver"
 msgstr ""
@@ -4857,6 +5253,15 @@ msgstr ""
 
 #: descriptions.merit_witheredleg_desc
 msgctxt "descriptions.merit_witheredleg_desc"
+msgid "Load MO or PO file."
+msgstr ""
+
+#: descriptions.merit_wuzhoenemy
+msgid "* Wuzho Enemy"
+msgstr ""
+
+#: descriptions.merit_wuzhoenemy_desc
+msgctxt "descriptions.merit_wuzhoenemy_desc"
 msgid "Load MO or PO file."
 msgstr ""
 
@@ -5505,21 +5910,6 @@ msgstr ""
 msgid "Warning. Value of Will Power is less than value of Courage."
 msgstr ""
 
-#: tbackground.button1.caption
-msgctxt "tbackground.button1.caption"
-msgid "Выбрать"
-msgstr ""
-
-#: tbackground.caption
-msgctxt "tbackground.caption"
-msgid "Backgrounds"
-msgstr ""
-
-#: tbackground.label1.caption
-msgctxt "tbackground.label1.caption"
-msgid "Rating"
-msgstr ""
-
 #: tderangements.button1.caption
 msgctxt "tderangements.button1.caption"
 msgid "Add"
@@ -6036,7 +6426,7 @@ msgstr ""
 
 #: tvtmdisciplines.caption
 msgctxt "tvtmdisciplines.caption"
-msgid "Disciplines"
+msgid "Disciplines & Backgrounds"
 msgstr ""
 
 #: tvtmdisciplines.label1.caption
@@ -6046,7 +6436,7 @@ msgstr ""
 
 #: tvtmdisciplines.label2.caption
 msgctxt "tvtmdisciplines.label2.caption"
-msgid "Discipline"
+msgid "Title"
 msgstr ""
 
 #: tvtmdosned.button1.caption
@@ -6071,6 +6461,12 @@ msgstr ""
 msgid ""
 "Note: according to the rules you can get\n"
 "from flaws a maximum of 7 points."
+msgstr ""
+
+#: tvtmdosned.label4.caption
+msgid ""
+"* Merit or Flaw taken from the first edition\n"
+"of the clanbook."
 msgstr ""
 
 #: tvtmdosned.radiobutton1.caption

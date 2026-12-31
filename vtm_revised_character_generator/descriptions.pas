@@ -1104,53 +1104,53 @@ resourcestring
   Merit_Introspection_Desc = NoLOC;
   Merit_Flashbacks = 'Flashbacks';
   Merit_Flashbacks_Desc = NoLOC;
-  Merit_Holdings = 'Holdings';
+  Merit_Holdings = '* Holdings';
   Merit_Holdings_Desc = NoLOC;
-  Merit_MummyCompanion = 'Mummy Companion';
+  Merit_MummyCompanion = '* Mummy Companion';
   Merit_MummyCompanion_Desc = NoLOC;
-  Merit_Paramour = 'Paramour';
+  Merit_Paramour = '* Paramour';
   Merit_Paramour_Desc = NoLOC;
-  Merit_LimitedParanoia = 'Paranoia, Limited';
+  Merit_LimitedParanoia = '* Paranoia, Limited';
   Merit_LimitedParanoia_Desc = NoLOC;
-  Merit_Patience = 'Patience';
+  Merit_Patience = '* Patience';
   Merit_Patience_Desc = NoLOC;
-  Merit_PowerfulChilde = 'Powerful Childe';
+  Merit_PowerfulChilde = '* Powerful Childe';
   Merit_PowerfulChilde_Desc = NoLOC;
-  Merit_PrestationGifts = 'Prestation Gifts';
+  Merit_PrestationGifts = '* Prestation Gifts';
   Merit_PrestationGifts_Desc = NoLOC;
-  Merit_BastardChilder = 'Bastard Childer';
+  Merit_BastardChilder = '* Bastard Childer';
   Merit_BastardChilder_Desc = NoLOC;
-  Merit_VengefulChilde = 'Childe, Vengeful';
+  Merit_VengefulChilde = '* Childe, Vengeful';
   Merit_VengefulChilde_Desc = NoLOC;
-  Merit_DeathWish = 'Death Wish';
+  Merit_DeathWish = '* Death Wish';
   Merit_DeathWish_Desc = NoLOC;
-  Merit_KnownDiabolist = 'Diabolist, Known';
+  Merit_KnownDiabolist = '* Diabolist, Known';
   Merit_KnownDiabolist_Desc = NoLOC;
-  Merit_SecretDiabolist = 'Diabolist, Secret';
+  Merit_SecretDiabolist = '* Diabolist, Secret';
   Merit_SecretDiabolist_Desc = NoLOC;
-  Merit_EmotionalIsolation = 'Emotional Isolation';
+  Merit_EmotionalIsolation = '* Emotional Isolation';
   Merit_EmotionalIsolation_Desc = NoLOC;
-  Merit_Ennui = 'Ennui';
+  Merit_Ennui = '* Ennui';
   Merit_Ennui_Desc = NoLOC;
-  Merit_MatricidePatricide = 'Matricide / Patricide';
+  Merit_MatricidePatricide = '* Matricide / Patricide';
   Merit_MatricidePatricide_Desc = NoLOC;
-  Merit_JiltedParamour = 'Paramour, Jilted';
+  Merit_JiltedParamour = '* Paramour, Jilted';
   Merit_JiltedParamour_Desc = NoLOC;
-  Merit_ExtremeParanoia = 'Paranoia, Extreme';
+  Merit_ExtremeParanoia = '* Paranoia, Extreme';
   Merit_ExtremeParanoia_Desc = NoLOC;
-  Merit_Poverty = 'Poverty';
+  Merit_Poverty = '* Poverty';
   Merit_Poverty_Desc = NoLOC;
-  Merit_PrestationDebt = 'Prestation Debt';
+  Merit_PrestationDebt = '* Prestation Debt';
   Merit_PrestationDebt_Desc = NoLOC;
-  Merit_RecentlyArisen = 'Recently Arisen';
+  Merit_RecentlyArisen = '* Recently Arisen';
   Merit_RecentlyArisen_Desc = NoLOC;
-  Merit_Routine = 'Routine';
+  Merit_Routine = '* Routine';
   Merit_Routine_Desc = NoLOC;
-  Merit_Vainglorious = 'Vainglorious';
+  Merit_Vainglorious = '* Vainglorious';
   Merit_Vainglorious_Desc = NoLOC;
-  Merit_LoyalChilde = 'Childe, Loyal';
+  Merit_LoyalChilde = '* Childe, Loyal';
   Merit_LoyalChilde_Desc = NoLOC;
-  Merit_Enlightened = 'Enlightened';
+  Merit_Enlightened = '* Enlightened';
   Merit_Enlightened_Desc = NoLOC;
   Merit_Compassionate = 'Compassionate';
   Merit_Compassionate_Desc = NoLOC;
@@ -1160,6 +1160,96 @@ resourcestring
   Merit_ObviousPredator_Desc = NoLOC;
   Merit_Uncontrollable = 'Uncontrollable';
   Merit_Uncontrollable_Desc = NoLOC;
+  Merit_PrivacyObsession = '* Privacy Obsession';
+  Merit_PrivacyObsession_Desc = NoLOC;
+  Merit_EyeforBeauty = '* Eye for Beauty';
+  Merit_EyeforBeauty_Desc = NoLOC;
+  Merit_MortalDouble = '* Mortal Double';
+  Merit_MortalDouble_Desc = NoLOC;
+  Merit_Refined = '* Refined';
+  Merit_Refined_Desc = NoLOC;
+  Merit_Blase = '* Blasé';
+  Merit_Blase_Desc = NoLOC;
+  Merit_Gifted = '* Gifted';
+  Merit_Gifted_Desc = NoLOC;
+  Merit_GreaterColors = '* Greater Colors';
+  Merit_GreaterColors_Desc = NoLOC;
+  Merit_SupernaturalSpouse = '* Supernatural Spouse';
+  Merit_SupernaturalSpouse_Desc = NoLOC;
+  Merit_PowerfulGhoul = '* Powerful Ghoul';
+  Merit_PowerfulGhoul_Desc = NoLOC;
+  Merit_VampireSpouse = '* Vampire Spouse';
+  Merit_VampireSpouse_Desc = NoLOC;
+  Merit_PoorTaste = '* Poor Taste';
+  Merit_PoorTaste_Desc = NoLOC;
+  Merit_Rival = '* Rival';
+  Merit_Rival_Desc = NoLOC;
+  Merit_TorturedArtist = '* Tortured Artist';
+  Merit_TorturedArtist_Desc = NoLOC;
+  Merit_Vulgar = '* Vulgar';
+  Merit_Vulgar_Desc = NoLOC;
+  Merit_ArtisticallyInept = '* Artistically Inept';
+  Merit_ArtisticallyInept_Desc = NoLOC;
+  Merit_SocialOutcast = '* Social Outcast';
+  Merit_SocialOutcast_Desc = NoLOC;
+  Merit_DrugResistance = '* Drug Resistance';
+  Merit_DrugResistance_Desc = NoLOC;
+  Merit_PoisonousBite = '* Poisonous Bite';
+  Merit_PoisonousBite_Desc = NoLOC;
+  Merit_AddictiveBlood = '* Addictive Blood';
+  Merit_AddictiveBlood_Desc = NoLOC;
+  Merit_Scales = '* Scales';
+  Merit_Scales_Desc = NoLOC;
+  Merit_ForkedTongue = '* Forked Tongue';
+  Merit_ForkedTongue_Desc = NoLOC;
+  Merit_Heartless = '* Heartless';
+  Merit_Heartless_Desc = NoLOC;
+  Merit_AuraoftheWyrm = '* Aura of the Wyrm';
+  Merit_AuraoftheWyrm_Desc = NoLOC;
+  Merit_CharmedSamadji = '* Charmed Samadji';
+  Merit_CharmedSamadji_Desc = NoLOC;
+  Merit_FamilyAllegiance = '* Family Allegiance';
+  Merit_FamilyAllegiance_Desc = NoLOC;
+  Merit_Phralmulo = '* Phralmulo';
+  Merit_Phralmulo_Desc = NoLOC;
+  Merit_FamilyEnmity = '* Family Enmity';
+  Merit_FamilyEnmity_Desc = NoLOC;
+  Merit_Marhime = '* Marhime';
+  Merit_Marhime_Desc = NoLOC;
+  Merit_WuzhoEnemy = '* Wuzho Enemy';
+  Merit_WuzhoEnemy_Desc = NoLOC;
+  Merit_Disgusting = '* Disgusting';
+  Merit_Disgusting_Desc = NoLOC;
+  Merit_NosferatuCaitiff = '* Nosferatu Caitiff';
+  Merit_NosferatuCaitiff_Desc = NoLOC;
+  Merit_SwarmAttractor = '* Swarm Attractor';
+  Merit_SwarmAttractor_Desc = NoLOC;
+  Merit_FaintReflection = '* Faint Reflection';
+  Merit_FaintReflection_Desc = NoLOC;
+  Merit_ImageObsession = '* Image Obsession';
+  Merit_ImageObsession_Desc = NoLOC;
+  Merit_EnmityofShadows = '* Enmity of Shadows';
+  Merit_EnmityofShadows_Desc = NoLOC;
+  Merit_StrenghtofShadows = '* Strenght of Shadows';
+  Merit_StrenghtofShadows_Desc = NoLOC;
+  Merit_Superstitious = '* Superstitious';
+  Merit_Superstitious_Desc = NoLOC;
+  Merit_RuseoftheWolfsClothing = '* Ruse of the Wolf`s Clothing';
+  Merit_RuseoftheWolfsClothing_Desc = NoLOC;
+  Merit_GiftofProteus = '* Gift of Proteus';
+  Merit_GiftofProteus_Desc = NoLOC;
+  Merit_MarijavaContact = '* Marijava Contact';
+  Merit_MarijavaContact_Desc = NoLOC;
+  Merit_UnconqueredAlly = '* Unconquered Ally';
+  Merit_UnconqueredAlly_Desc = NoLOC;
+  Merit_UnconqueredEnemy = '* Unconquered Enemy';
+  Merit_UnconqueredEnemy_Desc = NoLOC;
+  Merit_Disgraced = '* Disgraced';
+  Merit_Disgraced_Desc = NoLOC;
+  Merit_SilsilaEnemy = '* Silsila Enemy';
+  Merit_SilsilaEnemy_Desc = NoLOC;
+  Merit_DuatEnemy = '* Du`at Enemy';
+  Merit_DuatEnemy_Desc = NoLOC;
 
   Derangement_ObsessiveCompulsive = 'Obsessive/Compulsive';
   Derangement_ObsessiveCompulsive_Desc = NoLOC;
@@ -1762,7 +1852,45 @@ const
     (@Merit_Compassionate, @Merit_Compassionate_Desc),
     (@Merit_DynamicPersonality, @Merit_DynamicPersonality_Desc),
     (@Merit_ObviousPredator, @Merit_ObviousPredator_Desc),
-    (@Merit_Uncontrollable, @Merit_Uncontrollable_Desc));
+    (@Merit_Uncontrollable, @Merit_Uncontrollable_Desc),
+    (@Merit_PrivacyObsession, @Merit_PrivacyObsession_Desc),
+    (@Merit_EyeforBeauty, @Merit_EyeforBeauty_Desc),
+    (@Merit_MortalDouble, @Merit_MortalDouble_Desc),
+    (@Merit_Refined, @Merit_Refined_Desc), (@Merit_Blase, @Merit_Blase_Desc),
+    (@Merit_Gifted, @Merit_Gifted_Desc),
+    (@Merit_GreaterColors, @Merit_GreaterColors_Desc),
+    (@Merit_SupernaturalSpouse, @Merit_SupernaturalSpouse_Desc),
+    (@Merit_PowerfulGhoul, @Merit_PowerfulGhoul_Desc),
+    (@Merit_VampireSpouse, @Merit_VampireSpouse_Desc),
+    (@Merit_PoorTaste, @Merit_PoorTaste_Desc), (@Merit_Rival, @Merit_Rival_Desc),
+    (@Merit_TorturedArtist, @Merit_TorturedArtist_Desc),
+    (@Merit_Vulgar, @Merit_Vulgar_Desc), (@Merit_ArtisticallyInept,
+    @Merit_ArtisticallyInept_Desc), (@Merit_SocialOutcast, @Merit_SocialOutcast_Desc),
+    (@Merit_DrugResistance, @Merit_DrugResistance_Desc),
+    (@Merit_PoisonousBite, @Merit_PoisonousBite_Desc),
+    (@Merit_AddictiveBlood, @Merit_AddictiveBlood_Desc),
+    (@Merit_Scales, @Merit_Scales_Desc), (@Merit_ForkedTongue,
+    @Merit_ForkedTongue_Desc), (@Merit_Heartless, @Merit_Heartless_Desc),
+    (@Merit_AuraoftheWyrm, @Merit_AuraoftheWyrm_Desc),
+    (@Merit_CharmedSamadji, @Merit_CharmedSamadji_Desc),
+    (@Merit_FamilyAllegiance, @Merit_FamilyAllegiance_Desc),
+    (@Merit_Phralmulo, @Merit_Phralmulo_Desc), (@Merit_FamilyEnmity,
+    @Merit_FamilyEnmity_Desc), (@Merit_Marhime, @Merit_Marhime_Desc),
+    (@Merit_WuzhoEnemy, @Merit_WuzhoEnemy_Desc), (@Merit_Disgusting,
+    @Merit_Disgusting_Desc), (@Merit_NosferatuCaitiff, @Merit_NosferatuCaitiff_Desc),
+    (@Merit_SwarmAttractor, @Merit_SwarmAttractor_Desc),
+    (@Merit_FaintReflection, @Merit_FaintReflection_Desc),
+    (@Merit_ImageObsession, @Merit_ImageObsession_Desc),
+    (@Merit_EnmityofShadows, @Merit_EnmityofShadows_Desc),
+    (@Merit_StrenghtofShadows, @Merit_StrenghtofShadows_Desc),
+    (@Merit_Superstitious, @Merit_Superstitious_Desc),
+    (@Merit_RuseoftheWolfsClothing, @Merit_RuseoftheWolfsClothing_Desc),
+    (@Merit_GiftofProteus, @Merit_GiftofProteus_Desc),
+    (@Merit_MarijavaContact, @Merit_MarijavaContact_Desc),
+    (@Merit_UnconqueredAlly, @Merit_UnconqueredAlly_Desc),
+    (@Merit_UnconqueredEnemy, @Merit_UnconqueredEnemy_Desc),
+    (@Merit_Disgraced, @Merit_Disgraced_Desc), (@Merit_SilsilaEnemy,
+    @Merit_SilsilaEnemy_Desc), (@Merit_DuatEnemy, @Merit_DuatEnemy_Desc));
 
 var
   DataBlock, DataBackgrounds, DataNature, DataDisciplines, DataMerits: TData;
@@ -1835,20 +1963,6 @@ end;
      'Эта способность оценивает знания персонажа в обширном своде истории, мифологии, теологии, под-культов и ритуалов Змей. Даже когда информация не является тайной , её всё равно бывает нелегко узнать. Обычному Сеттиту придётся десятилетиями путешествовать, учиться и общаться с другими членами клана, прежде чем он узнает разницу между Домом Затмения и Красным Храмом – не говоря уже о настоящих секретах. Многие тексты Сеттитов прибегают к сложным аллюзиям на мифологию и философию. Для их толкования может потребоваться удачный бросок на Интеллект + Знания Сеттитов.|Мало кто из представителей других кланов вообще когда-либо приобретал Знания Сеттитов. Змеи хорошо сторожат свои секреты. Любому персонажу не-Сеттиту, получившему больше одной точки в Знаниях Сеттитов (одному лишь Тёмному богу известно как), стоит хорошенько спрятать свои знания, иначе Сеттиты наверняка выберут его целью для убийства или обращения в свою веру.');
 
      //OLD
-  DataBlock.Add('Внушающий отвращение',
-     'Вы можете искривлять свое тело и лицо шокирующим и гротескным образом. Вы можете истекать кровью, увеличивать свои глаза вдвое, выращивать и взрывать волдыри на своей коже, высовывать язык на три фута и т. д. Так же вы мастерски можете вызывать у других отвращение и гордитесь тем, что можете вывести из себя кого угодно.|Сконцентрировавшись на ход и истратив пункт крови, вы можете превратить свое тело во что-то отвратительное, сделав бросок Сообразительность+Запугивание (сложность - Сообразительность+Самоконтроль оппонента). Каждый успех отнимает один кубик от любого действия, которое оппонент собирается предпринять в следующий ход (он выведен из себя или напуган вашими ужимками, и его концентрация нарушена).');
-  DataBlock.Add('Привлекающий насекомых',
-     'У вас должна быть хотя бы одна точка в Анимализме, чтобы взять это Достоинство. Ваша кожа выделяет особую жидкость, которая привлекает мух, комаров, пчел и других летающих насекомых. Насекомые обычно просто пассивно кружатся вокруг вас, образуя облако, но вы можете ограниченно командовать ими. Насекомые могут жалить и отвлекать ваших врагов в 20 футах от вас. Насекомые не наносят урона, но каждый, кто попадет в их облако должен сделать бросок на Силу Воли со сложностью 7. Если бросок неудачен, то жертва теряет два кубика от своего запаса кубиков, если бросок провален, то она вообще не может совершить действие.');
-  DataBlock.Add('Каитифф Носферату',
-     'Вы получили Становление от Носферату, но не подошли под стандарты даже этого клана, и поэтому были отвергнуты своим сиром. Вы не закончили свое Восхождение, и поэтому трансформировались не полностью, однако выглядите уродливо. Вы начинаете игру с внешностью 1, и ее увеличение стоит для вас вдвое дороже. Так же вы становитесь целью для любого хулигана – Каитиффа и так может пнуть кто угодно, но «отверженный Носферату» просто напрашивается на это.|Не у всех Каитиффов Носферату есть этот недостаток, и никто не знает, почему.');
-  DataBlock.Add('Одержимость внешним видом',
-     'Поскольку мы сами не можем увидеть наш облик, многие из нашего рода становятся завороженными различными чертами в собственном облике. Эта навязчивая идея может быть незначительной на первых этапах (1 точка), проявляя себя в многочисленных повторяющихся вопросах к окружающим о собственной внешности («С моей прической все в порядке? Точно?») до маниакальной модели поведения, при котором субъект постоянно расчесывает волосы, поправляет одежду, и прочее подобное. Порой из первичных симптомов одержимость может развиться в глубокую манию (5 точек), при которой субъект посвящает большинство своего времени и времени своих слуг уходу за своим внешним обликом и способен поддержать разговор лишь о своей внешности. К счастью, подобные случаи редки, и в большинстве своем завершаются летальным исходом в течение нескольких недель.|Значительное количество Ласомбра так или иначе узнают, что эту зависимость можно обуздать при помощи ношения маски. Такой подход позволяет получить своеобразный рычаг воздействия – контроль над маской, которую носит и представляет миру субъект, что позволяет каждому Ласомбра создать любой желаемый образ. И впрямь, среди молодых членов клана возникло и развивается соперничество, граничащее с фетишизмом, в отношении украшения масок – кто подберет узор сложнее, вычурнее, агрессивнее. С другой стороны, более старые Ласомбра, склонные к подобному подходу, предпочитают более простые или даже безличные маски.');
-  DataBlock.Add('Слабое отражение',
-     'Те немногие владеющие данным талантом, который, по моему мнению, действительно достоин дальнейшего развития, могут на самом деле создавать отражения в зеркалах, пусть и невероятно бледного, призрачного вида. Объекты, находящиеся за Ласомбра, применяющим данный талант, будут отчетливо видны сквозь созданный образ. Однако, зачастую даже такого слабого отражения достаточно, чтобы отвести подозрения смертных или Камарильи.');
-  DataBlock.Add('Сила Теней',
-     'Силой Теней позволяет укреплять призываемые тени так, что даже солнечный свет не сразу развеивает их. Даже усиленные тени рассеиваются после 4 часов под солнцем, и это и впрямь не самый приятный сюрприз для врагов, когда даже после восхода солнца тени преследуют их.');
-  DataBlock.Add('Неприязнь Теней',
-     'Некоторые неудачливые Ласомбра подвержены Неприязни Теней, вследствие чего тени, призываемые этим Ласомбра, могут обратиться против него самого без какой-либо провокации. Ласомбра с данным недостатком должен проходить проверку на Силу воли [Сложность 6] каждый раз, когда он использует Власть над тенью от третьей точки и выше. Успех определяет, что дисциплина прошла успешно; неудача же означает, что тени атакуют призвавшего их');
   DataBlock.Add('Реки крови',
      'Смерть и насилие повсюду следуют за вами, куда бы ни пошли. Вне зависимости от ваших намерений за вами повсюду следует кровавая резня. Ваши возлюбленные, друзья и знакомые так же могут оказаться на линии огня, и постоянная угроза могут отдалить их от вас, если они вообще выживут. Для вас нет передышки – что бы вы ни делали, куда бы ни пошли, там начинается сущий ад.');
 }

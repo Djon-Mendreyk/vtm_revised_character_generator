@@ -15,7 +15,6 @@ uses
   NatureWindow,
   DisciplinesWindow,
   MeritsWindow,
-  BackgroundsWindow,
   PsyhosesWindow,
   Descriptions,
   lazcontrols,

@@ -83,14 +83,6 @@
         <UnitName Value="MeritsWindow"/>
       </Unit>
       <Unit>
-        <Filename Value="backgroundswindow.pas"/>
-        <IsPartOfProject Value="True"/>
-        <ComponentName Value="Background"/>
-        <HasResources Value="True"/>
-        <ResourceBaseClass Value="Form"/>
-        <UnitName Value="BackgroundsWindow"/>
-      </Unit>
-      <Unit>
         <Filename Value="psyhoseswindow.pas"/>
         <IsPartOfProject Value="True"/>
         <ComponentName Value="Derangements"/>

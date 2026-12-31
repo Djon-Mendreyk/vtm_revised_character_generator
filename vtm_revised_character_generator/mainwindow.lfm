@@ -1681,7 +1681,6 @@ object Main: TMain
         ParentFont = False
       end
       object Button5: TButton
-        Tag = 2
         Left = 0
         Height = 31
         Top = 251
@@ -1691,7 +1690,7 @@ object Main: TMain
         OnClick = Button5Click
       end
       object Button3: TButton
-        Tag = 3
+        Tag = 1
         Left = 256
         Height = 31
         Top = 250
@@ -2714,6 +2713,7 @@ object Main: TMain
     }
   end
   object CheckGroup48: TPointValue
+    Tag = 48
     Left = 0
     Height = 230
     Top = 344
@@ -2747,6 +2747,7 @@ object Main: TMain
     }
   end
   object CheckGroup47: TPointValue
+    Tag = 47
     Left = 48
     Height = 229
     Top = 345
@@ -8046,7 +8047,7 @@ object Main: TMain
     Caption = 'Request freebie points:'
   end
   object Button15: TButton
-    Left = 1268
+    Left = 1277
     Height = 30
     Top = 701
     Width = 87

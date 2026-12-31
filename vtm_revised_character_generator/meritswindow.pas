@@ -19,6 +19,7 @@ type
     Label1: TLabel;
     Label2: TLabel;
     Label3: TLabel;
+    Label4: TLabel;
     Memo1: TMemo;
     RadioButton1: TRadioButton;
     RadioButton2: TRadioButton;
@@ -92,7 +93,9 @@ const
     @Merit_VicissitudeCarapace, @Merit_VicissitudePatagia, @Merit_VirulentStrike,
     @Merit_ArtificiallyAged, @Merit_DomitorPariah, @Merit_RomanticNotions,
     @Merit_VitaeSink)), (Name: @Clan_Assamites;
-    List: (@Merit_MagicalAddict, @Merit_Unbroken)), (Name: @Clan_Ventrue;
+    List: (@Merit_MagicalAddict, @Merit_Unbroken, @Merit_MarijavaContact,
+    @Merit_UnconqueredAlly, @Merit_UnconqueredEnemy, @Merit_Disgraced,
+    @Merit_SilsilaEnemy, @Merit_DuatEnemy)), (Name: @Clan_Ventrue;
     List: (@Merit_Paragon)), (Name: @Clan_Nosferatu;
     List: (@Merit_LizardLimbs, @Merit_LongFingers, @Merit_OversizedFangs,
     @Merit_Piscine, @Merit_Slimy, @Merit_GapingMaw, @Merit_ProjectiveVomiting,
@@ -101,16 +104,20 @@ const
     @Merit_BluntFangs, @Merit_InfamousAutarkis, @Merit_Stench,
     @Merit_Anosmia, @Merit_ParasiticInfestation, @Merit_EnemyBlood,
     @Merit_Necrophile, @Merit_WitheredLeg, @Merit_Putrescent,
-    @Merit_Traitor, @Merit_Contagious, @Merit_Incoherent)), (Name: @Clan_Tremere;
+    @Merit_Traitor, @Merit_Contagious, @Merit_Incoherent, @Merit_Disgusting,
+    @Merit_NosferatuCaitiff, @Merit_SwarmAttractor)), (Name: @Clan_Tremere;
     List: (@Merit_AttunedTaste, @Merit_EmbracedWithouttheCup,
     @Merit_BoundtotheCouncil, @Merit_DoubleBetrayer, @Merit_ThaumaturgicallyInept)),
     (Name: @Clan_Tzimisce; List: (@Merit_PainTolerance, @Merit_DraconsTemperament,
     @Merit_HavenAffinity, @Merit_RevenantDisciplines, @Merit_AncestralSoilDependence,
-    @Merit_Scarface, @Merit_RevenantWeakness, @Merit_Consumption)),
+    @Merit_Scarface, @Merit_RevenantWeakness, @Merit_Consumption,
+    @Merit_PrivacyObsession)),
     (Name: @Clan_Lasombra;
     List: (@Merit_WeatherSense, @Merit_ControllableNightSight,
     @Merit_PelagicHarmony, @Merit_PoseidonsCall, @Merit_UncontrollableNightSight,
-    @Merit_PelagicCompulsion, @Merit_DeathsReflection)), (Name: @Clan_Giovanni;
+    @Merit_PelagicCompulsion, @Merit_DeathsReflection, @Merit_FaintReflection,
+    @Merit_ImageObsession, @Merit_EnmityofShadows, @Merit_StrenghtofShadows)),
+    (Name: @Clan_Giovanni;
     List: (@Merit_Inbred, @Merit_ConsanguineousResistance, @Merit_ProxyKissed,
     @Merit_SanguineIncongruity, @Merit_ShadowWalker)),
     (Name: @BackgroundType_Thinblooded;
@@ -157,7 +164,18 @@ const
     @Merit_PrestationDebt, @Merit_RecentlyArisen, @Merit_Routine,
     @Merit_Vainglorious, @Merit_LoyalChilde, @Merit_Enlightened)), (Name: @Clan_Brujah;
     List: (@Merit_Compassionate, @Merit_DynamicPersonality,
-    @Merit_ObviousPredator, @Merit_Uncontrollable)));
+    @Merit_ObviousPredator, @Merit_Uncontrollable)), (Name: @Clan_Toreador;
+    List: (@Merit_EyeforBeauty, @Merit_MortalDouble, @Merit_Refined,
+    @Merit_Blase, @Merit_Gifted, @Merit_GreaterColors, @Merit_SupernaturalSpouse,
+    @Merit_PowerfulGhoul, @Merit_VampireSpouse, @Merit_PoorTaste,
+    @Merit_Rival, @Merit_TorturedArtist, @Merit_Vulgar, @Merit_ArtisticallyInept,
+    @Merit_SocialOutcast)), (Name: @Clan_FollowersofSet;
+    List: (@Merit_DrugResistance, @Merit_PoisonousBite, @Merit_AddictiveBlood,
+    @Merit_Scales, @Merit_ForkedTongue, @Merit_Heartless, @Merit_AuraoftheWyrm)),
+    (Name: @Clan_Ravnos; List: (@Merit_CharmedSamadji, @Merit_FamilyAllegiance,
+    @Merit_Phralmulo, @Merit_FamilyEnmity, @Merit_Marhime, @Merit_WuzhoEnemy)),
+    (Name: @Clan_Gangrel; List: (@Merit_Superstitious, @Merit_RuseoftheWolfsClothing,
+    @Merit_GiftofProteus)));
 var
   treepointer: TTreeNode;
 begin
@@ -372,6 +390,7 @@ begin
   MerBlock(Merit_RevenantWeakness, [3], MeritType_Flaw);
   MerBlock(Merit_Consumption, [5], MeritType_Flaw);
   MerBlock(Merit_Scarface, [2, 3, 4], MeritType_Flaw, 0, 1);
+  MerBlock(Merit_PrivacyObsession, [3], MeritType_Flaw);
   MerBlock(Merit_AncestralSoilDependence, [2], MeritType_Flaw);
   MerBlock(Merit_PelagicCompulsion, [2], MeritType_Flaw, -1);
   MerBlock(Merit_ControllableNightSight, [2], MeritType_Merit);
@@ -509,6 +528,50 @@ begin
   MerBlock(Merit_DynamicPersonality, [5], MeritType_Merit);
   MerBlock(Merit_ObviousPredator, [2], MeritType_Flaw, 0, 2);
   MerBlock(Merit_Uncontrollable, [5], MeritType_Flaw);
+  MerBlock(Merit_EyeforBeauty, [1], MeritType_Merit, 0, -3);
+  MerBlock(Merit_MortalDouble, [2], MeritType_Merit);
+  MerBlock(Merit_Refined, [2], MeritType_Merit, 0, -3);
+  MerBlock(Merit_Blase, [3], MeritType_Merit);
+  MerBlock(Merit_Gifted, [3], MeritType_Merit, 0, -3);
+  MerBlock(Merit_GreaterColors, [3], MeritType_Merit, 0, -1);
+  MerBlock(Merit_SupernaturalSpouse, [4], MeritType_Merit);
+  MerBlock(Merit_PowerfulGhoul, [5], MeritType_Merit);
+  MerBlock(Merit_VampireSpouse, [5], MeritType_Merit);
+  MerBlock(Merit_PoorTaste, [1], MeritType_Flaw);
+  MerBlock(Merit_Rival, [1], MeritType_Flaw);
+  MerBlock(Merit_TorturedArtist, [1], MeritType_Flaw);
+  MerBlock(Merit_Vulgar, [1], MeritType_Flaw);
+  MerBlock(Merit_ArtisticallyInept, [2], MeritType_Flaw, 0, 2);
+  MerBlock(Merit_SocialOutcast, [3], MeritType_Flaw);
+  MerBlock(Merit_DrugResistance, [2], MeritType_Merit);
+  MerBlock(Merit_PoisonousBite, [2], MeritType_Merit);
+  MerBlock(Merit_AddictiveBlood, [3], MeritType_Merit);
+  MerBlock(Merit_Scales, [1, 2, 3], MeritType_Flaw);
+  MerBlock(Merit_ForkedTongue, [2], MeritType_Flaw);
+  MerBlock(Merit_Heartless, [4], MeritType_Flaw);
+  MerBlock(Merit_AuraoftheWyrm, [5], MeritType_Flaw);
+  MerBlock(Merit_CharmedSamadji, [1, 2, 3, 4], MeritType_Merit);
+  MerBlock(Merit_FamilyAllegiance, [2], MeritType_Merit);
+  MerBlock(Merit_Phralmulo, [3], MeritType_Merit);
+  MerBlock(Merit_FamilyEnmity, [2], MeritType_Flaw);
+  MerBlock(Merit_Marhime, [3], MeritType_Flaw);
+  MerBlock(Merit_WuzhoEnemy, [2], MeritType_Flaw);
+  MerBlock(Merit_Disgusting, [2], MeritType_Merit);
+  MerBlock(Merit_SwarmAttractor, [2], MeritType_Merit);
+  MerBlock(Merit_NosferatuCaitiff, [1], MeritType_Flaw);
+  MerBlock(Merit_FaintReflection, [2], MeritType_Merit);
+  MerBlock(Merit_ImageObsession, [1, 2, 3, 4, 5], MeritType_Flaw);
+  MerBlock(Merit_EnmityofShadows, [4], MeritType_Flaw);
+  MerBlock(Merit_StrenghtofShadows, [4], MeritType_Merit);
+  MerBlock(Merit_Superstitious, [2], MeritType_Flaw);
+  MerBlock(Merit_RuseoftheWolfsClothing, [2], MeritType_Merit);
+  MerBlock(Merit_GiftofProteus, [1, 2, 4], MeritType_Merit);
+  MerBlock(Merit_MarijavaContact, [1], MeritType_Merit);
+  MerBlock(Merit_UnconqueredAlly, [2], MeritType_Merit);
+  MerBlock(Merit_UnconqueredEnemy, [1], MeritType_Flaw, 0, 1);
+  MerBlock(Merit_Disgraced, [2], MeritType_Flaw, 0, 1);
+  MerBlock(Merit_SilsilaEnemy, [2], MeritType_Flaw);
+  MerBlock(Merit_DuatEnemy, [4], MeritType_Flaw);
 end;
 
 function TVTMDosNed.State: Merit;//Form Output

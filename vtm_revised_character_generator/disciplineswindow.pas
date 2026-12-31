@@ -30,15 +30,16 @@ type
     property PlayerDist: BackGrAndDisc read Dist;
   end;
 
-function GetDist(More: boolean = False): BackGrAndDisc;
+function GetDiscBackGr(More: boolean = False; Disc: boolean = False): BackGrAndDisc;
 
 var
   VTMDisciplines: TVTMDisciplines;
   i: byte;
+  ChooseType: boolean;
 
 implementation
 
-function GetDist(More: boolean = False): BackGrAndDisc;
+function GetDiscBackGr(More: boolean = False; Disc: boolean = False): BackGrAndDisc;
 const
   DisciplinesList: array of TTreeList = ((Name: @Discipline_Animalism;
     List: (@Animalism_FeralWhispers, @Animalism_Beckoning,
@@ -96,12 +97,29 @@ const
     @Serpentis_SkinoftheAdder, @Serpentis_TheFormoftheCobra,
     @Serpentis_TheHeartofDarkness)),
     (Name: @Discipline_Countermagic; List: ()));
+  BackgroundsList: array of TTreeList =
+    ((Name: @BackgroundType_Common;
+    List: (@Background_Allies, @Background_Contacts, @Background_Fame,
+    @Background_Influence, @Background_Mentor, @Background_Resources,
+    @Background_Status, @Background_Generation, @Background_Herd,
+    @Background_Retainers)),
+    (Name: @BackgroundType_Elder; List: (@Background_ElderGeneration,
+    @Background_ElderStatus, @Background_Age, @Background_MilitaryForce)),
+    (Name: @BackgroundType_Thinblooded;List:(@Background_Insight)),
+    (Name: @BackgroundType_Ghouls; List:(@Background_Domitor)),
+    (Name: @BackgroundType_Sabbat; List:(@Background_BlackHandMembership,
+    @Background_Rituals, @Background_AlternateIdentity, @Background_SabbatStatus)),
+    (Name: @Clan_Nosferatu; List:(@Background_InformationNetwork)));
 begin
   with TVTMDisciplines.Create(Application) do
   try
     power := 1;
-    TreeFill(TreeView1, DisciplinesList);
+    if Disc = True then
+      TreeFill(TreeView1, DisciplinesList)
+    else
+      TreeFill(TreeView1, BackgroundsList);
     if More = True then for i := 0 to 4 do CheckGroup1.Items.Add('');
+    ChooseType := Disc;
     ShowModal;
     if ModalResult = mrOk then
       Result := PlayerDist;
@@ -117,15 +135,19 @@ function TVTMDisciplines.Dist: BackGrAndDisc;
 begin
   with Result do
   begin
-    if (TreeView1.Selected.Parent <> nil) and
-      ((TreeView1.Selected.Parent.Text = Discipline_Thaumaturgy) or
-      (TreeView1.Selected.Parent.Text = Discipline_Necromancy)) then
-      Name := Format('%s(%s)', [TreeView1.Selected.Text,
-        TreeView1.Selected.Parent.Text])
-    else
-    if (TreeView1.Selected.Parent = nil) then Name := TreeView1.Selected.Text
-    else
-      Name := TreeView1.Selected.Parent.Text;
+    if ChooseType = True then
+    begin
+      if (TreeView1.Selected.Parent <> nil) and
+        ((TreeView1.Selected.Parent.Text = Discipline_Thaumaturgy) or
+        (TreeView1.Selected.Parent.Text = Discipline_Necromancy)) then
+        Name := Format('%s(%s)', [TreeView1.Selected.Text,
+          TreeView1.Selected.Parent.Text])
+      else
+      if (TreeView1.Selected.Parent = nil) then Name := TreeView1.Selected.Text
+      else
+        Name := TreeView1.Selected.Parent.Text;
+    end
+    else if Edit1.Text <> '' then Name := TreeView1.Selected.Text;
     Rating := power;
   end;
 end;
@@ -147,7 +169,7 @@ end;
 procedure TVTMDisciplines.TreeView1Change(Sender: TObject; Node: TTreeNode);
 begin
   Edit1.Text := Node.Text;
-  GetMemoText(Memo1, Edit1.Text, 3);
+  GetMemoText(Memo1, Edit1.Text, 2 + integer(ChooseType));
 end;
 
 end.

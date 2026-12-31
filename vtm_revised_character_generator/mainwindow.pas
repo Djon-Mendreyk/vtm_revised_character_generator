@@ -8,9 +8,9 @@ uses
   Classes, SysUtils, Forms, Controls, Graphics, Dialogs, ExtCtrls, Menus,
   StdCtrls, Buttons, ComCtrls, Grids, ActnList, Spin, Interfaces,
   NatureWindow, DisciplinesWindow, AddDataWindow, MeritsWindow,
-  BackgroundsWindow, PsyhosesWindow, Descriptions, ExtraAbilityFrame,
-  CharacterData, PointValue, LazUTF8, LazNumEdit, fpjson, jsonparser,
-  jsonscanner, Math, DefaultTranslator, LCLTranslator, Generics.Collections;
+  PsyhosesWindow, Descriptions, ExtraAbilityFrame, CharacterData, PointValue,
+  LazUTF8, LazNumEdit, fpjson, jsonparser, jsonscanner, Math,
+  DefaultTranslator, LCLTranslator;
 
   { TMain }
 type
@@ -437,7 +437,9 @@ const
     @Merit_Domain, @Merit_BloodHunted, @Merit_HolderofOffice,
     @Merit_OpenWound, @Merit_PrestationDebt, @Merit_PrestationDebt,
     @Merit_Enlightened, @Merit_DeathWish, @Merit_JiltedParamour,
-    @Merit_Paramour, @Merit_PowerfulChilde, @Merit_Holdings, @Merit_Vainglorious);
+    @Merit_Paramour, @Merit_PowerfulChilde, @Merit_Holdings,
+    @Merit_Vainglorious, @Merit_Scales, @Merit_CharmedSamadji, @Merit_ImageObsession,
+    @Merit_GiftofProteus);
 var
   col, row: integer;
   morehealth, varDOSNED: boolean;
@@ -681,8 +683,8 @@ begin
     json := JsonParser.Parse as TJsonObject;
     for i := 0 to High(TextFieldsName) do
       SetValue(TextFieldsName[i], json.Get(TextFieldsName[i], ''));
-    for i := 0 to High(FieldsName) do
-      SetValue(FieldsName[i], (json.Get(FieldsName[i])));
+    for i := 0 to High(FieldsName) do if not json.Find(FieldsName[i]).IsNull then
+        SetValue(FieldsName[i], (json.Get(FieldsName[i])));
     if json.FindPath('Backgrounds').Count <> 0 then
     begin
       SetLength(Character.Backgrounds, json.FindPath('Backgrounds').Count);
@@ -819,7 +821,6 @@ begin
           'MeritType', Character.Merits[i].MeritType, 'Effect', jsonobj]));
       end;
     json.Add('Merits', jsonArray);
-    jsonArray := TJSONArray.Create;
     FileStrings.Add(json.AsJSON);
   finally
     FreeAndNil(json)
@@ -891,10 +892,10 @@ begin
     LazIntegerEdit2.Value := LazIntegerEdit2.Value + k;
   end;
   Memo1.Clear;
-  if TPointValue(Fields[42]).Value - (TPointValue(Fields[39]).Value +
-    TPointValue(Fields[40]).Value) < 0 then
+  if Character.HumanityPath - Character.SelfControlInstincts -
+  Character.ConscienceConviction < 0 then
     Memo1.Append(HumanityError);
-  if TPointValue(Fields[43]).Value - TPointValue(Fields[41]).Value < 0 then
+  if Character.WillpowerMax - Character.Courage < 0 then
     Memo1.Append(WillPowerError);
 end;
 
@@ -946,7 +947,7 @@ begin
   frame.Top := lastpos;
   frame.Button1.OnClick := @ButtonDeleteClick;
   frame.ComboBox1.OnClick := @Label1Click;
-  frame.ComboBox1.OnEditingDone := @NameEdit;
+  frame.ComboBox1.OnChange := @NameEdit;
   frame.CheckGroup1.OnItemClick := @ValueEdit;
   ExtraAbilitys.Add(frame);
   if AddToData = True then
@@ -960,27 +961,25 @@ end;
 procedure TMain.NameEdit(Sender: TObject);
 begin
   i := ExtraAbilitys.IndexOf((Sender as TComboBox).Owner);
-  if i <> -1 then
-    Character.ExtraAbilitys[i].Name := Tframe0(ExtraAbilitys.Items[i]).Skillname;
+  Character.ExtraAbilitys[i].Name := Tframe0((Sender as TComboBox).Owner).Skillname;
 end;
 
 procedure TMain.ValueEdit(Sender: TObject; Index: integer);
 begin
   (Sender as TPointValue).SetIndex(Index);
   i := ExtraAbilitys.IndexOf((Sender as TPointValue).Owner);
-  if i <> -1 then
-    Character.ExtraAbilitys[i].Rating := Tframe0(ExtraAbilitys.Items[i]).Value;
+  Character.ExtraAbilitys[i].Rating := Tframe0((Sender as TPointValue).Owner).Value;
 end;
 
 procedure TMain.ButtonDeleteClick(Sender: TObject);
 var
-  frameToRemove: TComponent;
+  frameToRemove: ^TComponent;
 begin
-  frameToRemove := (Sender as TButton).Owner;
-  i := ExtraAbilitys.IndexOf(frameToRemove);
+  frameToRemove := @(Sender as TButton).Owner;
+  i := ExtraAbilitys.IndexOf(frameToRemove^);
   if i <> -1 then
     ExtraAbilitys.Delete(i);
-  FreeAndNil(frameToRemove);
+  FreeAndNil(frameToRemove^);
   for j := i to ExtraAbilitys.Count - 1 do
   begin
     Tframe0(ExtraAbilitys.Items[j]).Name := 'Frame' + IntToStr(j + 1);
@@ -993,12 +992,9 @@ procedure TMain.Button5Click(Sender: TObject);//Backgrounds/Disciplines
 var
   newrecord: BackGrAndDisc;
 begin
-  if (Sender as TButton).tag = 2 then
-    newrecord := GetBackground(CheckBox2.Checked)
-  else
-    newrecord := GetDist(CheckBox2.Checked);
+  newrecord := GetDiscBackGr(CheckBox2.Checked, boolean((Sender as TButton).tag));
   if newrecord.Name <> '' then
-    if (Sender as TButton).tag = 2 then
+    if (Sender as TButton).tag = 0 then
     begin
       SetLength(Character.Backgrounds, Length(Character.Backgrounds) + 1);
       Character.Backgrounds[High(Character.Backgrounds)] := newrecord;
@@ -1008,7 +1004,7 @@ begin
       SetLength(Character.Disciplines, Length(Character.Disciplines) + 1);
       Character.Disciplines[High(Character.Disciplines)] := newrecord;
     end;
-  GridUpdate((Sender as TButton).tag);
+  GridUpdate((Sender as TButton).tag + 2);
 end;
 
 procedure TMain.Button7Click(Sender: TObject);//Delete from Grid
@@ -1077,8 +1073,7 @@ procedure TMain.CheckGroup1ItemClick(Sender: TObject; Index: integer);
 //Change Atribute and Ability
 begin
   (Sender as TPointValue).SetIndex(Index);
-  i := Fields.IndexOf(Sender);
-  SetValue(FieldsName[i], (Sender as TPointValue).Value);
+  SetValue(FieldsName[(Sender as TPointValue).tag - 1], (Sender as TPointValue).Value);
 end;
 
 procedure TMain.ComboBox1Change(Sender: TObject);

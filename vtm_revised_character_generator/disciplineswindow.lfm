@@ -4,7 +4,7 @@ object VTMDisciplines: TVTMDisciplines
   Top = 238
   Width = 1164
   BorderIcons = [biSystemMenu]
-  Caption = 'Disciplines'
+  Caption = 'Disciplines & Backgrounds'
   ClientHeight = 568
   ClientWidth = 1164
   Constraints.MinHeight = 450
@@ -64,8 +64,8 @@ object VTMDisciplines: TVTMDisciplines
     Left = 880
     Height = 21
     Top = 8
-    Width = 67
-    Caption = 'Discipline'
+    Width = 29
+    Caption = 'Title'
     Font.Height = -16
     ParentFont = False
   end
